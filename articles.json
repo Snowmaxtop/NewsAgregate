@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T16:28:43.815Z",
+  "generatedAt": "2026-11-29T22:51:53.809Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "stale",
-    "gibiz": "ok",
+    "gibiz": "stale",
     "jv": "ok",
     "gameblog": "ok",
     "gamekult": "ok",
@@ -21,7 +21,7 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2026-11-28T17:00:23.000Z",
+      "newest": "2026-11-29T16:40:08.000Z",
       "kept": 1
     },
     "gamedev": {
@@ -32,7 +32,7 @@
       "kept": 0
     },
     "gibiz": {
-      "status": "ok",
+      "status": "stale",
       "url": "https://www.gamesindustry.biz/feed",
       "items": 100,
       "newest": "2026-11-27T16:38:10.000Z",
@@ -42,8 +42,8 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-11-29T15:00:07.000Z",
-      "kept": 11
+      "newest": "2026-11-29T21:20:07.000Z",
+      "kept": 13
     },
     "gameblog": {
       "status": "ok",
@@ -56,28 +56,28 @@
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 47,
-      "newest": "2026-11-29T14:40:00.000Z",
-      "kept": 6
+      "newest": "2026-11-29T16:50:00.000Z",
+      "kept": 7
     },
     "kotaku": {
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-11-28T22:26:42.000Z",
-      "kept": 4
+      "newest": "2026-11-29T20:23:44.000Z",
+      "kept": 3
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
-      "newest": "2026-11-29T16:22:55.000Z",
-      "kept": 50
+      "newest": "2026-11-29T19:46:57.000Z",
+      "kept": 21
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-11-29T16:00:18.000Z",
+      "newest": "2026-11-29T22:00:18.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -118,6 +118,222 @@
   },
   "articles": [
     {
+      "title": "7 Must-Play BioWare Games for People With Real-Life Schedules",
+      "link": "https://www.polygon.com/bioware-games-real-life-schedules/",
+      "date": "2026-11-29T22:00:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dragon_age_2_hawke.jpg",
+      "summary": "From a robot-dog platformer to Baldur’s Gate, these seven BioWare games fit a long weekend, with game plans for the longer ones.",
+      "tags": []
+    },
+    {
+      "title": "Noté 17/20, ce jeu est à -40% sur Steam",
+      "link": "https://www.jeuxvideo.com/news/2117319/note-17-20-ce-jeu-est-a-40-sur-steam.htm",
+      "date": "2026-11-29T21:20:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179577/1795770916-2449-card.jpg",
+      "summary": "Le Black Friday a officiellement débuté ce 27 novembre 2026, et Steam n'a pas tardé à sortir l'artillerie lourde. Parmi les promotions du moment, une offre devrait faire dresser…",
+      "tags": []
+    },
+    {
+      "title": "One of the Greatest Historical Epics Ever Made Is Leaving Netflix",
+      "link": "https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/",
+      "date": "2026-11-29T21:00:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdglad_ec008.jpg",
+      "summary": "Ridley Scott's 2000 epic Gladiator, atrring Russell Crowe, is leaving Netflix on Dec. 21",
+      "tags": []
+    },
+    {
+      "title": "YouTuber Says Build A Rocket Boy Lawsuit Will Likely Cost Him His Home: &#8216;It Raises More Questions Than It Answers&#8217;",
+      "link": "https://kotaku.com/youtuber-says-build-a-rocket-boy-lawsuit-will-likely-cost-him-his-home-it-raises-more-questions-than-it-answers-2001001699",
+      "date": "2026-11-29T20:23:44.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2025/06/7ee41511d2968ca99ff41d8c192ccc6d-e1766529501546-1280x740.jpg",
+      "summary": "Blaming the failure of their open world 2025 game on 'saboteurs,' the studio is seeking to cover its mounting debts through litigious vengeance-seeking",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+      "date": "2026-11-29T19:46:57.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/ugZRyozN4UKWz3k5EyPTAC-1920-80.jpg",
+      "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
+      "tags": []
+    },
+    {
+      "title": "Que réserve la suite de Disney Dreamlight Valley ? Une scène post générique lève le voile",
+      "link": "https://www.jeuxvideo.com/news/2117404/que-reserve-la-suite-de-disney-dreamlight-valley-une-scene-post-generique-leve-le-voile.htm",
+      "date": "2026-11-29T19:10:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179578/1795784735-1107-card.jpg",
+      "summary": "Disney Dreamlight Valley se la joue de nouveau Marvel pour notre plus grand plaisir ! Une courte séquence surprise placée après le générique de fin du tout dernier DLC du jeu…",
+      "tags": []
+    },
+    {
+      "title": "Singer Carly Rae Jepsen Says Grand Theft Auto 6 Will Make Her A &#8216;Late In Life Gamer&#8217;",
+      "link": "https://kotaku.com/singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-her-a-late-in-life-gamer-2001001693",
+      "date": "2026-11-29T19:00:29.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/carlyraerunawaywithme.jpg",
+      "summary": "After Rockstar’s latest has blown up 2015's 'Run Away With Me,' the singer is reconsidering her setlist and her lack of gaming hours",
+      "tags": []
+    },
+    {
+      "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
+      "link": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/",
+      "date": "2026-11-29T19:00:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23970752/interview.png",
+      "summary": "“You are the protagonists in this Anne Rice story.”",
+      "tags": []
+    },
+    {
+      "title": "If I had $100 to spend on Cyber Monday deals, I'd pick up this gaming mouse, controller, headset, keyboard, and have a little left over",
+      "link": "https://www.pcgamer.com/hardware/you-can-get-a-great-gaming-mouse-controller-keyboard-and-headset-in-the-black-friday-sales-for-less-than-the-price-of-gta-6-right-now/",
+      "date": "2026-11-29T18:46:41.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/4FbvdpRawLuqUWsDq89gnj-1920-80.jpg",
+      "summary": "That's less than the cost of the GTA 6 Ultimate Edition (assuming you have the console to run it)",
+      "tags": []
+    },
+    {
+      "title": "These are the three best Cyber Monday gaming keyboard deals under $55 – budget bangers from Razer, MSI and NaughShark",
+      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/these-are-the-three-best-cyber-monday-gaming-keyboard-deals-under-usd55-budget-bangers-from-razer-msi-and-naughshark/",
+      "date": "2026-11-29T18:43:20.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/nLkK67nyptRqSRhZENcCVW-1920-80.jpg",
+      "summary": "And two of them are wireless too.",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 : Combien de voitures pouvez-vous enregistrer au maximum ?",
+      "link": "https://www.jeuxvideo.com/news/2117632/gta-6-combien-de-voitures-pouvez-vous-enregistrer-au-maximum.htm",
+      "date": "2026-11-29T18:42:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179598/1795976737-8033-card.jpg",
+      "summary": "Découvrez le nombre maximum de véhicules que vous pourrez enregistrer dans l'épopée GTA VI. Si la plupart d'entre eux sont à acheter, d'autres sont à débloquer en terminant…",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 : Checklist du 100%",
+      "link": "https://www.jeuxvideo.com/news/2117627/gta-6-checklist-du-100.htm",
+      "date": "2026-11-29T18:06:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179598/1795975532-2649-card.jpg",
+      "summary": "Découvrez la liste de complétion du 100% de GTA VI, débloquée après avoir fini une première fois l'aventure de Jason et Lucia. Cela vous donnera un bon aperçu de la tâche…",
+      "tags": []
+    },
+    {
+      "title": "Footage Of EA’s Cancelled Open World Star Wars Game, Project &#8216;Orca,&#8217; Appears To Leak Online",
+      "link": "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688",
+      "date": "2026-11-29T18:00:35.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/starwarshansoloshrug.jpg",
+      "summary": "The three minute video, which appears to be early in development, is reminiscent of the Uncharted games for good reason",
+      "tags": []
+    },
+    {
+      "title": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
+      "link": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+      "date": "2026-11-29T17:54:50.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/gXbf3XWrWBKnqnJLKFaaWD-1920-80.jpg",
+      "summary": "Nailed it in one.",
+      "tags": []
+    },
+    {
+      "title": "Comme Daniel Radcliffe (Harry Potter), Manni L. Perez (Lucia dans GTA 6) a consacré 10 ans de sa vie à son rôle",
+      "link": "https://www.jeuxvideo.com/news/2117575/comme-daniel-radcliffe-harry-potter-manni-l-perez-lucia-dans-gta-6-a-consacre-10-ans-de-sa-vie-a-son-role.htm",
+      "date": "2026-11-29T17:45:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179580/1795798051-4170-card.jpg",
+      "summary": "En révélant avoir consacré près d'une décennie à incarner Lucia dans GTA VI, Manni L. Perez illustre la temporalité hors norme de GTA 6, également confirmée par les coulisses de…",
+      "tags": []
+    },
+    {
+      "title": "In need of a budget gaming mouse this Cyber Monday? Here are four of the very best (and cheapest)",
+      "link": "https://www.pcgamer.com/hardware/gaming-mice/in-need-of-a-budget-gaming-mouse-this-cyber-monday-here-are-four-of-the-very-best-and-cheapest/",
+      "date": "2026-11-29T17:40:35.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/kh3k8YGbBsjK2qF6gQaxc6-1920-80.jpg",
+      "summary": "One wireless and three wired. Take your pick (I'd pick the wireless one).",
+      "tags": []
+    },
+    {
+      "title": "All map fragment locations in the Fortnite Chapter 7 mini season",
+      "link": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/",
+      "date": "2026-11-29T17:34:48.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261101_1001_fn_mapfragment0.jpg",
+      "summary": "Here's where to find all the currently available map fragments in Fortnite's Chapter 7 mini season.",
+      "tags": []
+    },
+    {
+      "title": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
+      "link": "https://www.polygon.com/hexed-opening-weekend-box-office/",
+      "date": "2026-11-29T17:18:26.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/disney-s-hexed_teaser_2.jpg",
+      "summary": "Disney's latest animated movie did worse than the latest Hunger Games and Focker In-Law over Thanksgiving",
+      "tags": []
+    },
+    {
+      "title": "Point de non-retour GTA 6 : Liste des dernières missions de chaque chapitre",
+      "link": "https://www.jeuxvideo.com/news/2117617/point-de-non-retour-gta-6-liste-des-dernieres-missions-de-chaque-chapitre.htm",
+      "date": "2026-11-29T17:05:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179597/1795971826-5026-card.jpg",
+      "summary": "On vous indique à quel moment poser vos sauvegardes de GTA VI avec une liste des points de non-retour de tous les chapitres de l'aventure. Rockstar s'est fait plaisir avec…",
+      "tags": []
+    },
+    {
+      "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
+      "link": "https://www.polygon.com/final-fantasy-15-10th-anniversary/",
+      "date": "2026-11-29T17:00:19.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg",
+      "summary": "The Final Fantasy 15 multimedia project may not have lived up to its biggest ambitions, but the core four castmembers are still worth celebrating",
+      "tags": []
+    },
+    {
+      "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
+      "link": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
+      "date": "2026-11-29T17:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/XKY9pisTdLbT5yFKC8c73k-1920-80.png",
+      "summary": "\"I just feel that games are long enough nowadays.\"",
+      "tags": []
+    },
+    {
+      "title": "Manni L. Perez, ou Lucia dans GTA 6, travaille avec Rockstar depuis \"presque 10 ans\" sur son personnage",
+      "link": "https://www.gamekult.com/actualite/manni-l-perez-ou-lucia-dans-gta-6-travaille-avec-rockstar-depuis-presque-10-ans-sur-son-personnage-3050873247.html",
+      "date": "2026-11-29T16:50:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873247/manni-l-perez-ou-lucia-dans-gta-6-travaille-avec-rockstar-depuis-presque-10-ans-sur-son-personnage-70bb7c82__800_800__177-0-897-720.jpg",
+      "summary": "C'était un secret de polichinelle, officialisé lors de la sortie du jeu : Lucia Camino, protagoniste de GTA 6, est incarnée par l'actrice américaine Manni L. Perez. La comédienne…",
+      "tags": []
+    },
+    {
+      "title": "This is the best wireless budget gaming mouse deal this Cyber Monday - Logitech's iconic blue G305 for $25",
+      "link": "https://www.pcgamer.com/hardware/gaming-mice/logitechs-iconic-wireless-gaming-mouse-the-g305-is-down-to-usd25-this-black-friday/",
+      "date": "2026-11-29T16:44:17.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/5NZk7drJmThZu4Uxc9Phd4-1920-80.jpg",
+      "summary": "Batteries are, unfortunately, not included.",
+      "tags": []
+    },
+    {
+      "title": "Naoko Yamada, Ray Gunn, Un Monde Entre Nous... on va voir quoi au Carrefour de l'Animation ?",
+      "link": "https://fr.ign.com/entertainment/94324/naoko-yamada-ray-gunn-un-monde-entre-nous-on-va-voir-quoi-au-carrefour-de-lanimation",
+      "date": "2026-11-29T16:40:08.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/blob_wdmn.jpg",
+      "summary": "À vos agendas : on a une dizaine de séances à vous recommander du mardi 8 au dimanche 13 décembre. On vous recommande peu ou prou tout le contenu du futur de l&#x27;animation, et…",
+      "tags": []
+    },
+    {
       "title": "Not only is the fantastic Gamesir G7 Pro controller at its lowest price this Cyber Monday, but its souped-up 8K sibling is the same price",
       "link": "https://www.pcgamer.com/hardware/controllers/not-only-is-the-fantastic-gamesir-g7-pro-controller-on-sale-this-black-friday-but-its-souped-up-8k-older-sibling-is-the-same-price/",
       "date": "2026-11-29T16:22:55.000Z",
@@ -125,6 +341,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/eahdD7vWzT65CqwLBgobaQ-1920-80.jpg",
       "summary": "At that point, why not get the upgrade?",
       "tags": []
+    },
+    {
+      "title": "Des salles d’arcade au PC : ce jeu vidéo sorti en 1985 sur NES fait son grand retour sur Steam",
+      "link": "https://www.jeuxvideo.com/news/2116994/des-salles-d-arcade-au-pc-ce-jeu-video-sorti-en-1985-sur-nes-fait-son-grand-retour-sur-steam.htm",
+      "date": "2026-11-29T16:15:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179562/1795623404-8472-card.jpg",
+      "summary": "42 ans après ses débuts confidentiels dans la presse japonaise, ce jeu de réflexion devenu culte des années 1980 revient sur PC. Cette nouvelle édition disponible sur Steam…",
+      "tags": [
+        "release"
+      ]
     },
     {
       "title": "Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket",
@@ -244,17 +471,6 @@
       "tags": []
     },
     {
-      "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
-      "link": "https://www.polygon.com/buffy-the-vampire-slayer-buffy-and-faith/",
-      "date": "2026-11-29T14:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mv5bmtazowuymgqtngu1ms00ywrhlwjlmzgtymi3odmzmzc1nwiwxkeyxkfqcgc-_v1_.jpg",
-      "summary": "From a forehead kiss in “Enemies” to their peaceful resolution in season 7, Faith was the only one who truly understood Buffy.",
-      "tags": [
-        "patch"
-      ]
-    },
-    {
       "title": "It's the perfect time to buy Lego for Christmas gifts – these are the 12 best deals that I, a Lego nerd, would snap up this Cyber Monday",
       "link": "https://www.pcgamer.com/hardware/its-the-perfect-time-to-buy-lego-for-christmas-gifts-these-are-the-12-best-deals-that-i-a-lego-nerd-would-snap-up-this-cyber-monday/",
       "date": "2026-11-29T13:48:06.000Z",
@@ -282,15 +498,6 @@
       "tags": []
     },
     {
-      "title": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
-      "link": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026/",
-      "date": "2026-11-29T13:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png",
-      "summary": "From Xenoblade Chronicles to Professor Layton and Monster Hunter, here are Nintendo Switch 2's must-have December games",
-      "tags": []
-    },
-    {
       "title": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
       "link": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
       "date": "2026-11-29T12:40:06.000Z",
@@ -309,30 +516,12 @@
       "tags": []
     },
     {
-      "title": "One of Critical Role's Best Characters Was Inspired by the Show's Wildest Christmas Episode",
-      "link": "https://www.polygon.com/critical-role-chetney-origins-christmas-special-travis-willingham/",
-      "date": "2026-11-29T12:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/critical-role-the-night-before-critmas.jpg",
-      "summary": "Critical Role's most beloved Christmas one-shot would eventually inspire one of Travis Willingham's greatest characters.",
-      "tags": []
-    },
-    {
       "title": "Jason Duval existe vraiment, on a échangé avec lui. Il est Normand et a deux enfants",
       "link": "https://www.jeuxvideo.com/news/2117306/jason-duval-existe-vraiment-on-a-echange-avec-lui-il-est-normand-et-a-deux-enfants.htm",
       "date": "2026-11-29T11:50:07.000Z",
       "sourceId": "jv",
       "image": "https://image.jeuxvideo.com/medias-lg/179571/1795712143-3999-card.jpg",
       "summary": "Si le héros de GTA 6 fait trembler Vice City, son homonyme bien réel mène une vie nettement plus paisible de notre côté de l'Atlantique. Nous avons retrouvé et interrogé le vrai…",
-      "tags": []
-    },
-    {
-      "title": "Brennan Lee Mulligan's Mom Wrote Some Truly Depraved Vampire Comics in the 1990s",
-      "link": "https://www.polygon.com/elaine-lee-dc-vertigo-vamps/",
-      "date": "2026-11-29T11:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vamps-hollywood-and-vein-phil-winslade.jpg",
-      "summary": "Blood will always tell",
       "tags": []
     },
     {
@@ -381,15 +570,6 @@
       "tags": []
     },
     {
-      "title": "Quentin Tarantino and George Clooney’s Action Thriller Masterpiece Is Free on Streaming",
-      "link": "https://www.polygon.com/from-dusk-till-dawn-streaming-free-tubi-november-2026/",
-      "date": "2026-11-29T10:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fdrom-dusk-till-dawn.jpg",
-      "summary": "This gritty crime thriller takes a gloriously bloody turn into one wild vampire nightmare.",
-      "tags": []
-    },
-    {
       "title": "Skyrim s'offre une énorme nouveauté gratuite digne d'un DLC officiel, idéal pour attendre The Elder Scrolls 6",
       "link": "https://www.gameblog.fr/jeu-video/ed/news/skyrim-mod-beyond-bruma-2-0-727714?utm_source=RSS",
       "date": "2026-11-29T10:00:00.000Z",
@@ -414,15 +594,6 @@
       "sourceId": "gameblog",
       "image": "https://cdn-uploads.gameblog.fr/img//_6aeb4df3eb5ec.jpg",
       "summary": "Zelda Ocarina of Time Remake gâte encore les abonnés au Nintendo Switch Online avec une nouvelle vague de jolis cadeaux à récupérer rapidement. On vous les présente.",
-      "tags": []
-    },
-    {
-      "title": "37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic",
-      "link": "https://www.polygon.com/calvin-and-hobbes-best-quote-about-friendship/",
-      "date": "2026-11-29T09:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-yukon-ho.jpg",
-      "summary": "Bill Watterson’s comic strip Calvin and Hobbes starred a boy and a stuffed tigetr that were best friends. This is its best quote about freindship",
       "tags": []
     },
     {
@@ -560,420 +731,6 @@
       "sourceId": "pcgamer",
       "image": "https://cdn.mos.cms.futurecdn.net/yM6Lf4QfCbZ9Mxw4vf84pG-1920-80.jpg",
       "summary": "Making the alien despawn by glitching it through a wall doesn't count.",
-      "tags": []
-    },
-    {
-      "title": "Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters",
-      "link": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
-      "date": "2026-11-28T22:26:42.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/11/ginuwineai-1280x840.jpg",
-      "summary": "My Ride: The Ginuwine Story Game is no Streets of Rage I'll say that much",
-      "tags": []
-    },
-    {
-      "title": "Panne de PS5 en jouant à GTA 6 : comment les identifier et s'en prémunir ?",
-      "link": "https://www.jeuxvideo.com/news/2117456/panne-de-ps5-en-jouant-a-gta-6-comment-les-identifier-et-s-en-premunir.htm",
-      "date": "2026-11-28T21:20:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179579/1795791366-3907-card.jpg",
-      "summary": "L’arrivée dans les rues de Vice City met les entrailles de la PlayStation 5 à rude épreuve, provoquant chez certains joueurs des coupures brutales en pleine session. Décryptage…",
-      "tags": []
-    },
-    {
-      "title": "Skate Ending Seasonal Updates, Live-Service Passes, In-Game Currency And Other Live-Service Staples",
-      "link": "https://kotaku.com/skate-ending-seasonal-updates-live-service-passes-in-game-currency-and-other-live-service-staples-2001001580",
-      "date": "2026-11-28T21:08:49.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2025/08/skate4-1280x720.jpg",
-      "summary": "Developer Full Circle says the Early Access game will still receive support, but are seeking a more 'agile' approach to updates",
-      "tags": []
-    },
-    {
-      "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-      "date": "2026-11-28T20:46:21.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7agWHpMcL-1920-80.png",
-      "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
-      "tags": []
-    },
-    {
-      "title": "Here's every handheld gaming PC deal we could find this Cyber Monday: MSI, Asus and Lenovo lining up to be your next device",
-      "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/heres-every-handheld-gaming-pc-deal-we-could-find-this-black-friday-msi-asus-and-lenovo-lining-up-to-be-your-next-device/",
-      "date": "2026-11-28T20:01:33.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/STYsEF4UxQzaWpVp58WZKg-1920-80.jpg",
-      "summary": "Handheld gaming PCs are expensive these days, but we can knock a few dollars off with these deals.",
-      "tags": []
-    },
-    {
-      "title": "Top gift ideas for a cutesy gamer in your life: Cat ear gaming headsets on sale for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-headsets/cutesy-gamers-rise-up-there-are-some-seriously-great-black-friday-deals-on-razer-cat-ear-gaming-headsets/",
-      "date": "2026-11-28T19:53:27.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/4aPBsFywyeDFG4vogMiSAC-1920-80.jpg",
-      "summary": "I'm all ears!",
-      "tags": []
-    },
-    {
-      "title": "The better version of the Sony wireless headset I love is over $150 off right now for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
-      "date": "2026-11-28T19:52:17.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/YJ5YcLkCVoZME8Rc4ukF9e-1920-80.jpg",
-      "summary": "I don't see much talk about Sony's new-ish gaming cans, but they're quite good.",
-      "tags": []
-    },
-    {
-      "title": "My joints are getting stiff from sitting in the office hunting down Cyber Monday deals... what I need is a standing desk. Come join me",
-      "link": "https://www.pcgamer.com/hardware/gaming-desks/my-joints-are-getting-stiff-from-sitting-in-the-office-hunting-down-black-friday-deals-what-i-need-is-a-standing-desk-come-join-me/",
-      "date": "2026-11-28T19:35:48.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/WcEGtm5beK5FYg4HqZKESN-1920-80.jpg",
-      "summary": "This aching body needs a standing desk in the office.",
-      "tags": []
-    },
-    {
-      "title": "I've picked 6 of the best wireless gaming headset deals starting from $60 this Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-headsets/wireless-gaming-headsets-have-some-of-the-biggest-discounts-this-black-friday-ive-picked-out-6-of-the-best-deals-starting-from-usd60/",
-      "date": "2026-11-28T19:35:19.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/wexzwWqGoRHDUPWKbkPkCX-1920-80.jpg",
-      "summary": "Time for an upgrade, don'tcha think?",
-      "tags": []
-    },
-    {
-      "title": "I could never play WoW: Forever without an MMO mouse, and this Razer Naga squeaker is now 43% off for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-mice/i-could-never-play-wow-forever-without-an-mmo-mouse-and-this-razer-naga-squeaker-is-now-43-off-for-black-friday/",
-      "date": "2026-11-28T19:29:54.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/UodNxZuPJbh5nVRmxwm2pf-1920-80.jpg",
-      "summary": "Yes, you do need an MMO mouse, even with a two-button rotation.",
-      "tags": []
-    },
-    {
-      "title": "This mechanical gaming keyboard is designed to be actually quiet and it's under $100 at Amazon for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/sick-of-the-constant-tippy-taps-from-the-pc-gamer-in-your-life-this-gaming-keyboard-is-designed-to-be-quiet-and-under-usd100-this-black-friday/",
-      "date": "2026-11-28T19:29:52.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/LXD9VP7eTkuyzbzpr9U7e-1920-80.jpg",
-      "summary": "It's literally in the name.",
-      "tags": []
-    },
-    {
-      "title": "This gaming laptop with a beefy Ryzen Max chip and 32 GB of memory is even cheaper for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/this-ryzen-ai-max-392-gaming-laptop-with-32-gb-of-memory-is-cheaper-than-ive-seen-before-and-its-an-asus-model-we-really-love/",
-      "date": "2026-11-28T19:23:23.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/FhXsigwC6bSnUCTDyAkad-1920-80.jpg",
-      "summary": "You're getting gaming and AI chops in a wee package.",
-      "tags": []
-    },
-    {
-      "title": "We reviewed this gaming keyboard 2 weeks ago and it's already down to $70 for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/we-reviewed-this-gaming-keyboard-two-weeks-ago-and-its-already-down-to-usd70-for-black-friday/",
-      "date": "2026-11-28T19:16:54.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/ePfDfQLHjxiBdMN37cKoU5-1920-80.jpg",
-      "summary": "Hot-swappable mechanical for less.",
-      "tags": []
-    },
-    {
-      "title": "We may have forgiven GTA 6 for having no physical media, but I’ve picked through Amazon’s Cyber Monday Blu-ray deals to find you 23 stone cold classics to jam into that noisy ol’ disk drive instead",
-      "link": "https://www.pcgamer.com/hardware/we-may-have-forgiven-gta-6-for-having-no-physical-media-but-ive-picked-through-amazons-early-black-friday-blu-ray-deals-to-find-you-27-stone-cold-classics-to-jam-into-that-noisy-ol-disk-drive-instead/",
-      "date": "2026-11-28T19:15:43.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/JRPC8tQ8gjVwanerWGZc8S-1920-80.jpg",
-      "summary": "The Cyber Monday Blu-ray deals are real.",
-      "tags": []
-    },
-    {
-      "title": "Chambre forte GTA 6 : Comment les ouvrir et les braquer ?",
-      "link": "https://www.jeuxvideo.com/news/2117611/chambre-forte-gta-6-comment-les-ouvrir-et-les-braquer.htm",
-      "date": "2026-11-28T19:14:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179589/1795892540-2137-card.jpg",
-      "summary": "Si vous avez déjà croisé une chambre forte en braquant l'une des banques de la carte de GTA VI, vous vous êtes surement demandés comment l'ouvrir. On voit à quel moment vous…",
-      "tags": []
-    },
-    {
-      "title": "Noté 17/20, ce jeu est à -50% sur Steam",
-      "link": "https://www.jeuxvideo.com/news/2116996/note-17-20-ce-jeu-est-a-50-sur-steam.htm",
-      "date": "2026-11-28T19:10:06.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179562/1795624663-6482-card.jpg",
-      "summary": "Les bonnes affaires ne manquent pas en cette fin novembre, mais certaines méritent tout particulièrement que l'on s'y attarde. Si vous aimez les jeux d'action, les missions…",
-      "tags": []
-    },
-    {
-      "title": "Plenty of sub-$300 OLED gaming monitors to go around: 27-inch, 240 Hz, QD-OLEDs from Acer, Alienware, AOC, and Gigabyte",
-      "link": "https://www.pcgamer.com/hardware/gaming-monitors/plenty-of-sub-usd300-oled-gaming-monitors-to-go-around-this-black-friday-27-inch-240-hz-qd-oleds-from-acer-alienware-aoc-and-gigabyte/",
-      "date": "2026-11-28T19:06:57.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/3mH3sxMerGWucdVbDfS5Cf-1920-80.jpg",
-      "summary": "Great for single-player or competitive gaming.",
-      "tags": []
-    },
-    {
-      "title": "The best gaming speakers I've used all year are cheaper than they've ever been before for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/speakers/the-best-gaming-speakers-ive-used-all-year-are-cheaper-than-theyve-ever-been-in-the-black-friday-sales/",
-      "date": "2026-11-28T19:01:56.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/WesZR2rXPdijBRBzqMqdNk-1920-80.jpg",
-      "summary": "The Black variant is $20 more though.",
-      "tags": []
-    },
-    {
-      "title": "This is the controller I'd go for to level up my GTA 6 experience this Cyber Monday - the best wired gamepad at its lowest ever price",
-      "link": "https://www.pcgamer.com/hardware/controllers/this-is-the-controller-id-go-for-to-level-up-my-gta-6-experience-this-black-friday-the-best-wired-gamepad-is-at-its-lowest-ever-price/",
-      "date": "2026-11-28T19:00:29.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/upkCfQeNBcNZzVdt287Z2S-1920-80.jpg",
-      "summary": "It's well worth the cable requirement for this price.",
-      "tags": []
-    },
-    {
-      "title": "I'm going to struggle to beat this RTX 5060 gaming laptop for $1,150 at Walmart this Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/im-going-to-struggle-to-beat-this-rtx-5060-gaming-laptop-for-usd1-150-this-black-friday-i-can-already-tell/",
-      "date": "2026-11-28T18:55:04.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/HpeUUatGpoLZ2YAEjhKX7N-1920-80.jpg",
-      "summary": "This one will likely give me grief, but it's a great buy for you.",
-      "tags": []
-    },
-    {
-      "title": "I wear these earbuds nearly every day and they're at a new lowest price for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/earbuds-headphones/ive-had-these-wireless-earbuds-in-my-ears-almost-every-day-for-the-past-few-months-and-theyre-at-a-new-lowest-price-for-black-friday/",
-      "date": "2026-11-28T18:54:15.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/qmNXMRSgaisRe8U3TnFD4i-1920-80.jpg",
-      "summary": "They're still my fave for handheld gaming, music, and calls.",
-      "tags": []
-    },
-    {
-      "title": "Former Nintendo Of America President Doug Bowser Blames Friend For AI Thanksgiving Post: &#8216;It Made Me Smile&#8217;",
-      "link": "https://kotaku.com/former-nintendo-of-america-president-doug-bowser-blames-friend-for-ai-thanksgiving-post-it-made-me-smile-2001001578",
-      "date": "2026-11-28T18:51:44.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2025/11/bowser-painting-1280x720.jpg",
-      "summary": "Catching heat for a feast of slop shared between Bowser, Donkey Kong and the other Bowser, the former president wishes 'the haters' a happy Thanksgiving all the same",
-      "tags": []
-    },
-    {
-      "title": "I review gaming headsets and the one I wear every day is down to $160 for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-headsets/the-magnificent-wireless-charging-gaming-headset-im-wearing-right-now-is-down-to-usd160-this-black-friday-and-my-heart-is-full-of-joy/",
-      "date": "2026-11-28T18:49:02.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/E26vxmVGEpqAQabCVhqgd5-1920-80.jpg",
-      "summary": "A gaming headset with genuine class.",
-      "tags": []
-    },
-    {
-      "title": "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Cyber Monday deal",
-      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/i-would-die-for-this-razer-hello-kitty-and-friends-wired-gaming-keyboard-but-now-i-dont-have-to-thanks-to-this-black-friday-deal/",
-      "date": "2026-11-28T18:45:05.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/r9qjebiZc57PFjF8TW7oMg-1920-80.jpg",
-      "summary": "Anything for you Hello Kitty.",
-      "tags": []
-    },
-    {
-      "title": "I'd recommend an OLED to any gamer and this 1440p, 240 Hz gaming monitor is only $269 at Walmart",
-      "link": "https://www.pcgamer.com/hardware/gaming-monitors/id-recommend-an-oled-to-any-gamer-and-this-1440p-240-hz-gaming-monitor-is-only-usd269-this-black-friday/",
-      "date": "2026-11-28T18:40:28.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/yriKF9wx7Bta7Z4s4zz3oi-1920-80.jpg",
-      "summary": "An OLED makes every game look better.",
-      "tags": []
-    },
-    {
-      "title": "After falling in love with PS5 haptic feedback in GTA 6, I'm eyeing these Cyber Monday deals on DualSense controllers",
-      "link": "https://www.pcgamer.com/hardware/controllers/after-falling-in-love-with-ps5-haptic-feedback-in-gta-6-im-eyeing-these-black-friday-deals-on-dualsense-controllers/",
-      "date": "2026-11-28T18:35:11.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/wxecAnCtWhirAMWUnxdd9o-1920-80.jpg",
-      "summary": "Adaptive triggers are my new best friends.",
-      "tags": []
-    },
-    {
-      "title": "Two of MSI's top handheld gaming PCs are discounted to $1000 for Cyber Monday with competing chips and RAM configs",
-      "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/two-of-msis-top-handheld-gaming-pcs-are-discounted-to-usd1000-for-black-friday-with-competing-chips-and-ram-configs/",
-      "date": "2026-11-28T18:32:05.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/Rsub5Pg8nL2BrBRPQiAvxK-1920-80.jpg",
-      "summary": "Pick your poison.",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
-      "date": "2026-11-28T18:29:10.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg",
-      "summary": "Try it while you can.",
-      "tags": []
-    },
-    {
-      "title": "I track gaming PC prices all year and these are my favorite high-end PC deals this Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-pcs/i-track-gaming-pc-prices-all-year-and-these-are-my-favorite-high-end-pc-deals-this-black-friday/",
-      "date": "2026-11-28T18:27:43.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/ojCSJp3QF9f8u8e24Fz3Uh-1920-80.jpg",
-      "summary": "Starting from $1,900.",
-      "tags": []
-    },
-    {
-      "title": "This RTX 5060-equipped Lenovo for $1,250 is one of the best gaming laptop deals I've seen in months",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/this-oled-equipped-lenovo-for-usd1-250-is-the-best-gaming-laptop-deal-ive-seen-in-months-as-black-friday-bears-fruit-once-more/",
-      "date": "2026-11-28T18:17:37.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/Gqv6naT9v9kALSBEWJLppa-1920-80.jpg",
-      "summary": "A wonderful pick.",
-      "tags": []
-    },
-    {
-      "title": "Japanese Monk Claims He Slipped Classified UFO Documents From NASA Into &#8217;90s PlayStation Game",
-      "link": "https://kotaku.com/japanese-monk-claims-he-slipped-classified-ufo-documents-from-nasa-into-90s-playstation-game-2001001573",
-      "date": "2026-11-28T18:03:53.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/11/catchtheUFO.jpg",
-      "summary": "1996's Yaoi Junichi Gokuhi Project UFO Wotsuie!! is a collection of interactive alien footage from an illustrious TV personality, but believers now wonder if some of the material…",
-      "tags": []
-    },
-    {
-      "title": "It's time to raise your top hat to the classiest of gaming keyboards, now with $28 off this Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/its-time-to-raise-your-top-hat-to-the-classiest-of-gaming-keyboards-now-with-usd28-off-this-black-friday/",
-      "date": "2026-11-28T18:03:23.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/kZapyDDdCsLaJcjtXKhwfh-1920-80.jpg",
-      "summary": "Or doff your cap, one of the two.",
-      "tags": []
-    },
-    {
-      "title": "Every GTA game that never came to PC, ranked",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
-      "date": "2026-11-28T18:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/8neHNYHhxRj7aR2GcKDRCV-1920-80.jpg",
-      "summary": "4K 120fps port of GTA 2 for Game Boy Color when?",
-      "tags": []
-    },
-    {
-      "title": "An audiophile-grade gaming headset for $209? I don't care how silly I'd look, I want one of these for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-headsets/an-audiophile-grade-gaming-headset-for-usd209-i-dont-care-how-silly-id-look-i-want-one-of-these-this-black-friday/",
-      "date": "2026-11-28T17:51:38.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/vqMj9ZhmvNyZudFhHQtmuE-1920-80.jpg",
-      "summary": "Audiophile and well-priced rarely go together, but here? Lovely.",
-      "tags": []
-    },
-    {
-      "title": "If you want to get better at driving in GTA 6, Razer's beast of a controller on offer for Cyber Monday is worth a look",
-      "link": "https://www.pcgamer.com/hardware/controllers/if-you-want-to-get-better-at-driving-in-gta-6-this-controller-is-the-best-upgrade-ive-made-to-my-setup/",
-      "date": "2026-11-28T17:45:33.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/yNhphCZhEZwxrY6aBbDgkH-1920-80.jpg",
-      "summary": "The Razer Wolverine V3 Pro, with its swappable stems and Hall effect sticks is peak.",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 rend-il les jeunes violents ? Une psy spécialisée répond aux questions de Jeuxvideo.com",
-      "link": "https://www.jeuxvideo.com/news/2116623/gta-6-rend-il-les-jeunes-violents-une-psy-specialisee-repond-aux-questions-de-jeuxvideo-com.htm",
-      "date": "2026-11-28T17:45:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179551/1795514146-2905-card.jpg",
-      "summary": "GTA 6 est le phénomène culturel incontournable de 2026. Tout le monde (ou presque) réagit face à la création de Rockstar Games, à commencer par les politiques avec leurs…",
-      "tags": []
-    },
-    {
-      "title": "In a peculiar turn of events, there are actually budget and mid-range gaming PCs worth the money this Cyber Monday - here are the top three I've found",
-      "link": "https://www.pcgamer.com/hardware/gaming-pcs/in-a-peculiar-turn-of-events-there-are-actually-budget-and-mid-range-gaming-pcs-worth-the-money-this-black-friday-here-are-the-top-three-ive-found/",
-      "date": "2026-11-28T17:43:10.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/AANeGEE4tvX5xCoTSkjrBh-1920-80.jpg",
-      "summary": "Starting at just $749. I didn't expect this, given 2026 prices so far.",
-      "tags": []
-    },
-    {
-      "title": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
-      "date": "2026-11-28T17:37:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/KiH98jck8q689vFzjAaGf5-1920-80.jpg",
-      "summary": "It's actually cheaper now than it was over Black Friday.",
-      "tags": []
-    },
-    {
-      "title": "Logitech’s super-competitive analog gaming mouse has $30 off for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-mice/logitechs-uber-competitive-analogue-gaming-mouse-has-just-seen-a-major-discount-slashing-usd30-off/",
-      "date": "2026-11-28T17:34:53.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/qRuxHYgaFJyDgKTsjaeaNJ-1920-80.jpg",
-      "summary": "It makes much more sense at this price now its successor is out.",
-      "tags": []
-    },
-    {
-      "title": "The RX 9070 and RTX 5070 Ti Cyber Monday PC deals are here, but you have to choose between fast RAM or lots of it",
-      "link": "https://www.pcgamer.com/hardware/gaming-pcs/black-friday-deals-have-finally-brought-mid-range-gaming-pcs-back-into-consideration-but-you-have-to-pick-your-ram-compromise/",
-      "date": "2026-11-28T17:26:46.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/aZ5nVxfzYLjq2gQvGj4L2S-1920-80.jpg",
-      "summary": "I'd go for 32 GB of DDR4, personally.",
-      "tags": []
-    },
-    {
-      "title": "Heads up! The best gaming monitor on the planet, Alienware's incredible 39-inch 5K2K RGB-stripe OLED, is $100 off for Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-monitors/heads-up-the-best-gaming-monitor-on-the-planet-alienwares-incredible-39-inch-5k2k-rgb-stripe-oled-is-usd100-off-for-black-friday/",
-      "date": "2026-11-28T17:24:56.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/2HDwjzgus4HuUaiyexAPsT-1920-80.jpg",
-      "summary": "39 inches of LG's finest.",
-      "tags": []
-    },
-    {
-      "title": "8BitDo's lovely C64-themed gaming keyboard is a third off for Cyber Monday – my daily driver for more than a year",
-      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/8bitdos-lovely-c64-themed-gaming-keyboard-is-a-third-off-for-black-friday-my-main-driver-for-more-than-a-year/",
-      "date": "2026-11-28T17:17:33.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/UrR6f89NyE5Von6BDFE9CF-1920-80.jpg",
-      "summary": "And yes, I even used its included Super Buttons.",
-      "tags": []
-    },
-    {
-      "title": "For $1,500, I'd pick this 16-core, full-fat RTX 5070 gaming laptop with 16 GB of DDR5 this Cyber Monday",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/for-usd1-500-this-black-friday-id-be-picking-up-this-16-core-full-fat-rtx-5070-gaming-laptop/",
-      "date": "2026-11-28T17:17:21.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/G8S2cUZp3dnBMnHkHdynFX-1920-80.jpg",
-      "summary": "Great for both gaming and productivity.",
-      "tags": []
-    },
-    {
-      "title": "The single best gaming mouse I've used is at its lowest ever price for Cyber Monday – lightweight, long battery life, and unrivalled quality",
-      "link": "https://www.pcgamer.com/hardware/gaming-mice/the-single-best-gaming-mouse-ive-used-is-at-its-lowest-ever-price-for-black-friday-lightweight-tons-of-battery-life-and-unrivalled-build-quality/",
-      "date": "2026-11-28T17:09:46.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/Q7tQTCcuzoV9pWprKzWgoH-1920-80.jpg",
-      "summary": "It's hard to overstate how great this mouse is.",
-      "tags": []
-    },
-    {
-      "title": "KONKR Pocket ADVANCE ICE Blue : ce qui change (et ce qui reste identique) avec cette édition limitée",
-      "link": "https://fr.ign.com/ayaneo-konkr-pocket-advance/94322/konkr-pocket-advance-ice-blue-ce-qui-change-et-ce-qui-reste-identique-avec-cette-edition-limitee",
-      "date": "2026-11-28T17:00:23.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/531c9202611271749357549_29cz.jpg",
-      "summary": "La GBA Glacier revisitée.",
-      "tags": []
-    },
-    {
-      "title": "Le Coup du Cartel GTA 6 : Comment réussir parfaitement la dernière mission du chapitre 3",
-      "link": "https://www.jeuxvideo.com/news/2117605/le-coup-du-cartel-gta-6-comment-reussir-parfaitement-la-derniere-mission-du-chapitre-3.htm",
-      "date": "2026-11-28T16:48:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179588/1795883628-2163-card.jpg",
-      "summary": "Découvrez comment finir la mission du Coup du Cartel, la dernière mission du chapitre 3 de GTA VI. Une mission avec un timer, dans laquelle vous allez devoir jouer correctement…",
       "tags": []
     },
     {
