@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T14:47:35.360Z",
+  "generatedAt": "2026-12-01T05:22:43.419Z",
   "sourceStatus": {
     "ign": "ok",
-    "gamedev": "stale",
+    "gamedev": "ok",
     "gibiz": "ok",
     "jv": "ok",
     "gameblog": "ok",
@@ -21,61 +21,61 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2026-11-30T14:27:52.000Z",
-      "kept": 14
+      "newest": "2026-11-30T18:26:10.000Z",
+      "kept": 21
     },
     "gamedev": {
-      "status": "stale",
+      "status": "ok",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "items": 50,
-      "newest": "2026-11-24T15:42:06.000Z",
-      "kept": 0
+      "newest": "2026-11-30T19:15:00.000Z",
+      "kept": 2
     },
     "gibiz": {
       "status": "ok",
       "url": "https://www.gamesindustry.biz/feed",
       "items": 100,
-      "newest": "2026-11-30T13:10:10.000Z",
-      "kept": 2
+      "newest": "2026-11-30T20:53:30.000Z",
+      "kept": 7
     },
     "jv": {
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-11-30T13:30:09.000Z",
+      "newest": "2026-11-30T20:40:07.000Z",
       "kept": 19
     },
     "gameblog": {
       "status": "ok",
       "url": "https://www.gameblog.fr/rssmap/rss_all.xml",
       "items": 13,
-      "newest": "2026-11-30T13:26:45.000Z",
+      "newest": "2026-11-30T16:25:14.000Z",
       "kept": 13
     },
     "gamekult": {
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 45,
-      "newest": "2026-11-30T13:41:00.000Z",
-      "kept": 8
+      "newest": "2026-12-01T05:00:00.000Z",
+      "kept": 10
     },
     "kotaku": {
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-11-30T13:33:46.000Z",
-      "kept": 7
+      "newest": "2026-11-30T22:11:43.000Z",
+      "kept": 19
     },
     "pcgamer": {
       "status": "fail",
-      "error": "feed too large (8 MB)",
+      "error": "feed too large (6 MB)",
       "kept": 0
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-11-30T13:00:18.000Z",
+      "newest": "2026-12-01T05:00:18.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -89,8 +89,8 @@
       "status": "ok",
       "url": "https://www.pocketgamer.biz/rss/",
       "items": 50,
-      "newest": "2026-11-30T14:00:00.000Z",
-      "kept": 10
+      "newest": "2026-11-30T15:48:00.000Z",
+      "kept": 13
     },
     "mgbiz": {
       "status": "ok",
@@ -116,12 +116,573 @@
   },
   "articles": [
     {
+      "title": "20 Years Later, the Century’s Best Sci-Fi Show Still Hits Harder Than Ever",
+      "link": "https://www.polygon.com/battlestar-galactica-unfinished-business-20th-anniversary/",
+      "date": "2026-12-01T05:00:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/battlestar-galactica-dee.jpg",
+      "summary": "Twenty years later, Battlestar Galactica’s “Unfinished Business” still devastates as Starbuck and Apollo bring their mess into the boxing ring.",
+      "tags": []
+    },
+    {
+      "title": "Mémoire cash - Pourquoi Final Fight a joué un rôle central dans l'histoire du beat'em up",
+      "link": "https://www.gamekult.com/actualite/pourquoi-final-fight-a-joue-un-role-central-dans-l-histoire-du-beat-em-up-3050873251.html",
+      "date": "2026-12-01T05:00:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873251/final-fight-memoire-73d2a1d5__800_800__395-0-1520-1124.png",
+      "summary": "Quand on a grandi dans les années 80 et 90, il est difficile de ne pas ressentir un attachement particulier pour le beat'em up. Dans Mémoire cash, nous nous sommes déjà épanchés…",
+      "tags": []
+    },
+    {
+      "title": "19 Years Later, the Best Fantasy Series of the Century Still Has the Ultimate Redemption Arc",
+      "link": "https://www.polygon.com/avatar-the-last-airbender-zuko-arc-day-of-black-sun-anniversary/",
+      "date": "2026-12-01T02:30:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/day-of-black-sun-art-avatar-the-last-airbender-373-f42f6bd4-dc1d-4b5f-9489-2cb109a68904-art.jpg",
+      "summary": "In Avatar: The Last Airbender’s “The Day of Black Sun,” Zuko confronts Fire Lord Ozai and makes the choice that defines his redemption arc.",
+      "tags": []
+    },
+    {
+      "title": "5 Xbox Games Launching in December That Deserve a Spot on Your Wishlist",
+      "link": "https://www.polygon.com/new-xbox-games-december-2026/",
+      "date": "2026-12-01T01:00:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/stage-tour-key-art.jpg",
+      "summary": "From classic platformers and rhythm games to genre-bending shooters, Xbox players have an eclectic array of choices this month",
+      "tags": []
+    },
+    {
+      "title": "'Rings of Power' Director Reveals Why He Changed The One Ring's Origin Story",
+      "link": "https://www.polygon.com/rings-of-power-stefan-schwartz/",
+      "date": "2026-12-01T00:30:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/sauron-charlie-vickers-faces-the-balrog-in-the-rings-of-power-season-3.jpg",
+      "summary": "“I’m terrified of all the Tolkien fans who are going to crucify me.”",
+      "tags": []
+    },
+    {
+      "title": "Pokémon Go Officially Returns 4 Pokémon Missing Since 2019",
+      "link": "https://www.polygon.com/pokemon-go-armored-mewtwo-clone-special-raid-day-december-2026/",
+      "date": "2026-11-30T23:27:02.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13050321/pikachu_review_lead.jpg",
+      "summary": "Clone Pokémon and Armored Mewtwo make their long-awaited return to Pokémon Go in December 2026 during a special raid day event.",
+      "tags": []
+    },
+    {
+      "title": "How to escape the Saw trap Easter egg in GTA 6",
+      "link": "https://www.polygon.com/gta-6-saw-trap-easter-egg-how-to-escape/",
+      "date": "2026-11-30T22:52:53.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap.jpg",
+      "summary": "GTA 6's Saw trap Easter egg throws Jason or Lucia into a dangerous game. Here's how to escape GTA 6's Saw trap and what you get for it",
+      "tags": []
+    },
+    {
+      "title": "Valve Is So Overwhelmed Right Now It&#8217;s Canceling The February 2027 Steam Next Fest",
+      "link": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983",
+      "date": "2026-11-30T22:11:43.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2022/04/18j1erop9hyhzjpg-e1788096089169-1280x726.jpg",
+      "summary": "The flood of new games is only getting worse",
+      "tags": []
+    },
+    {
+      "title": "Street Fighter Movie Officially Sets Streaming Release Date",
+      "link": "https://www.polygon.com/street-fighter-movie-streaming-release-date-december-2026/",
+      "date": "2026-11-30T22:10:25.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/mr_11542r.jpg",
+      "summary": "The 2026 Street Fighter movie gets a streaming release date as digital purchases arrive on Dec. 1, just six weeks after its theatrical debut.",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Wife Begs World Of Warcraft Players To Kill Her Husband So He&#8217;ll Go To Bed",
+      "link": "https://kotaku.com/wife-begs-world-of-warcraft-players-to-kill-her-husband-so-hell-go-to-bed-2001001980",
+      "date": "2026-11-30T21:58:25.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/world-of-warcraft.jpg",
+      "summary": "The viral bounty worked",
+      "tags": []
+    },
+    {
+      "title": "The Best GTA 6 Easter Eggs We’ve Seen So Far",
+      "link": "https://www.polygon.com/gta-6-easter-eggs/",
+      "date": "2026-11-30T20:54:41.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/gta6jason.JPG",
+      "summary": "Grand Theft Auto 6 features tons of celebrity cameos, pop-culture references, and nods to past Rockstar games. Here are a few of our faves.",
+      "tags": []
+    },
+    {
+      "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure",
+      "link": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
+      "date": "2026-11-30T20:53:30.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/mindseye-update.png?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "A UK YouTuber says MindsEye developer Build a Rocket Boy (BARB) is suing him for $200 million (&pound;150 million), as the studio's administrators look to litigation to help repay…",
+      "tags": []
+    },
+    {
+      "title": "This Is One Of The Most In-Depth Looks At Why Dragon Age: The Veilguard’s Development Was So Tumultuous",
+      "link": "https://kotaku.com/dragon-age-veilguard-bioware-dreadwolf-solas-development-canceled-2001001974",
+      "date": "2026-11-30T20:45:08.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2025/06/07af7ecb1a606d9c8805d9792fc34fef-1280x720.jpg",
+      "summary": "Mark Darrah says that The Veilguard begins around when the original game pitch would have ended",
+      "tags": []
+    },
+    {
+      "title": "Mario Kart World : on a essayé les 8 \"nouveaux\" circuits gratuits. On vous dit s'il valent le coup",
+      "link": "https://www.jeuxvideo.com/news/2117794/mario-kart-world-on-a-essaye-les-8-nouveaux-circuits-gratuits-on-vous-dit-s-il-valent-le-coup.htm",
+      "date": "2026-11-30T20:40:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179605/1796054865-4980-card.jpg",
+      "summary": "Nintendo a déployé la semaine dernière la mise à jour gratuite 1.9.0 de Mario Kart World sur Switch 2, ajoutant huit variantes de circuits, deux rallyes Survie et un mode Replay…",
+      "tags": [
+        "patch"
+      ]
+    },
+    {
+      "title": "Phantom Blade Zero Developer Officially Confirms DLC Is on the Way",
+      "link": "https://www.polygon.com/phantom-blade-zero-dlc-in-development/",
+      "date": "2026-11-30T20:28:59.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/phantombladezero_review_pose_11.jpg",
+      "summary": "Phantom Blade Zero developer S-Game is working on more content for the wuxia action game as it's launch is just the beginning.",
+      "tags": []
+    },
+    {
+      "title": "Phantom Blade Zero Already Has &#8216;New Gameplay Content&#8217; In Development: &#8216;The Stories Of Phantom Blade Will Continue To Unfold&#8217;",
+      "link": "https://kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970",
+      "date": "2026-11-30T20:18:15.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/10/phantom-blade-0-header-1280x720.jpg",
+      "summary": "The hit action game has reached a 96 percent positive rating on Steam",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
+      "link": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
+      "date": "2026-11-30T20:14:23.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg",
+      "summary": "Bloomberg's Jason Schreier has revealed that Rockstar isn't moving on to a new game just yet",
+      "tags": []
+    },
+    {
+      "title": "There&#8217;s Still Time To Play One Of 2026&#8217;s Most Overlooked And Clever Metroidvanias",
+      "link": "https://kotaku.com/theres-still-time-to-play-one-of-2026s-most-overlooked-and-clever-metroidvanias-2001000381",
+      "date": "2026-11-30T19:30:46.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/echo_weaver_main.jpg",
+      "summary": "The time loop adventure Echo Weaver was understandably but unjustly swamped by November’s two massive releases.",
+      "tags": []
+    },
+    {
+      "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
+      "link": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+      "date": "2026-11-30T19:15:00.000Z",
+      "sourceId": "gamedev",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt6cd41aacb7b48308/6b0dbf422ccec96996e49534/duneawakening.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Despite active work and Tencent majority ownership, the studio filed for insolvency with German authorities.",
+      "tags": []
+    },
+    {
+      "title": "Les joueurs d'Assassin's Creed peuvent gagner 500 000 dollars dans la vraie vie, sans bouger de chez eux",
+      "link": "https://www.jeuxvideo.com/news/2117667/les-joueurs-d-assassin-s-creed-peuvent-gagner-500-000-dollars-dans-la-vraie-vie-sans-bouger-de-chez-eux.htm",
+      "date": "2026-11-30T19:10:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179603/1796033154-1712-card.jpg",
+      "summary": "Pour accompagner le succès d'Assassin's Creed Black Flag Resynced, Ubisoft lancen une chasse au trésor grandeur nature. Avec un vrai butin de 500 000 dollars enfoui dans les…",
+      "tags": []
+    },
+    {
+      "title": "What The Hell, GTA 6, Why Won&#8217;t You Let Me Steal The Giant Balloon?",
+      "link": "https://kotaku.com/what-the-hell-gta-6-why-wont-you-let-me-steal-the-giant-balloon-2001001945",
+      "date": "2026-11-30T19:00:45.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/balloon-1280x720.jpg",
+      "summary": "Deflated",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+      "link": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
+      "date": "2026-11-30T18:35:30.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/gta-6-drinks.webp?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "Grand Theft Auto 6 accounted for more than 40% of all playtime on PS5 in the US and Xbox Series X/S worldwide during its launch week.",
+      "tags": []
+    },
+    {
+      "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
+      "link": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
+      "date": "2026-11-30T18:30:19.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/Jason_Duval_12-1280x720.jpg",
+      "summary": "Rockstar isn't going to make you wait a decade to play new GTA content",
+      "tags": []
+    },
+    {
+      "title": "Images de Dragon Quest Monsters sur Switch 2",
+      "link": "https://fr.ign.com/dragon-quest-monsters-the-withered-world/94358/images-de-dragon-quest-monsters-sur-switch-2",
+      "date": "2026-11-30T18:26:10.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/img-1737_qv5c.jpg",
+      "summary": "Images de Dragon Quest Monsters sur Switch 2",
+      "tags": []
+    },
+    {
+      "title": "Test Dragon Quest Monsters : Le royaume de Boisflétri - une aventure familiale qui mise tout sur ses monstres...et son historique",
+      "link": "https://fr.ign.com/dragon-quest-monsters-the-withered-world/94353/test-dragon-quest-monsters-le-royaume-de-boisfletri-une-aventure-familiale-qui-mise-tout-sur-ses-mon",
+      "date": "2026-11-30T18:26:10.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/dqmtww-1-ll-68085_h311.jpg",
+      "summary": "Une aventure familiale qui mise tout sur ses monstres...et son historique Une aventure familiale dont l&#x27;identité historique constitue le point d&#x27;intérêt principal.",
+      "tags": []
+    },
+    {
+      "title": "Avec son dernier patch, Rockstar supprime le bug qui permettait de faire tourner GTA 6 en 60 fps sur Xbox",
+      "link": "https://fr.ign.com/grand-theft-auto-6/94359/avec-son-dernier-patch-rockstar-supprime-le-bug-qui-permettait-de-faire-tourner-gta-6-en-60-fps-sur",
+      "date": "2026-11-30T18:05:23.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/r/rockstar-k/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch_pfd3.jpg",
+      "summary": "30 fps à jamais.",
+      "tags": [
+        "patch"
+      ]
+    },
+    {
+      "title": "Man Commits GTA-Style Crime Spree And Says He’s ‘Jason Duval’ When He’s Caught",
+      "link": "https://kotaku.com/grand-theft-auto-6-gta-6-jason-duval-crimes-arrest-2001001952",
+      "date": "2026-11-30T18:00:37.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/jasoncropped-1280x701.jpg",
+      "summary": "Busted",
+      "tags": []
+    },
+    {
+      "title": "Les joueurs PC sont frustrés de ne pas jouer à GTA 6, ils se rabattent sur ce jeu à 15€ noté 19/20",
+      "link": "https://www.jeuxvideo.com/news/2117693/les-joueurs-pc-sont-frustres-de-ne-pas-jouer-a-gta-6-ils-se-rabattent-sur-ce-jeu-a-15-note-19-20.htm",
+      "date": "2026-11-30T17:45:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179604/1796041733-6130-card.jpg",
+      "summary": "Privés de GTA 6 sur leur machine, les joueurs PC transforment leur frustration en un afflux massif vers Red Dead Redemption 2, propulsé à plus de 105 000 joueurs simultanés sur…",
+      "tags": []
+    },
+    {
+      "title": "The Wildest Sex Scene In GTA 6 Isn’t Between Jason And Lucia",
+      "link": "https://kotaku.com/grand-theft-auto-6-sex-scenes-jason-raina-bdsm-dominatrix-wrestle-2001001939",
+      "date": "2026-11-30T17:30:08.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/jasonmotel-1280x720.jpg",
+      "summary": "20 years after ‘Hot Coffee,’ Grand Theft Auto has a new playable sex mini-game",
+      "tags": []
+    },
+    {
+      "title": "We Finally Have A Trailer For Star Wars: Starfighter And It Looks Like A Blast",
+      "link": "https://kotaku.com/we-finally-have-a-trailer-for-star-wars-starfighter-and-it-looks-like-a-blast-2001001951",
+      "date": "2026-11-30T17:28:32.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/Star-wars-teaser-1280x720.jpg",
+      "summary": "Fast-paced starship combat seems to be a big part of Star Wars: Starfighter starring Ryan Gosling",
+      "tags": []
+    },
+    {
+      "title": "Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200",
+      "link": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
+      "date": "2026-11-30T17:26:40.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/Jason_and_Lucia_08.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "Grand Theft Auto 6: The Album has debuted at number one on the Billboard 200. No video game soundtrack had previously made it into the US albums chart's top 20, let alone topped…",
+      "tags": []
+    },
+    {
+      "title": "Disney dévoile le premier trailer de Star Wars Starfighter",
+      "link": "https://fr.ign.com/star-wars-starfighter-1/94357/disney-devoile-le-premier-trailer-de-star-wars-starfighter",
+      "date": "2026-11-30T17:13:52.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/d/disney-deb/disney-debuts-first-star-wars-starfighter-trailer_eyxk.jpg",
+      "summary": "Hypervitesse !",
+      "tags": []
+    },
+    {
+      "title": "Un fan de Baldur's Gate 3 ajoute tout un tas de nouvelles romances au jeu",
+      "link": "https://fr.ign.com/baldurs-gate-3/94354/un-fan-de-baldurs-gate-3-ajoute-tout-un-tas-de-nouvelles-romances-au-jeu",
+      "date": "2026-11-30T17:09:53.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/a/a-baldurs-/a-baldurs-gate-3-fan-is-adding-a-bunch-of-new-romance-conten_2ygw.jpg",
+      "summary": "Des calins après la bagarre.",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 : la mise à jour du 30 novembre apporte 120 correctifs et met fin au mythe des 60 images par seconde sur Xbox Series",
+      "link": "https://www.gamekult.com/actualite/gta-6-la-mise-a-jour-du-30-novembre-apporte-120-correctifs-et-met-fin-au-mythe-des-60-images-par-seconde-sur-xbox-series-3050873273.html",
+      "date": "2026-11-30T17:05:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873273/gta-6-la-mise-a-jour-du-30-novembre-apporte-120-correctifs-c95d73db__800_800__389-0-1469-1080.jpg",
+      "summary": "Rockstar Games aura beau impliquer des milliers de personnes sur son jeu, un monde aussi complexe que celui de Grand Theft Auto VI ne saurait s'en tirer à bon compte sans quelques…",
+      "tags": [
+        "patch"
+      ]
+    },
+    {
+      "title": "GTA 6 Is Dominating Console Game Time In A Way Nothing Else Ever Has",
+      "link": "https://kotaku.com/gta6-grand-theft-auto-vi-ps5-xbox-charts-console-games-rockstar-2001001915",
+      "date": "2026-11-30T17:00:11.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/gta-charts-1280x720.jpg",
+      "summary": "You could go so far as to argue that the game is performing quite well",
+      "tags": []
+    },
+    {
+      "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
+      "link": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+      "date": "2026-11-30T16:55:06.000Z",
+      "sourceId": "gamedev",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt7f089a682a4d2b3f/6a8f2482d21c5b5ea46d2c7a/gtaviraulbautistafeatured.png?width=720&quality=80&disable=upscale",
+      "summary": "Rockstar employees who voted “nay” on union recognition expressed frustration over IWGB statements about their employer.",
+      "tags": []
+    },
+    {
+      "title": "Spec Ops The Line dev Yager files for bankruptcy",
+      "link": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+      "date": "2026-11-30T16:43:50.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/yager-new-logo.webp?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "Yager Development, the German studio behind acclaimed shooter Spec Ops: The Line, has filed a preliminary notice of insolvency with the German authorities. The studio, which…",
+      "tags": []
+    },
+    {
+      "title": "Forget Crime, I Just Spent Hours Lost In The Swamp Pursuing GTA 6&#8242;s Wacky Conspiracy Theories",
+      "link": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
+      "date": "2026-11-30T16:30:28.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/skunk-ape-1280x720.jpg",
+      "summary": "Skunk Ape is real and I'm gonna catch him",
+      "tags": []
+    },
+    {
+      "title": "GUIDE GTA 6 : la liste de toutes les armes pour la chasse et où les trouver",
+      "link": "https://www.gameblog.fr/jeu-video/ed/soluces/gta-6-liste-arme-chasse-emplacement-727879?utm_source=RSS",
+      "date": "2026-11-30T16:25:14.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img//_6a96be835c423.jpg",
+      "summary": "Pour devenir un expert en chasse dans GTA 6, encore faut-il avoir les armes adéquats. Découvrez la liste de celles préconisées pour chasser et où les trouver avec notre guide.",
+      "tags": []
+    },
+    {
+      "title": "GTA est plus fort que Pokémon et Call of Duty, mais cette légende du jeu vidéo le dépasse toujours",
+      "link": "https://www.jeuxvideo.com/news/2117685/gta-est-plus-fort-que-pokemon-et-call-of-duty-mais-cette-legende-du-jeu-video-le-depasse-toujours.htm",
+      "date": "2026-11-30T16:15:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179605/1796049429-2399-card.jpg",
+      "summary": "Le lancement hors norme de GTA 6 vient de bouleverser le classement au sommet de l'industrie du jeu vidéo. En quelques jours seulement, la saga de Rockstar Games a bousculé un…",
+      "tags": []
+    },
+    {
+      "title": "As EA Wipes BioWare’s History From The Internet, Fans Make Moves To Preserve It",
+      "link": "https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910",
+      "date": "2026-11-30T16:00:59.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2025/11/mass-effect-krogan-civil-war-1.jpg",
+      "summary": "The #SaveMassEffect movement is salvaging things EA is destroying",
+      "tags": []
+    },
+    {
+      "title": "Test Warhammer 40.000 : Dawn of War 4 sur PC",
+      "link": "https://www.jeuxvideo.com/test/2117777/warhammer-40-000-dawn-of-war-iv-est-capable-de-convaincre-tout-le-monde-les-fans-comme-les-profanes.htm",
+      "date": "2026-11-30T16:00:36.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179605/1796052869-9506-card.jpg",
+      "summary": "Une planète déserte où plus rien ne peut vivre, du sable et de la neige à perte de vue… Et 4 factions qui empilent les cadavres. Parfois pour des raisons qui paraissent futiles…",
+      "tags": []
+    },
+    {
+      "title": "DLC Disney Dreamlight Valley The Keepsake Sea Disney Dreamlight Valley : comment débloquer Wendy ?",
+      "link": "https://www.jeuxvideo.com/news/2117790/dlc-disney-dreamlight-valley-the-keepsake-sea-disney-dreamlight-valley-comment-debloquer-wendy.htm",
+      "date": "2026-11-30T16:00:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179605/1796053242-176-card.jpg",
+      "summary": "Wendy a fait son apparition dans le nouveau DLC de Disney Dreamlight Valley. Pour l'obtenir, vous devez avancer dans les quêtes d'histoire de la Mer des Souvenirs afin de…",
+      "tags": []
+    },
+    {
+      "title": "Rockstar vient de supprimer le bug qui permettait de jouer à GTA 6 en vue FPS - une décision qui ne fait pas l'unanimité",
+      "link": "https://fr.ign.com/grand-theft-auto-6/94347/rockstar-vient-de-supprimer-le-bug-qui-permettait-de-jouer-a-gta-6-en-vue-fps-une-decision-qui-ne-fa",
+      "date": "2026-11-30T15:58:15.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/r/rockstar-j/rockstar-just-killed-the-gta-6-first-person-glitch-sparking_pd17.jpg",
+      "summary": "Déso pas déso les gars.",
+      "tags": []
+    },
+    {
+      "title": "Unreal drops Blueprints and why the games industry needs D2C estimates | Week in Mobile Games podcast",
+      "link": "https://www.pocketgamer.biz/unreal-drops-blueprints-and-why-the-games-industry-needs-d2c-estimates-week-in-mobile-games-podcast/",
+      "date": "2026-11-30T15:48:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142425/90379/week-in-mobile-games-112_l660.jpg",
+      "summary": "PocketGamer.biz head of content Craig Chapple and deputy editor Paige Cook talk through the latest games industry news on the 112th episode of the Week in Mobile Games Podcast. On…",
+      "tags": []
+    },
+    {
+      "title": "State of Play: MENA's fast-growing games industry",
+      "link": "https://www.pocketgamer.biz/state-of-play-menas-fast-growing-games-industry/",
+      "date": "2026-11-30T15:47:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142437/90385/mena-region-report_l660.jpg",
+      "summary": "Learn more about the MENA region when Pocket Gamer Connects returns to Dubai and Jordan next year. Stay tuned for further announcements. You can also read our Top 30 MENA Game…",
+      "tags": []
+    },
+    {
+      "title": "\"We need to remain the authors of our culture\": Geogrify's Kate Edwards on AI and the future of games",
+      "link": "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/",
+      "date": "2026-11-30T15:46:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142381/90364/kate-edwards-4-1_l660.jpg",
+      "summary": "Kate Edwards has spent more than 30 years helping games avoid cultural missteps around the world. \"Localisation helps players understand a game,\" the Geogrify CEO and former…",
+      "tags": []
+    },
+    {
+      "title": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: &#8216;Why Would They Do That?&#8217;",
+      "link": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
+      "date": "2026-11-30T15:45:30.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2025/05/feed8131c865d8e6c207e1b96f96096e-1280x720.jpg",
+      "summary": "The studio also patched out a less-useful glitch that removed the framerate limit on Xbox as part of a massive update",
+      "tags": [
+        "patch"
+      ]
+    },
+    {
+      "title": "Monster Hunter Outlanders makes $20m in first month",
+      "link": "https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/",
+      "date": "2026-11-30T15:35:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142438/90384/monster-hunter-outlanders-stylia-trailer_l660.jpg",
+      "summary": "TiMi Studio Group's Monster Hunter Outlanders has generated $20 million in net player spending during its first month on iOS and Android. The action title was first revealed in…",
+      "tags": []
+    },
+    {
+      "title": "Yep, certains aléas météorologiques rendent le pilotage de véhicules aériens plus difficile dans GTA 6",
+      "link": "https://fr.ign.com/grand-theft-auto-6/94348/yep-certains-aleas-meteorologiques-rendent-le-pilotage-de-vehicules-aeriens-plus-difficile-dans-gta",
+      "date": "2026-11-30T15:32:51.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/y/yes-differ/yes-different-weather-effects-make-it-harder-to-pilot-aircra_7ese.jpg",
+      "summary": "Un ciel pas si dégagé, finalement.",
+      "tags": []
+    },
+    {
+      "title": "Dragon Quest Monsters : Le royaume de Boisflétri : que vaut le dernier Pokémon-like en tour par tour de l'année ?",
+      "link": "https://www.gameblog.fr/jeu-video/ed/story/dragon-quest-monsters-4-avis-test-727873?utm_source=RSS",
+      "date": "2026-11-30T15:17:41.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img//_6a2915a805950.webp",
+      "summary": "A défaut d’un véritable test de Dragon Quest Monsters : Le royaume de Boisflétri, on vous livre notre avis après une vingtaine d'heure de jeu et de nombreuses fusions.",
+      "tags": []
+    },
+    {
+      "title": "Watching People React To Ocarina Of Time’s Big Twist Is Beautiful",
+      "link": "https://kotaku.com/legend-zelda-ocarina-time-zelda-sheik-reveal-reaction-2001001896",
+      "date": "2026-11-30T15:15:49.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/IMG_1780-1280x720.jpg",
+      "summary": "The Switch 2 remake is giving a new generation a chance to be surprised",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 vous permet de complètement foirer l'un des moments les plus stylés du jeu",
+      "link": "https://fr.ign.com/grand-theft-auto-6/94346/gta-6-vous-permet-de-completement-foirer-lun-des-moments-les-plus-styles-du-jeu",
+      "date": "2026-11-30T15:11:16.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/g/gta-6-lets/gta-6-lets-you-completely-mess-up-one-of-the-most-hype-parts_x5dc.jpg",
+      "summary": "Busted.",
+      "tags": []
+    },
+    {
+      "title": "Hollow Knight : Silksong : Tout ce qu'il faut savoir sur le DLC Sea of Sorrow, il sort le 11 décembre",
+      "link": "https://www.jeuxvideo.com/news/2117666/hollow-knight-silksong-tout-ce-qu-il-faut-savoir-sur-le-dlc-sea-of-sorrow-il-sort-le-11-decembre.htm",
+      "date": "2026-11-30T15:09:40.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179605/1796050236-7491-card.jpg",
+      "summary": "This is not a drill ! Il va bientôt falloir ressortir votre Aiguille et reprendre quelques cours de pogo. Team Cherry nous invite à replonger dans l'univers de Pharloom…",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Ratatan : l'héritier spirituel de Patapon a atteint 200 000 ventes",
+      "link": "https://www.gamekult.com/actualite/ratatan-l-heritier-spirituel-de-patapon-a-atteint-200-000-ventes-3050873269.html",
+      "date": "2026-11-30T15:06:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873269/79c7d19a__800_800__52-0-1133-1080.jpg",
+      "summary": "Après une jolie phase d'accès anticipé, le Patapon-like Ratatan — quelle phrase de dingue — a réussi à surnager dans la mêlée de l'automne 2026 et valide officiellement les 200…",
+      "tags": []
+    },
+    {
+      "title": "GUIDE GTA 6 : la liste de tous les poissons à pêcher, des leurres et où les trouver",
+      "link": "https://www.gameblog.fr/jeu-video/ed/soluces/gta-6-liste-poissons-leurres-peche-727835?utm_source=RSS",
+      "date": "2026-11-30T15:02:15.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/721799_6a913af1302e1.jpg",
+      "summary": "Partez à la recherche des 35 poissons de Leonida avec notre guide GTA 6. On vous donne la liste complète mais aussi des leurres et on vous explique comment pêcher dans le jeu.",
+      "tags": []
+    },
+    {
+      "title": "Tamatem signs Xsolla deal to explore payments in Azerbaijan and Central Asia",
+      "link": "https://www.pocketgamer.biz/tamatem-signs-xsolla-deal-to-explore-payments-in-azerbaijan-and-central-asia/",
+      "date": "2026-11-30T15:01:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142440/90386/tamatem-and-xsolla_l660.jpg",
+      "summary": "Tamatem Games has signed an agreement with Xsolla to explore bringing its Tamatem Plus payment solutions to Azerbaijan and Central Asia. The agreement follows a visit to Baku…",
+      "tags": []
+    },
+    {
+      "title": "UK games media brand GameCentral shuts down after 23 years",
+      "link": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
+      "date": "2026-11-30T14:49:40.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/metro-gamecentra-1024x542.webp?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "UK newspaper Metro has closed its gaming section GameCentral, ending a 23-year run for the latter brand.",
+      "tags": []
+    },
+    {
+      "title": "Bethesda Boss Says &#8216;Nobody&#8217;s Forcing Anybody to Build Anything They Don&#8217;t Want To&#8217;",
+      "link": "https://kotaku.com/bethesda-boss-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-2001001893",
+      "date": "2026-11-30T14:49:29.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2024/04/46fa7f8c5e6b9e31f789f7902ee6515d.jpg",
+      "summary": "My 'nobody's forcing anybody' t-shirt has people asking a lot of questions already answered by the shirt",
+      "tags": []
+    },
+    {
+      "title": "GUIDE GTA 6 : codes, voitures et armes uniques... toutes les opérations illégales Kolt & Associates et comment les réussir à 100%",
+      "link": "https://www.gameblog.fr/jeu-video/ed/soluces/gta-6-guide-operation-illegale-kolt-associates-727811?utm_source=RSS",
+      "date": "2026-11-30T14:46:50.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/soluces/727811_6b0d88612d37b.jpg",
+      "summary": "Second gang de GTA 6, les Kolt & Associates ont pas moins de 5 bases d'opération illégales. Voici où les trouver et comment les braquer pour ne rien manquer et récupérer les armes…",
+      "tags": []
+    },
+    {
       "title": "Vivo X500 Ultra : le seul rescapé des photophones Ultra chinois en 2027 ?",
       "link": "https://fr.ign.com/vivo-x500-ultra/94349/vivo-x500-ultra-le-seul-rescape-des-photophones-ultra-chinois-en-2027",
       "date": "2026-11-30T14:27:52.000Z",
       "sourceId": "ign",
       "image": "https://sm.ign.com/ign_fr/screenshot/default/vivo-x300-ultra-chine-1_xcgr.jpg",
       "summary": "Vivo garde le cap Ultra.",
+      "tags": []
+    },
+    {
+      "title": "Outil coupant GTA 6 : Comment débloquer la disqueuse pour ouvrir les portes de conteneur ?",
+      "link": "https://www.jeuxvideo.com/news/2117752/outil-coupant-gta-6-comment-debloquer-la-disqueuse-pour-ouvrir-les-portes-de-conteneur.htm",
+      "date": "2026-11-30T14:15:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179605/1796046162-9382-card.jpg",
+      "summary": "Impossible de forcer les conteneurs maritimes verrouillés de Leonida lors de vos premières heures de jeu ? Un outil de découpe indispensable se débloque pourtant au fil de…",
       "tags": []
     },
     {
@@ -226,24 +787,6 @@
       "tags": []
     },
     {
-      "title": "37 Years Ago, Bill Watterson Sent Stupendous Man On a Battle Against the Evils of Homework",
-      "link": "https://www.polygon.com/calvin-hobbes-best-stupendous-man/",
-      "date": "2026-11-30T13:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-scientific-progress-goes-boink-interior-art.jpg",
-      "summary": "Three pages of reading?! TYRANNY",
-      "tags": []
-    },
-    {
-      "title": "\"We need to remain the authors of our culture\": Geogrify's Kate Edwards on AI and the future of games",
-      "link": "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/",
-      "date": "2026-11-30T13:00:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142381/90364/kate-edwards-4-1_l660.jpg",
-      "summary": "Kate Edwards has spent more than 30 years helping games avoid cultural missteps around the world. \"Localisation helps players understand a game,\" the Geogrify CEO and former…",
-      "tags": []
-    },
-    {
       "title": "La mise à jour 01.003.000 de GTA 6 est dispo — découvrez la patch note complète",
       "link": "https://fr.ign.com/grand-theft-auto-6/94339/la-mise-a-jour-01003000-de-gta-6-est-dispo-mais-sans-patch-note",
       "date": "2026-11-30T12:46:20.000Z",
@@ -282,15 +825,6 @@
       "tags": []
     },
     {
-      "title": "Red Dead Redemption 2 Officially Hits New Record Amid GTA 6 Frenzy",
-      "link": "https://www.polygon.com/red-dead-redemption-2-rdr-steam-concurrent-player-record-peak/",
-      "date": "2026-11-30T12:16:20.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/red-dead-2-anniversary-2025-2.jpg",
-      "summary": "PC players have been clinging to other modern Rockstar Games while waiting for GTA 6 to launch on PC.",
-      "tags": []
-    },
-    {
       "title": "Bravado Gauntlet Hellfire GTA 6 : Où trouver vette voiture pour Randy ?",
       "link": "https://www.jeuxvideo.com/news/2117686/bravado-gauntlet-hellfire-gta-6-ou-trouver-vette-voiture-pour-randy.htm",
       "date": "2026-11-30T12:15:08.000Z",
@@ -306,15 +840,6 @@
       "sourceId": "gamekult",
       "image": "https://cdn.gamekult.com/optim/images/news/30/3050873266/719fccc3__800_800__599-206-1462-1069.jpg",
       "summary": "Annulé en 2019 chez Electronic Arts, le projet « Star Wars Orca » aurait dû être un avant-goût de Star Wars Outlaws, avec de larges mondes ouverts à explorer et dévaliser dans la…",
-      "tags": []
-    },
-    {
-      "title": "Simon Pegg Speaks Up for Rings of Power as Fans Split Over the Fantasy Series",
-      "link": "https://www.polygon.com/simon-pegg-defends-ring-of-power/",
-      "date": "2026-11-30T12:04:24.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/sauron-balrog.jpg",
-      "summary": "Balrog actor for 'Rings of Power' addresses fan controversy over the creative differences of Amazon's fantasy series.",
       "tags": []
     },
     {
@@ -412,15 +937,6 @@
       "tags": []
     },
     {
-      "title": "Apple’s Sci-Fi Thriller Masterpiece Has One of the Best Follow-up Seasons of TV Ever",
-      "link": "https://www.polygon.com/severance-season-2-best-tv-seasons/",
-      "date": "2026-11-30T11:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/03/Severance_Photo_021014.jpg",
-      "summary": "Dan Erickson's 2022 sci-fi thriller gave us one of the best seasons in TV history. Then he did it again in 2025.",
-      "tags": []
-    },
-    {
       "title": "The world's Top Game Makers revealed in our Top 50 Global and Top 30 Regional guides",
       "link": "https://www.pocketgamer.biz/the-worlds-top-game-makers-revealed-in-our-top-50-global-and-top-30-regional-guides/",
       "date": "2026-11-30T11:00:00.000Z",
@@ -472,15 +988,6 @@
       "sourceId": "ign",
       "image": "https://sm.ign.com/ign_fr/news/d/disneys-he/disneys-hexed-bombs-in-theaters-with-57-million-box-office-d_8du2.png",
       "summary": "La magie n&#x27;a malheureusement pas opérée...",
-      "tags": []
-    },
-    {
-      "title": "Fortnite Event Teaser Might Officially Give Away Captain X's True Identity",
-      "link": "https://www.polygon.com/fortnite-event-captain-x-teaser-toronto-drake/",
-      "date": "2026-11-30T10:26:41.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
-      "summary": "Epic Games put a billboard in Toronto to promote the upcoming Fortnite live event, but it may have just unveiled Captain X's true self.",
       "tags": []
     },
     {
@@ -547,15 +1054,6 @@
       "tags": []
     },
     {
-      "title": "GOG vous offre un jeu gratuit bien noté à garder à vie, voici quand et comment le récupérer",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/gog-jeu-gratuit-dead-age-2-727786?utm_source=RSS",
-      "date": "2026-11-30T09:57:12.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/602120_66cf316cd675b.jpg",
-      "summary": "Surprise ! GOG a lâché ce weekend un nouveau jeu gratuit à conserver à vie. A condition du moins qu’il soit réclamé avant la fin de l’offre, qui se termine très bientôt.",
-      "tags": []
-    },
-    {
       "title": "Reina de Tekken 8 prend date dans Fatal Fury : City of the Wolf, la saison 4 commencera en janvier avec un revenant",
       "link": "https://www.gamekult.com/actualite/reina-de-tekken-8-prend-date-dans-fatal-fury-city-of-the-wolf-la-saison-4-commencera-en-janvier-avec-un-revenant-3050873263.html",
       "date": "2026-11-30T09:50:00.000Z",
@@ -591,42 +1089,6 @@
       "sourceId": "ign",
       "image": "https://sm.ign.com/ign_fr/news/r/red-dead-r/red-dead-redemption-2-reaches-new-steam-player-peak-as-rocks_v7bj.jpg",
       "summary": "On se remet en selle.",
-      "tags": []
-    },
-    {
-      "title": "Si vous attendez Assassin's Creed Hexe, le jeu le plus sombre, une mauvaise nouvelle semble avoir leaké et ce n'est pas la seule",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/assassins-creed-hexe-date-2028-leak-727763?utm_source=RSS",
-      "date": "2026-11-30T09:20:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/712394_69a548e6c487e.jpg",
-      "summary": "La mauvaise nouvelle que tout le monde redoute pour Assassin's Creed Hexe continue de se confirmer officieusement par le biais d'un journaliste visiblement bien informé.",
-      "tags": []
-    },
-    {
-      "title": "GUIDE GTA 6 :  codes, armes uniques… toutes les opérations illégales des Kingfishers. Où les trouver et comment les réussir parfaitement",
-      "link": "https://www.gameblog.fr/jeu-video/ed/soluces/gta-6-guide-operation-illegale-kingfishers-code-armes-727755?utm_source=RSS",
-      "date": "2026-11-30T09:15:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/soluces/727755_6b0d3a671822d.jpg",
-      "summary": "GTA 6 vous demande de braquer toutes les opérations illégales du jeu, mais ce n'est pas aussi simple. Voici où trouver et comment réussir parfaitement toutes les bases illégales…",
-      "tags": []
-    },
-    {
-      "title": "Disney+ : toutes les nouveautés de la semaine, avec un film récent événement",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/disney-sorties-semaine-decembre-2026-s1-727769?utm_source=RSS",
-      "date": "2026-11-30T09:10:43.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/675662_67c9668a8834a.jpg",
-      "summary": "Quels seront les nouveaux films et séries Disney+ de cette semaine ? Voici toute la programmation confirmée à ce jour, en attendant l’agenda de décembre 2026.",
-      "tags": []
-    },
-    {
-      "title": "57 Years Later, One of John Wayne’s Greatest Westerns Is Streaming for Free",
-      "link": "https://www.polygon.com/true-grit-1969-free-on-streaming/",
-      "date": "2026-11-30T09:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/true-grit.jpg",
-      "summary": "The 1969 John Wayne Western True Grit is free to stream on Pluto TV. Check out the Oscar-winning film with one of cinema’s best heroes",
       "tags": []
     },
     {
@@ -684,15 +1146,6 @@
       "tags": []
     },
     {
-      "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
-      "link": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
-      "date": "2026-11-30T07:11:09.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
-      "summary": "The Raiden Science Foundation's Mortal Kombat-themed auction and fundraiser aims to raise at least $500,000 by the end of the year",
-      "tags": []
-    },
-    {
       "title": "Fable revendique plus de 150 000 lignes de dialogues doublées, mais pas en français",
       "link": "https://www.gamekult.com/actualite/fable-revendique-plus-de-150-000-lignes-de-dialogues-doublees-mais-pas-en-francais-3050873256.html",
       "date": "2026-11-30T06:17:00.000Z",
@@ -728,170 +1181,6 @@
       "sourceId": "jv",
       "image": "https://image.jeuxvideo.com/medias-lg/179579/1795794735-5949-card.jpg",
       "summary": "Les toucans sont apparus avec le tout nouveau DLC The Keepsake Sea de Disney Dreamlight Valley. Vous pouvez les rencontrer dès le début de l'extension puisqu'ils sont présents…",
-      "tags": []
-    },
-    {
-      "title": "Quel est le meilleur Donkey Kong Country sur Super Nintendo ? Le choix difficile des fans de rétrogaming",
-      "link": "https://www.jeuxvideo.com/news/2116456/quel-est-le-meilleur-donkey-kong-country-sur-super-nintendo-le-choix-difficile-des-fans-de-retrogaming.htm",
-      "date": "2026-11-30T05:05:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179545/1795445765-7077-card.jpg",
-      "summary": "Trois jeux cultes de la Super Nintendo, trois philosophies de plateforme, mais une seule couronne. Entre le choc visuel de 1994, la maîtrise chirurgicale de 1995 et l'ambition…",
-      "tags": []
-    },
-    {
-      "title": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release",
-      "link": "https://www.polygon.com/sekiro-no-defeat-anime-movie-2027-release-series/",
-      "date": "2026-11-30T04:08:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/15977804/cover.jpg",
-      "summary": "Sekiro: No Defeat has a new confirmed streaming date on Crunchyroll, where it will be released as an 8-episode anime — not a movie.",
-      "tags": []
-    },
-    {
-      "title": "Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
-      "link": "https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/",
-      "date": "2026-11-30T03:38:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22948606/MES7050_comp_v151.1034_R2_COMP.jpg",
-      "summary": "Kit Harington's Black Knight isn't returning to the MCU any time soon, the actor says, shooting down rumors of a Midnight Sons Marvel movie.",
-      "tags": []
-    },
-    {
-      "title": "31 Years Later, Brad Pitt’s Greatest Crime Thriller Is Free to Stream",
-      "link": "https://www.polygon.com/david-fincher-seven-free-to-stream/",
-      "date": "2026-11-30T03:00:27.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/msdseve_ec005.jpg",
-      "summary": "David Fincher's noir detective thriller Seven is free to stream on Pluto TV, starring Brad Pitt and Morgan Freeman",
-      "tags": []
-    },
-    {
-      "title": "Steam Temporarily Delists Cult Shooter After Original Designer Demands It Be Made Free Of Charge",
-      "link": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716",
-      "date": "2026-11-30T01:16:19.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/11/youareempty.jpg",
-      "summary": "The Soviet-inspired You Are Empty is having its own bit of Cold War intrigue as the current publisher and original creator feud on the game's Steam page about the true ownership",
-      "tags": []
-    },
-    {
-      "title": "Noté 17/20, ce jeu est à -40% sur Steam",
-      "link": "https://www.jeuxvideo.com/news/2117319/note-17-20-ce-jeu-est-a-40-sur-steam.htm",
-      "date": "2026-11-29T21:20:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179577/1795770916-2449-card.jpg",
-      "summary": "Le Black Friday a officiellement débuté ce 27 novembre 2026, et Steam n'a pas tardé à sortir l'artillerie lourde. Parmi les promotions du moment, une offre devrait faire dresser…",
-      "tags": []
-    },
-    {
-      "title": "YouTuber Says Build A Rocket Boy Lawsuit Will Likely Cost Him His Home: &#8216;It Raises More Questions Than It Answers&#8217;",
-      "link": "https://kotaku.com/youtuber-says-build-a-rocket-boy-lawsuit-will-likely-cost-him-his-home-it-raises-more-questions-than-it-answers-2001001699",
-      "date": "2026-11-29T20:23:44.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2025/06/7ee41511d2968ca99ff41d8c192ccc6d-e1766529501546-1280x740.jpg",
-      "summary": "Blaming the failure of their open world 2025 game on 'saboteurs,' the studio is seeking to cover its mounting debts through litigious vengeance-seeking",
-      "tags": []
-    },
-    {
-      "title": "Que réserve la suite de Disney Dreamlight Valley ? Une scène post générique lève le voile",
-      "link": "https://www.jeuxvideo.com/news/2117404/que-reserve-la-suite-de-disney-dreamlight-valley-une-scene-post-generique-leve-le-voile.htm",
-      "date": "2026-11-29T19:10:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179578/1795784735-1107-card.jpg",
-      "summary": "Disney Dreamlight Valley se la joue de nouveau Marvel pour notre plus grand plaisir ! Une courte séquence surprise placée après le générique de fin du tout dernier DLC du jeu…",
-      "tags": []
-    },
-    {
-      "title": "Singer Carly Rae Jepsen Says Grand Theft Auto 6 Will Make Her A &#8216;Late In Life Gamer&#8217;",
-      "link": "https://kotaku.com/singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-her-a-late-in-life-gamer-2001001693",
-      "date": "2026-11-29T19:00:29.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/11/carlyraerunawaywithme.jpg",
-      "summary": "After Rockstar’s latest has blown up 2015's 'Run Away With Me,' the singer is reconsidering her setlist and her lack of gaming hours",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 : Combien de voitures pouvez-vous enregistrer au maximum ?",
-      "link": "https://www.jeuxvideo.com/news/2117632/gta-6-combien-de-voitures-pouvez-vous-enregistrer-au-maximum.htm",
-      "date": "2026-11-29T18:42:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179598/1795976737-8033-card.jpg",
-      "summary": "Découvrez le nombre maximum de véhicules que vous pourrez enregistrer dans l'épopée GTA VI. Si la plupart d'entre eux sont à acheter, d'autres sont à débloquer en terminant…",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 : Checklist du 100%",
-      "link": "https://www.jeuxvideo.com/news/2117627/gta-6-checklist-du-100.htm",
-      "date": "2026-11-29T18:06:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179598/1795975532-2649-card.jpg",
-      "summary": "Découvrez la liste de complétion du 100% de GTA VI, débloquée après avoir fini une première fois l'aventure de Jason et Lucia. Cela vous donnera un bon aperçu de la tâche…",
-      "tags": []
-    },
-    {
-      "title": "Footage Of EA’s Cancelled Open World Star Wars Game, Project &#8216;Orca,&#8217; Appears To Leak Online",
-      "link": "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688",
-      "date": "2026-11-29T18:00:35.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/11/starwarshansoloshrug.jpg",
-      "summary": "The three minute video, which appears to be early in development, is reminiscent of the Uncharted games for good reason",
-      "tags": []
-    },
-    {
-      "title": "Comme Daniel Radcliffe (Harry Potter), Manni L. Perez (Lucia dans GTA 6) a consacré 10 ans de sa vie à son rôle",
-      "link": "https://www.jeuxvideo.com/news/2117575/comme-daniel-radcliffe-harry-potter-manni-l-perez-lucia-dans-gta-6-a-consacre-10-ans-de-sa-vie-a-son-role.htm",
-      "date": "2026-11-29T17:45:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179580/1795798051-4170-card.jpg",
-      "summary": "En révélant avoir consacré près d'une décennie à incarner Lucia dans GTA VI, Manni L. Perez illustre la temporalité hors norme de GTA 6, également confirmée par les coulisses de…",
-      "tags": []
-    },
-    {
-      "title": "Point de non-retour GTA 6 : Liste des dernières missions de chaque chapitre",
-      "link": "https://www.jeuxvideo.com/news/2117617/point-de-non-retour-gta-6-liste-des-dernieres-missions-de-chaque-chapitre.htm",
-      "date": "2026-11-29T17:05:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179597/1795971826-5026-card.jpg",
-      "summary": "On vous indique à quel moment poser vos sauvegardes de GTA VI avec une liste des points de non-retour de tous les chapitres de l'aventure. Rockstar s'est fait plaisir avec…",
-      "tags": []
-    },
-    {
-      "title": "Manni L. Perez, ou Lucia dans GTA 6, travaille avec Rockstar depuis \"presque 10 ans\" sur son personnage",
-      "link": "https://www.gamekult.com/actualite/manni-l-perez-ou-lucia-dans-gta-6-travaille-avec-rockstar-depuis-presque-10-ans-sur-son-personnage-3050873247.html",
-      "date": "2026-11-29T16:50:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873247/manni-l-perez-ou-lucia-dans-gta-6-travaille-avec-rockstar-depuis-presque-10-ans-sur-son-personnage-70bb7c82__800_800__177-0-897-720.jpg",
-      "summary": "C'était un secret de polichinelle, officialisé lors de la sortie du jeu : Lucia Camino, protagoniste de GTA 6, est incarnée par l'actrice américaine Manni L. Perez. La comédienne…",
-      "tags": []
-    },
-    {
-      "title": "Naoko Yamada, Ray Gunn, Un Monde Entre Nous... on va voir quoi au Carrefour de l'Animation ?",
-      "link": "https://fr.ign.com/entertainment/94324/naoko-yamada-ray-gunn-un-monde-entre-nous-on-va-voir-quoi-au-carrefour-de-lanimation",
-      "date": "2026-11-29T16:40:08.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/blob_wdmn.jpg",
-      "summary": "À vos agendas : on a une dizaine de séances à vous recommander du mardi 8 au dimanche 13 décembre. On vous recommande peu ou prou tout le contenu du futur de l&#x27;animation, et…",
-      "tags": []
-    },
-    {
-      "title": "Des salles d’arcade au PC : ce jeu vidéo sorti en 1985 sur NES fait son grand retour sur Steam",
-      "link": "https://www.jeuxvideo.com/news/2116994/des-salles-d-arcade-au-pc-ce-jeu-video-sorti-en-1985-sur-nes-fait-son-grand-retour-sur-steam.htm",
-      "date": "2026-11-29T16:15:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179562/1795623404-8472-card.jpg",
-      "summary": "42 ans après ses débuts confidentiels dans la presse japonaise, ce jeu de réflexion devenu culte des années 1980 revient sur PC. Cette nouvelle édition disponible sur Steam…",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "Unreal drops Blueprints and why the games industry needs D2C estimates | Week in Mobile Games podcast",
-      "link": "https://www.pocketgamer.biz/unreal-drops-blueprints-and-why-the-games-industry-needs-d2c-estimates-week-in-mobile-games-podcast/",
-      "date": "2026-11-29T15:00:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142425/90379/week-in-mobile-games-112_l660.jpg",
-      "summary": "PocketGamer.biz head of content Craig Chapple and deputy editor Paige Cook talk through the latest games industry news on the 112th episode of the Week in Mobile Games Podcast. On…",
       "tags": []
     },
     {
