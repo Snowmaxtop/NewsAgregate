@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:01:10.962Z",
+  "generatedAt": "2026-12-06T00:59:19.528Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -21,8 +21,8 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2026-12-05T13:00:21.000Z",
-      "kept": 13
+      "newest": "2026-12-05T21:32:27.000Z",
+      "kept": 12
     },
     "gamedev": {
       "status": "ok",
@@ -42,7 +42,7 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-05T17:45:08.000Z",
+      "newest": "2026-12-05T21:20:07.000Z",
       "kept": 13
     },
     "gameblog": {
@@ -63,29 +63,29 @@
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-05T18:23:58.000Z",
-      "kept": 7
+      "newest": "2026-12-05T22:11:58.000Z",
+      "kept": 4
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
-      "newest": "2026-12-05T18:48:47.000Z",
+      "newest": "2026-12-06T00:14:51.000Z",
       "kept": 12
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-05T19:00:18.000Z",
+      "newest": "2026-12-05T23:06:46.000Z",
       "kept": 10
     },
     "gamefile": {
       "status": "ok",
       "url": "https://www.gamefile.news/feed",
       "items": 20,
-      "newest": "2026-12-03T23:38:05.000Z",
-      "kept": 2
+      "newest": "2026-12-05T21:35:00.000Z",
+      "kept": 3
     },
     "pgbiz": {
       "status": "ok",
@@ -113,10 +113,169 @@
       "url": "https://howtomarketagame.com/feed/",
       "items": 10,
       "newest": "2026-11-19T14:09:06.000Z",
-      "kept": 4
+      "kept": 3
     }
   },
   "articles": [
+    {
+      "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+      "link": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "date": "2026-12-06T00:14:51.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/sqLSZ3egnaCfSorGaSNRQH-1920-80.jpg",
+      "summary": "That's 138 times he did not know something and 122 he did not recall.",
+      "tags": []
+    },
+    {
+      "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
+      "link": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
+      "date": "2026-12-05T23:06:46.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-protagonists.jpg",
+      "summary": "Fortnite Infinite will be significantly shaking things up for players, including major gameplay elements like the Victory Royale.",
+      "tags": []
+    },
+    {
+      "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
+      "link": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
+      "date": "2026-12-05T23:01:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg",
+      "summary": "GTA 6 has hundreds of licensed songs, but there is a distinct lack of modern heavy bands and artists.",
+      "tags": []
+    },
+    {
+      "title": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
+      "link": "https://www.polygon.com/the-boys-spinoff-vought-rising-officially-sets-early-2027-release-date-on-prime-video/",
+      "date": "2026-12-05T22:42:12.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/vought-rising-1.jpg",
+      "summary": "Vought Rising is set to premiere on Prime Video next March",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life",
+      "link": "https://kotaku.com/deltarune-creator-toby-fox-issues-appropriate-response-to-fans-upset-about-his-personal-life-2001005254",
+      "date": "2026-12-05T22:11:58.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/tobyfoxborat.jpg",
+      "summary": "The traditionally secretive developer issued a rare statement directed to the, like, one or two people sore that he started a family",
+      "tags": []
+    },
+    {
+      "title": "Fortnite Officially Beats All-Time Player Peak with Drake Live Event",
+      "link": "https://www.polygon.com/fortnite-all-time-player-peak-chapter-7-finale-drake-event/",
+      "date": "2026-12-05T21:54:54.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-mega-chest-drake.jpg",
+      "summary": "Nearly 20 million players tuned into Fortnite today for the final Treasure Hour and Drake event, shattering Epic's previous active player count.",
+      "tags": []
+    },
+    {
+      "title": "Rockstar’s French donation",
+      "link": "https://www.gamefile.news/p/rockstar-gta-vi-national-library-of-france",
+      "date": "2026-12-05T21:35:00.000Z",
+      "sourceId": "gamefile",
+      "image": "https://substackcdn.com/image/fetch/$s_!F3SE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe0dd0cf-d183-4150-9067-f032d55ab133_1846x864.png",
+      "summary": "A quick note about GTA VI being added to a national library that's been collecting cultural works for hundreds of years.",
+      "tags": []
+    },
+    {
+      "title": "Fortnite Infinite lance un nouvelle ère avec des changements majeurs au gameplay présentés dans le trailer",
+      "link": "https://fr.ign.com/fortnite/94511/fortnite-infinite-lance-un-nouvelle-ere-avec-des-changements-majeurs-au-gameplay-presentes-dans-le-t",
+      "date": "2026-12-05T21:32:27.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/f/fortnite-i/fortnite-infinite-kicks-off-new-era-with-major-gameplay-chan_e4py.jpg",
+      "summary": "On passe à autre chose.",
+      "tags": []
+    },
+    {
+      "title": "Seriez-vous capable de deviner ces jeux vidéo juste grâce à leur mini-map ?",
+      "link": "https://www.jeuxvideo.com/news/2118444/seriez-vous-capable-de-deviner-ces-jeux-video-juste-grace-a-leur-mini-map.htm",
+      "date": "2026-12-05T21:20:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179629/1796292252-527-card.jpg",
+      "summary": "Et si vous deviez reconnaître vos jeux vidéo préférés sans voir un seul personnage ni paysage, mais uniquement leur mini-map ? Véritable boussole pour les joueurs depuis plus de…",
+      "tags": []
+    },
+    {
+      "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
+      "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+      "date": "2026-12-05T21:02:14.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/eZhzZ6cdkNbbu4wEmkrJrP-1920-80.png",
+      "summary": "\"Never had I expected to, one day, contribute to adding new things to my favorite game of all time in an official capacity.\"",
+      "tags": []
+    },
+    {
+      "title": "Hunger Games: Sunrise on The Reaping Release Date: Streaming, VOD and Blu-ray Predictions",
+      "link": "https://www.polygon.com/hunger-games-sunrise-on-reaping-streaming-release-vod/",
+      "date": "2026-12-05T21:00:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/solstice_unit_250903_00331rc.jpg",
+      "summary": "Sunrise on the Reaping is still in theaters, but it should hit digital by late December. Here's when to expect Blu-ray, Starz, and Prime Video.",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
+      "link": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+      "date": "2026-12-05T20:46:28.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/25r6uBnKjH5EF2v5CMgju4-1920-80.jpg",
+      "summary": "The lightest of touches.",
+      "tags": []
+    },
+    {
+      "title": "YouTube Reportedly Planning To Demonetize AI-Generated Music",
+      "link": "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247",
+      "date": "2026-12-05T20:18:05.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/bjorkrobot-1280x795.jpg",
+      "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
+      "tags": []
+    },
+    {
+      "title": "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
+      "link": "https://www.polygon.com/game-of-thrones-aegons-conquest-movie-release-date-2029/",
+      "date": "2026-12-05T20:17:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16131305/Game_of_Thrones_S08E01_dragon.jpg",
+      "summary": "George R.R. Martin's Game of Thrones franchise is getting its first official film adaptation with Aegon's Conquest coming to movie theaters in 2029.",
+      "tags": []
+    },
+    {
+      "title": "Yacht de Belpoint GTA 6 : Quel est le code du coffre ?",
+      "link": "https://www.jeuxvideo.com/news/2118951/yacht-de-belpoint-gta-6-quel-est-le-code-du-coffre.htm",
+      "date": "2026-12-05T19:26:06.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179650/1796498185-6322-card.jpg",
+      "summary": "On se penche sur un nouveau secret de la carte de GTA VI, avec ce guide révélant le code du coffre qui se trouve à l'intérieur de l'épave de yacht, échouée sur la mystérieuse ile…",
+      "tags": []
+    },
+    {
+      "title": "Prime Video's Spider-Noir Replacement Will Officially Adapt a Controversial Spider-Man Saga",
+      "link": "https://www.polygon.com/spider-man-clone-saga-amazon-prime-video-tv-show/",
+      "date": "2026-12-05T19:17:19.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/nore_still_4.jpg",
+      "summary": "Amazon MGM is bringing a classic and controversial Spider-Man story to streaming with an adaptation of the Ben Reilly Clone Saga.",
+      "tags": []
+    },
+    {
+      "title": "Disney Dreamlight Valley : ce personnage débarque enfin dans la prochaine mise à jour de Noël",
+      "link": "https://www.jeuxvideo.com/news/2118788/disney-dreamlight-valley-ce-personnage-debarque-enfin-dans-la-prochaine-mise-a-jour-de-noel.htm",
+      "date": "2026-12-05T19:10:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179639/1796391388-6962-card.jpg",
+      "summary": "Gameloft a donc décidé de ne pas nous laisser une minute de répit ! À peine le temps de finir le dernier DLC The Keepsake Sea qu’une nouvelle mise à jour gratuite débarque le 9…",
+      "tags": [
+        "patch"
+      ]
+    },
     {
       "title": "Netflix's 5-Part Crime Thriller Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
       "link": "https://www.polygon.com/even-the-worst-episode-of-breaking-bad-was-still-a-masterpiece/",
@@ -163,15 +322,6 @@
       "tags": []
     },
     {
-      "title": "Prime Video's Lord of the Rings Series Just Crossed an Unforgivable Line",
-      "link": "https://www.polygon.com/lotr-lord-of-the-rings-the-rings-of-power-season-3-finale-gandalf-resurrection/",
-      "date": "2026-12-05T18:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdloof_ec260-1.jpg",
-      "summary": "The Rings of Power season 3 finale takes its Peter Jackson homages too far with a Lord of the Rings Easter egg that undercuts a pivotal scene.",
-      "tags": []
-    },
-    {
       "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
       "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
       "date": "2026-12-05T18:00:00.000Z",
@@ -208,30 +358,12 @@
       "tags": []
     },
     {
-      "title": "10 Cozy Indie Gems From Wholesome Snack Showcase 2026 That Deserve Your Wishlist",
-      "link": "https://www.polygon.com/10-best-games-wholesome-snack-showcase-2026/",
-      "date": "2026-12-05T17:30:19.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wholesome_snack_2026_1080.png",
-      "summary": "Wholesome Games more than delivered with its latest showcase. We picked 10 of the best games you need to watch.",
-      "tags": []
-    },
-    {
       "title": "Power Rangers Fighting Game To End Service This Month, Immediately Delisting From Digital Purchase",
       "link": "https://kotaku.com/power-rangersfighting-game-to-end-service-this-month-immediately-delisting-from-digital-purchase-2001005237",
       "date": "2026-12-05T17:23:06.000Z",
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2021/09/4c3f14c42053a5a4928ec3d454d25151.jpg",
       "summary": "Power Rangers: Battle for the Grid debuted in 2019 and while its received updates and Street Fighters for years, its Morphin’ Time has come to a sudden end",
-      "tags": []
-    },
-    {
-      "title": "8 Side Activities Better Than the Main Game They Live In",
-      "link": "https://www.polygon.com/best-minigames-ever-retrospective/",
-      "date": "2026-12-05T17:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/man-with-mini-gold-club-grand-theft-auto-6.jpg",
-      "summary": "Nothing takes an already great game to the next level quite like a winning minigame, and these are some of the very best.",
       "tags": []
     },
     {
@@ -273,15 +405,6 @@
       "tags": []
     },
     {
-      "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
-      "link": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
-      "date": "2026-12-05T15:53:48.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg",
-      "summary": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's development",
-      "tags": []
-    },
-    {
       "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
       "link": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
       "date": "2026-12-05T15:36:54.000Z",
@@ -291,21 +414,12 @@
       "tags": []
     },
     {
-      "title": "Zombie Apocalypse Archie Show Casts More Iconic Characters",
-      "link": "https://www.polygon.com/afterlife-with-archied-december-2026-casting/",
-      "date": "2026-12-05T15:19:49.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21954329/RVD305b_0121b.jpg",
-      "summary": "Afterlife With Archie has cast new actors for Cheryl Blossom, Reggie Mantle, and more",
-      "tags": []
-    },
-    {
-      "title": "50 Years Later, One of the Greatest Film Franchises of All Time Is Officially on HBO Max",
-      "link": "https://www.polygon.com/rocky-creed-franchise-on-hbo-max/",
-      "date": "2026-12-05T15:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdrofo_mg014.jpg",
-      "summary": "The Rocky and Creed films have arrived on HBO Max. Here is a rundown of each film,",
+      "title": "Fortnite - Official Infinite Launch Trailer",
+      "link": "https://fr.ign.com/fortnite/94512/fortnite-official-infinite-launch-trailer",
+      "date": "2026-12-05T15:13:52.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/video/f/fortnite-o/fortnite-official-infinite-launch-trailer_9hf4.jpg",
+      "summary": "Victory is only the beginning! Check out the new Fortnite Infinite trailer and explore a new world, become an Infinite, and bring the thunder with Stormbreaker. Win a Battle…",
       "tags": []
     },
     {
@@ -324,15 +438,6 @@
       "sourceId": "jv",
       "image": "https://image.jeuxvideo.com/medias-lg/179648/1796481582-8322-card.jpg",
       "summary": "Alors que la majorité des joueurs reste squatter le chapitre 3 de GTA VI pour ne pas que ça se finisse trop vite, on s'adresse à ceux qui ont déjà vu la fin du jeu dans ce guide…",
-      "tags": []
-    },
-    {
-      "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
-      "link": "https://www.polygon.com/iron-man-not-in-game-awards/",
-      "date": "2026-12-05T14:37:32.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png",
-      "summary": "Leaks can spoil a trailer's chances of being shown during The Game Awards, according to a new report about Marvel's Iron Man from EA",
       "tags": []
     },
     {
@@ -615,138 +720,12 @@
       "tags": []
     },
     {
-      "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-      "link": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-      "date": "2026-12-05T00:41:02.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1920-80.jpg",
-      "summary": "Something called \"Soul\" will supposedly put all of our lives on a new trajectory.",
-      "tags": []
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer",
-      "link": "https://fr.ign.com/spider-man-beyond-the-spider-verse/94507/spider-man-beyond-the-spider-verse-official-location-found-teaser-trailer",
-      "date": "2026-12-04T23:55:39.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/video/s/spider-man/spider-man-beyond-the-spider-verse-official-location-found-t_n2pu.png",
-      "summary": "Don&#x27;t miss the Location Found Teaser Trailer for Spider-Man: Beyond the Spider-Verse, the upcoming final installment in the trilogy of animated films distributed by Sony…",
-      "tags": []
-    },
-    {
-      "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-      "link": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-      "date": "2026-12-04T23:38:18.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg",
-      "summary": "Stephen Gillett is taking over Twitch in January, and some users have concerns about where the company is headed.",
-      "tags": []
-    },
-    {
-      "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
-      "link": "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259",
-      "date": "2026-12-04T23:02:16.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/wow-forever-raid-4-1280x720.jpg",
-      "summary": "Bring on the booty",
-      "tags": []
-    },
-    {
-      "title": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
-      "link": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-      "date": "2026-12-04T23:00:21.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2021/08/2ffa4c8330047f4325d1c492631ba02d.jpg",
-      "summary": "'A portion of the events have writing that is significantly below our quality standards'",
-      "tags": []
-    },
-    {
-      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-      "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-      "date": "2026-12-04T22:13:26.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1920-80.jpg",
-      "summary": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty.",
-      "tags": []
-    },
-    {
-      "title": "Ce n'est pas une bonne nouvelle : la nouvelle vidéo de The Witcher 4 illustre un des problèmes du jeu vidéo moderne",
-      "link": "https://www.jeuxvideo.com/news/2118676/ce-n-est-pas-une-bonne-nouvelle-la-nouvelle-video-de-the-witcher-4-illustre-un-des-problemes-du-jeu-video-moderne.htm",
-      "date": "2026-12-04T21:20:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179638/1796380730-997-card.jpg",
-      "summary": "Alors que CD Projekt Red prépare une nouvelle présentation de The Witcher 4 aux Game Awards 2026, le jeu n'est pourtant pas attendu avant 2028. Cette façon de communiquer illustre…",
-      "tags": []
-    },
-    {
-      "title": "28 nominations, 0 victoire : le studio maudit des Game Awards",
-      "link": "https://www.jeuxvideo.com/news/2118455/28-nominations-0-victoire-le-studio-maudit-des-game-awards.htm",
-      "date": "2026-12-04T20:40:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179631/1796312782-1847-card.jpg",
-      "summary": "Depuis la création des Game Awards en 2014, ce studio américain a accumulé 28 nominations sans remporter la moindre récompense. À l'approche de l'édition prévue le 10 décembre…",
-      "tags": []
-    },
-    {
       "title": "November 2026’s top new PC & console games, revealed...",
       "link": "https://newsletter.gamediscover.co/p/november-2026s-top-new-pc-and-console",
       "date": "2026-12-04T20:25:33.000Z",
       "sourceId": "gdco",
       "image": "https://substackcdn.com/image/fetch/$s_!4z1g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e3a3c8e-bc4f-4388-956a-b2f5a19caa5a_1900x1069.jpeg",
       "summary": "Wonder what's #1? Also: the latest discovery news & this/last week in new releases...",
-      "tags": []
-    },
-    {
-      "title": "eBay Will Pull GameStop&#8217;s $100 Million Game Informer Vault Auction Over Policy Violation",
-      "link": "https://kotaku.com/ebay-will-pull-gamestops-100-million-game-informer-vault-auction-over-policy-violation-2001004251",
-      "date": "2026-12-04T20:12:43.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/ebay-gamestop-1280x705.jpg",
-      "summary": "The listing will be pulled after many have called for the collection to be donated",
-      "tags": []
-    },
-    {
-      "title": "EA&#8217;s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked",
-      "link": "https://kotaku.com/eas-iron-man-trailer-was-supposed-to-be-in-the-game-awards-until-it-leaked-2001004231",
-      "date": "2026-12-04T20:00:55.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/EA-iron-man-1280x720.jpg",
-      "summary": "World premiere",
-      "tags": []
-    },
-    {
-      "title": "Watch Carly Rae Jepsen, A ‘Late In Life Gamer,’ Play Through Her Incredible GTA 6 Needle Drop",
-      "link": "https://kotaku.com/grand-theft-auto-6-gta-6-carly-rae-jepsen-run-away-with-me-video-playthrough-2001004238",
-      "date": "2026-12-04T19:30:45.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/11/gtacrj-1280x720.jpg",
-      "summary": "The ‘Run Away With Me’ singer bought the game for her 41st birthday",
-      "tags": []
-    },
-    {
-      "title": "World of Warcraft Forever – Premières images du raid sur le thème des pirates",
-      "link": "https://fr.ign.com/world-of-warcraft-forever/94500/world-of-warcraft-forever-pirate-raid-screenshots",
-      "date": "2026-12-04T19:18:12.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/gallery/w/world-of-w/world-of-warcraft-forever-pirate-raid-screenshots_u1w6.jpg",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "WoW Forever dévoile un teaser pour un futur raid sur le thème des pirates — en voici le premier aperçu",
-      "link": "https://fr.ign.com/world-of-warcraft-forever/94499/wow-forever-devoile-un-teaser-pour-un-futur-raid-sur-le-theme-des-pirates-en-voici-le-premier-apercu",
-      "date": "2026-12-04T19:18:12.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/w/wow-foreve/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look_wbwz.jpg",
-      "summary": "Yo ho moussaillons !",
-      "tags": []
-    },
-    {
-      "title": "Nintendo : produire un jeu physique coûte 10 fois plus cher, les joueurs impactés",
-      "link": "https://www.jeuxvideo.com/news/2118925/nintendo-produire-un-jeu-physique-coute-10-fois-plus-cher-les-joueurs-impactes.htm",
-      "date": "2026-12-04T19:10:12.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179640/1796403461-4295-card.jpg",
-      "summary": "Collectionner ses jeux sur une étagère a toujours fait partie de l'ADN Nintendo. Sur la première Switch, glisser une petite cartouche dans la console et lancer sa partie sans…",
       "tags": []
     },
     {
@@ -918,15 +897,6 @@
       "sourceId": "htmag",
       "image": "https://howtomarketagame.com/wp-content/uploads/2026/10/image-13.png",
       "summary": "Thank you so much to everyone who has reached out to ask if I read about the Haystack Games Controversy (here is a link to one article) and then Drunken Goddess Reflux (here is a…",
-      "tags": []
-    },
-    {
-      "title": "How sloppy is the October 2026 Steam Next Fest",
-      "link": "https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=how-sloppy-is-the-october-2026-steam-next-fest",
-      "date": "2026-10-21T19:37:07.000Z",
-      "sourceId": "htmag",
-      "image": "https://howtomarketagame.com/wp-content/uploads/2026/10/image-8.png",
-      "summary": "Hi, it is Steam Next Fest. This blog post was written on Wednesday October 21st at 10AM PT and we are a couple days into the October Steam Next Fest 2026 (from here on out…",
       "tags": []
     }
   ]
