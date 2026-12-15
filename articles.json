@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T10:58:24.534Z",
+  "generatedAt": "2026-12-15T08:21:10.080Z",
   "sourceStatus": {
     "ign": "ok",
-    "gamedev": "stale",
+    "gamedev": "ok",
     "gibiz": "ok",
     "jv": "ok",
     "gameblog": "ok",
@@ -21,63 +21,63 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2026-12-14T10:21:51.000Z",
-      "kept": 10
+      "newest": "2026-12-14T19:01:37.000Z",
+      "kept": 25
     },
     "gamedev": {
-      "status": "stale",
+      "status": "ok",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "items": 50,
-      "newest": "2026-12-11T20:01:47.000Z",
-      "kept": 0
+      "newest": "2026-12-14T16:31:00.000Z",
+      "kept": 2
     },
     "gibiz": {
       "status": "ok",
       "url": "https://www.gamesindustry.biz/feed",
       "items": 100,
-      "newest": "2026-12-14T09:13:50.000Z",
-      "kept": 1
+      "newest": "2026-12-14T18:13:10.000Z",
+      "kept": 7
     },
     "jv": {
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-14T07:40:08.000Z",
-      "kept": 12
+      "newest": "2026-12-15T06:05:10.000Z",
+      "kept": 18
     },
     "gameblog": {
       "status": "ok",
       "url": "https://www.gameblog.fr/rssmap/rss_all.xml",
       "items": 13,
-      "newest": "2026-12-14T10:27:13.000Z",
+      "newest": "2026-12-15T07:59:11.000Z",
       "kept": 13
     },
     "gamekult": {
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 50,
-      "newest": "2026-12-14T10:46:00.000Z",
-      "kept": 9
+      "newest": "2026-12-15T08:00:00.000Z",
+      "kept": 16
     },
     "kotaku": {
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-14T10:00:52.000Z",
-      "kept": 5
+      "newest": "2026-12-15T00:00:36.000Z",
+      "kept": 20
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
-      "newest": "2026-12-14T01:00:46.000Z",
-      "kept": 12
+      "newest": "2026-12-14T21:33:23.000Z",
+      "kept": 20
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-14T09:13:42.000Z",
+      "newest": "2026-12-14T22:45:08.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -91,15 +91,15 @@
       "status": "ok",
       "url": "https://www.pocketgamer.biz/rss/",
       "items": 50,
-      "newest": "2026-12-14T09:31:00.000Z",
-      "kept": 2
+      "newest": "2026-12-14T15:45:00.000Z",
+      "kept": 8
     },
     "mgbiz": {
       "status": "ok",
       "url": "https://mobilegamer.biz/feed/",
       "items": 10,
-      "newest": "2026-12-14T10:48:27.000Z",
-      "kept": 1
+      "newest": "2026-12-14T15:27:38.000Z",
+      "kept": 3
     },
     "gdco": {
       "status": "ok",
@@ -118,6 +118,1129 @@
   },
   "articles": [
     {
+      "title": "Mémoire cash - Suikoden : les honorables débuts d'un épisode supplanté par son successeur",
+      "link": "https://www.gamekult.com/actualite/suikoden-les-honorables-debuts-d-un-episode-supplante-par-son-successeur-3050867506.html",
+      "date": "2026-12-15T08:00:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050867506/suikoden-a-30-ans-et-on-le-dit-sans-vergogne-son-principal-probleme-c-est-surtout-suikoden-ii-8b3742ff__800_800__932-70-2910-2046.jpg",
+      "summary": "Destiné à vivre dans l'ombre de son illustre successeur, on en oublierait presque que Suikoden est, malgré les années, malgré des ambitions originelles au ras du sol et malgré…",
+      "tags": []
+    },
+    {
+      "title": "Gran Turismo 7 vous offre 2 voitures gratuites, mais il va falloir foncer pour les récupérer. Voici comment faire",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/gran-turismo-7-nouvelles-voitures-gratuites-world-series-comment-les-obtenir-728838?utm_source=RSS",
+      "date": "2026-12-15T07:59:11.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/410869_638476b997149.jpg",
+      "summary": "En marge de sa dernière mise à jour, Gran Turismo 7 vous offre deux nouvelles voitures disponibles gratuitement pour une durée très limitée. Voici comment les obtenir.",
+      "tags": [
+        "patch"
+      ]
+    },
+    {
+      "title": "« Je sais qu’il y a un script qui circulait » 2 ans après son annonce, le film Uncharted 2 donne enfin de ses nouvelles",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/uncharted-2-suite-film-cinema-playstation-declaration-mark-wahlberg-728815?utm_source=RSS",
+      "date": "2026-12-15T07:40:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/397960_6214d36364eb3.jpg",
+      "summary": "Deux ans après son officialisation, la suite d’Uncharted au cinéma demeure particulièrement discrète. Mark Wahlberg, l’acteur de Sully, révèle ce qu’il en est.",
+      "tags": []
+    },
+    {
+      "title": "L'Epic Games Store vous offre son premier jeu gratuit de Noël, mais faites très vite",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeux-gratuits-skull-bones-rappel-728812?utm_source=RSS",
+      "date": "2026-12-15T07:20:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/707788_6941034634c4d.jpg",
+      "summary": "La grande distribution de jeux gratuits de Noël a commencé sur l’Epic Games Store et le premier cadeau a fait des vagues. Dernière chance pour le récupérer.",
+      "tags": []
+    },
+    {
+      "title": "Game awards 2026 - C2135 : le studio français ArkRep dévoile un monde ouvert vertical où il faudra tuer un dieu",
+      "link": "https://www.gamekult.com/actualite/c2135-le-studio-francais-arkrep-devoile-un-monde-ouvert-vertical-ou-il-faudra-tuer-un-dieu-3050873523.html",
+      "date": "2026-12-15T07:17:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873523/c2135-le-studio-francais-arkrep-devoile-un-monde-ouvert-vertical-ou-il-faudra-tuer-un-dieu-7046c4f9__800_800__0-444-1600-2031.jpg",
+      "summary": "Parmi la pluie d'annonces des Game Awards 2026, une curiosité tricolore a réussi à tirer son épingle du jeu. Avec C2135, le studio français ArkRep esquisse un titre…",
+      "tags": []
+    },
+    {
+      "title": "WhatsApp prend trop de place sur votre téléphone, le réglage à désactiver sur iPhone et Android plus le nettoyage à faire pour libérer des gigas",
+      "link": "https://www.gameblog.fr/trends/whatsapp-prend-trop-de-place-sur-votre-telephone-le-reglage-a-desactiver-sur-iphone-et-android-plus-le-nettoyage-a-faire-pour-liberer-des-gigas-728835?utm_source=RSS",
+      "date": "2026-12-15T07:00:14.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img//_6b20d310a009d.webp",
+      "summary": "Dix gigaoctets qui s'évaporent sans prévenir : WhatsApp grignote discrètement la mémoire de votre téléphone. Un réglage simple permet pourtant d'inverser la tendance, à condition…",
+      "tags": []
+    },
+    {
+      "title": "« Les livres sont notre Bible » The Witcher 4 rassure les fans inquiets après l'annonce surprise des Game Awards 2026",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/the-witcher-4-romans-declaration-ciri-728814?utm_source=RSS",
+      "date": "2026-12-15T06:57:21.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/696095_683f05676a8cd.jpg",
+      "summary": "The Witcher 4 n'a toujours pas de date de sortie, et l'on peut dire que les informations le concernant sont relativement rares. Après une annonce en grande pompe, c'est lors des…",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Game awards 2026 - Atomic Heart : The CUBE transportera la franchise dans un monde connecté",
+      "link": "https://www.gamekult.com/actualite/atomic-heart-the-cube-transportera-la-franchise-dans-un-monde-connecte-3050873519.html",
+      "date": "2026-12-15T06:35:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873519/atomic-heart-the-cube-transportera-la-franchise-dans-un-monde-connecte-7ab1cccb__800_800__411-0-2571-2160.png",
+      "summary": "Le succès commercial d'Atomic Heart semble décidément avoir assuré le futur de la franchise. Non content d'avoir déjà annoncé Atomic Heart 2, le studio Mundfish a remontré Atomic…",
+      "tags": []
+    },
+    {
+      "title": "Les hôtesses surveillaient ceux qui ne mangeaient pas dans l'avion, plus de 150 policiers attendaient à bord",
+      "link": "https://www.gameblog.fr/trends/les-hotesses-surveillaient-ceux-qui-ne-mangeaient-pas-dans-lavion-plus-de-150-policiers-attendaient-a-bord-728833?utm_source=RSS",
+      "date": "2026-12-15T06:30:38.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img//_6b20d0789692c.webp",
+      "summary": "Pendant dix heures de vol, l'équipage dressait en secret une liste de passagers suspects. À l'atterrissage, 150 policiers et des chiens attendaient l'avion. Que cachaient-ils…",
+      "tags": []
+    },
+    {
+      "title": "À la croisée de Genshin Impact et Sherlock Holmes, ce nouveau RPG gratuit mise sur la déduction plutôt que sur le seul farming",
+      "link": "https://www.jeuxvideo.com/news/2120280/a-la-croisee-de-genshin-impact-et-sherlock-holmes-ce-nouveau-rpg-gratuit-mise-sur-la-deduction-plutot-que-sur-le-seul-farming.htm",
+      "date": "2026-12-15T06:05:10.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179726/1797259760-9317-card.jpg",
+      "summary": "Disponible gratuitement depuis ce 14 décembre sur PC, PS5 et mobiles, le RPG en monde ouvert Silver Palace bouscule les codes du genre. Propulsé par l'Unreal Engine 5, ce titre…",
+      "tags": []
+    },
+    {
+      "title": "Vous souhaitez qu’un chat s’approche de vous ? Un vétérinaire partage une astuce étonnante",
+      "link": "https://www.gameblog.fr/trends/vous-souhaitez-quun-chat-sapproche-de-vous-un-veterinaire-partage-une-astuce-etonnante-728831?utm_source=RSS",
+      "date": "2026-12-15T06:00:55.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img//_6b20d03290802.webp",
+      "summary": "Un chat s'invite chez vous sans y être convié ? Un vétérinaire révèle la seule erreur à ne jamais commettre, et le signe qui trahit un animal déjà aimé ailleurs. La réponse…",
+      "tags": []
+    },
+    {
+      "title": "Capitaine Jack Sparrow Disney Dreamlight Valley : crâne de jade, escroqueries, rivalité avec Crochet... Toutes les quêtes du pirate le plus malin",
+      "link": "https://www.jeuxvideo.com/news/2120364/capitaine-jack-sparrow-disney-dreamlight-valley-crane-de-jade-escroqueries-rivalite-avec-crochet-toutes-les-quetes-du-pirate-le-plus-malin.htm",
+      "date": "2026-12-15T06:00:12.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179726/1797263198-7806-card.jpg",
+      "summary": "Le dernier DLC en date de Disney Dreamlight Valley a ajouté un personnage culte de l'univers Disney : le Capitaine Jack Sparrow, le célèbre pirate de Pirates des Caraïbes. En plus…",
+      "tags": []
+    },
+    {
+      "title": "On a tellement compris la stratégie de Capcom qu'on peut vous dire à quoi vont ressembler les prochains trailers de Resident Evil Veronica",
+      "link": "https://www.jeuxvideo.com/news/2120301/on-a-tellement-compris-la-strategie-de-capcom-qu-on-peut-vous-dire-a-quoi-vont-ressembler-les-prochains-trailers-de-resident-evil-veronica.htm",
+      "date": "2026-12-15T05:05:11.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179726/1797256711-9435-card.png",
+      "summary": "Depuis Resident Evil 7, Capcom semble avoir mis au point une méthode – imparable ? – pour orchestrer la communication autour des épisodes de sa saga horrifique. Le remake de Code…",
+      "tags": []
+    },
+    {
+      "title": "Mémoire cash - SaGa Scarlet Grace, c'est le dernier grand SaGa canonique (d'aucuns diraient le seul du millénaire)",
+      "link": "https://www.gamekult.com/actualite/saga-scarlet-grace-c-est-le-dernier-grand-saga-canonique-d-aucuns-diraient-le-seul-du-millenaire-3050873518.html",
+      "date": "2026-12-15T05:01:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873518/saga-scarlet-grace-c-est-le-dernier-grand-saga-canonique-acf8b5d0__800_800__161-0-699-537.jpg",
+      "summary": "Premier SaGa inédit sur console depuis l'abscons Unlimited Saga, SaGa Scarlet Grace, RPG à quatre héros et à carte libre, a largement de quoi séduire, et ce grâce à un système de…",
+      "tags": []
+    },
+    {
+      "title": "These New Bass Pro Shop-Branded Cashmere Onesies From Brad Pitt Cost $5,000",
+      "link": "https://kotaku.com/these-new-bass-pro-shop-branded-cashmere-onesies-from-brad-pitt-cost-5000-2001008697",
+      "date": "2026-12-15T00:00:36.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/cashmereeee-1280x720.jpg",
+      "summary": "If you don't have that kind of money, maybe you can afford a $500 baseball cap",
+      "tags": []
+    },
+    {
+      "title": "Watch Over 50,000 Video Game Layoffs In Less Than Three Minutes",
+      "link": "https://kotaku.com/watch-over-50000-video-game-layoffs-in-less-than-three-minutes-2001008684",
+      "date": "2026-12-15T00:00:23.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/cyberpunk.jpg",
+      "summary": "The game industry's economic reckoning has been brutal",
+      "tags": []
+    },
+    {
+      "title": "The Internet Has Fallen In Love With A Bucket Because We Just Want Practical Shit That Works, Man",
+      "link": "https://kotaku.com/the-internet-has-fallen-in-love-with-a-bucket-because-we-just-want-practical-shit-that-works-man-2001008662",
+      "date": "2026-12-14T23:30:53.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/bucket-2-1-1280x720.jpg",
+      "summary": "The MultiPail is going on everyone's Christmas list",
+      "tags": []
+    },
+    {
+      "title": "The Witcher 4 Fandom Is Eating Itself Alive Over Lady Gaga&#8217;s Casting",
+      "link": "https://kotaku.com/the-witcher-4-fandom-is-eating-itself-alive-over-lady-gagas-casting-2001008610",
+      "date": "2026-12-14T23:00:23.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/gagaaurelia-1280x720.jpg",
+      "summary": "There's some wild takes going on out there",
+      "tags": []
+    },
+    {
+      "title": "Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming",
+      "link": "https://www.polygon.com/alan-ritchson-christmas-movie-man-with-the-bag-streaming-prime-video/",
+      "date": "2026-12-14T22:45:08.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alan-ritchson-in-the-man-with-the-bag.jpg",
+      "summary": "Alan Ritchson’s Christmas movie The Man with the Bag, with Arnold Schwarzenegger as Santa, is topping Prime Video charts.",
+      "tags": []
+    },
+    {
+      "title": "It’s Officially the End of an Era for Modern Star Trek",
+      "link": "https://www.polygon.com/star-trek-alex-kurtzman-leaving-cbs-2027/",
+      "date": "2026-12-14T22:37:51.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/star-trek-strange-new-worlds-season-4-pike-1.jpg",
+      "summary": "Alex Kurtzman is the architect of modern Star Trek. He's leaving CBS Studios at the end of the year to pursue new opportunities.",
+      "tags": []
+    },
+    {
+      "title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
+      "link": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
+      "date": "2026-12-14T22:36:33.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg",
+      "summary": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
+      "tags": []
+    },
+    {
+      "title": "The Witcher 4 Devs Wanted To Ensure That &#8216;Every Ending Of The Witcher 3 Can Be Honored&#8217;",
+      "link": "https://kotaku.com/the-witcher-4-devs-wanted-to-ensure-that-every-ending-of-the-witcher-3-can-be-honored-2001008629",
+      "date": "2026-12-14T22:30:48.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/geralt-1280x720.jpg",
+      "summary": "'It was very important for us to really say that we make role-playing games about choice and consequence'",
+      "tags": []
+    },
+    {
+      "title": "How to unlock fishing in Hollow Knight Silksong",
+      "link": "https://www.polygon.com/hollow-knight-silksong-fishing-unlock/",
+      "date": "2026-12-14T22:29:29.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hollow-knight-silksong-fishing.jpg",
+      "summary": "Fishing in Silksong is a handy way to get extra rosaries, but you'll also need it to fully clear the Sea of Sorrow DLC",
+      "tags": []
+    },
+    {
+      "title": "The Uncomfortable Kai Cenat Avengers: Doomsday Stream Was The Endgame Of A Larger Problem With Celebrity Press Junkets",
+      "link": "https://kotaku.com/the-uncomfortable-kai-cenat-avengers-doomsday-stream-was-the-endgame-of-a-larger-problem-with-modern-interviewing-2001008666",
+      "date": "2026-12-14T22:15:30.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/kaicenat-1280x720.jpg",
+      "summary": "‘Jarvis, shut down this guy’s stream’",
+      "tags": []
+    },
+    {
+      "title": "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
+      "link": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+      "date": "2026-12-14T22:00:13.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg",
+      "summary": "The Fortnite company leadership’s AI psychosis continues",
+      "tags": []
+    },
+    {
+      "title": "Saltbreak Manor walkthrough in Hollow Knight Silksong",
+      "link": "https://www.polygon.com/hollow-knight-silksong-sea-of-sorrow-saltbreak-manor/",
+      "date": "2026-12-14T21:52:38.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/silksong-saltbreak-manor.jpg",
+      "summary": "Silksong's Saltbreak Manor is an essential place to explore during Sea of Sorrow, as you'll find the key to unlocking the final, secret boss here",
+      "tags": []
+    },
+    {
+      "title": "The Walking Dead Officially Returning With 3 New Spinoff Series",
+      "link": "https://www.polygon.com/the-walking-dead-new-tv-series-dead-city-canceled-2027/",
+      "date": "2026-12-14T21:48:41.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24730493/TWDDC_102_PK_0815_0109_RT.jpg",
+      "summary": "AMC's The Walking Dead is getting 3 new spinoffs: A Negan-starring Western, an original anime set in Tokyo, and a Gen Z show.",
+      "tags": []
+    },
+    {
+      "title": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
+      "link": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
+      "date": "2026-12-14T21:33:23.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/eawwqrHU4MLgDeDypqo9xf-1920-80.jpg",
+      "summary": "It all comes down to this: Team Deathmatch or Capture the Flag?",
+      "tags": []
+    },
+    {
+      "title": "Matthew Lewis Would Have Played Any Role In The Witcher 4: &#8216;I&#8217;d Have Been A Little Goblin That&#8217;s Being Slaughtered In A Cave Somewhere&#8217;",
+      "link": "https://kotaku.com/matthew-lewis-joins-the-witcher-4-cast-as-a-huge-fan-id-have-been-a-little-goblin-thats-being-slaughtered-in-a-cave-somewhere-2001008618",
+      "date": "2026-12-14T21:30:07.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/witcher-4-tankred-1280x720.jpg",
+      "summary": "'I kept head-butting the poor person opposite me'",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 : les joueurs intrigués par la mystérieuse voix d'une petite fille dans un champ de canne à sucre.",
+      "link": "https://www.jeuxvideo.com/news/2120312/gta-6-les-joueurs-intrigues-par-la-mysterieuse-voix-d-une-petite-fille-dans-un-champ-de-canne-a-sucre.htm",
+      "date": "2026-12-14T21:20:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179726/1797256325-6635-card.jpg",
+      "summary": "Les joueurs n’ont pas fini de découvrir de nouveaux secrets dans GTA 6 ! Un nouveau mystère terrifiant a été découvert cette semaine : une mystérieuse voix d’enfant désincarnée…",
+      "tags": []
+    },
+    {
+      "title": "&#8216;Human-Curated&#8217; Discovery Days Event Wants To Fill The Void Left By The February 2027 Steam Next Fest Canceled Due To AI",
+      "link": "https://kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620",
+      "date": "2026-12-14T21:15:52.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/discovery-days.jpg",
+      "summary": "It's an impossible task but somebody's gotta try",
+      "tags": []
+    },
+    {
+      "title": "How to unlock Undersea fast travel in Hollow Knight: Silksong",
+      "link": "https://www.polygon.com/hollow-knight-silksong-seaswimmer-undersea-fast-travel-how-to-unlock/",
+      "date": "2026-12-14T21:10:53.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hollow-knight-silksong-undersea-fast-travel-1.jpg",
+      "summary": "Here's how to unlock the Seaswimmer fast travel system in Hollow Knight: Silksong's Sea of Sorrow DLC.",
+      "tags": []
+    },
+    {
+      "title": "Apple's Sci-Fi Thriller Masterpiece Has One of the Best Seasons in TV History",
+      "link": "https://www.polygon.com/severance-season-1-is-one-of-the-best-seasons-in-tv-history/",
+      "date": "2026-12-14T21:05:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/image-3.png",
+      "summary": "Dan Erickson and Ben Stiller changed how we see Apple TV forever with the sci-fi powerhouse series 'Severance.'",
+      "tags": []
+    },
+    {
+      "title": "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side",
+      "link": "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535",
+      "date": "2026-12-14T21:00:15.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/yoda-kotor-1280x720.jpg",
+      "summary": "'You're not just stealing kids' money or breakfast'",
+      "tags": []
+    },
+    {
+      "title": "How to defeat Plasmalax in Hollow Knight Silksong",
+      "link": "https://www.polygon.com/hollow-knight-silksong-plasmalax-boss-how-to-defeat/",
+      "date": "2026-12-14T20:59:23.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hollow-knight-silksong-plasmalax-boss-2.jpg",
+      "summary": "Here's how to beat the Plasmalax boss in Hollow Knight: Silksong's Undersea region.",
+      "tags": []
+    },
+    {
+      "title": "Where to find the Well of Souls in Path of Exile 2",
+      "link": "https://www.polygon.com/path-of-exile-2-poe2-the-well-of-souls-location-crafting-system/",
+      "date": "2026-12-14T20:48:51.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/poe2_guide_wellofsouls_lead_2.jpg",
+      "summary": "Here's where to find the Well of Souls in Path of Exile 2 during Act 2 and how to use the well to craft new items and add affixes.",
+      "tags": []
+    },
+    {
+      "title": "Le retour tant attendu de l'un des meilleurs J-RPG de tous les temps tourne déjà au fiasco",
+      "link": "https://www.jeuxvideo.com/news/2120184/le-retour-tant-attendu-de-l-un-des-meilleurs-j-rpg-de-tous-les-temps-tourne-deja-au-fiasco.htm",
+      "date": "2026-12-14T20:40:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797243171-287-card.jpg",
+      "summary": "Annoncé en grande pompe lors des Game Awards 2026 pour une sortie en 2027, Tales of the Abyss Reprise devait célébrer le monument du jeu de rôle japonais de 2005. Mais les choix…",
+      "tags": []
+    },
+    {
+      "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
+      "link": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
+      "date": "2026-12-14T20:38:16.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/BVGgTDdBr2u3zfpkUYgrPC-1920-80.jpg",
+      "summary": "Gamers: The original Little Monsters.",
+      "tags": []
+    },
+    {
+      "title": "World Of Warcraft&#8217;s Next Major Patch Delayed After Multiple Messy Releases",
+      "link": "https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609",
+      "date": "2026-12-14T20:30:21.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/mantle-vault-1280x720.jpg",
+      "summary": "'Quantity and frequency of updates don't mean much if quality suffers for it'",
+      "tags": [
+        "patch"
+      ]
+    },
+    {
+      "title": "My hour with Wuthering Waves' big 4.0 update",
+      "link": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update/",
+      "date": "2026-12-14T20:21:23.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg",
+      "summary": "Embers of the Everbright is the gacha RPG's biggest update yet.",
+      "tags": []
+    },
+    {
+      "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+      "link": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
+      "date": "2026-12-14T20:17:01.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/VrZsFJMgUJrMXFZLYZmGCQ-1920-80.jpg",
+      "summary": "The updated edition of what is probably the best videogame book of all time will also feature new material on Half Life 2: Episode One and Two.",
+      "tags": []
+    },
+    {
+      "title": "How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator",
+      "link": "https://kotaku.com/how-to-use-a-cheat-code-to-turn-gta-6-into-a-chaos-simulator-2001008554",
+      "date": "2026-12-14T20:00:53.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/GTA-6-lucia-shooting-drinka-1280x720.jpg",
+      "summary": "Sometimes you just want to blow up a bunch of cars or see how long you can fight off police",
+      "tags": []
+    },
+    {
+      "title": "Lady Gaga Dishes On Being In The Witcher 4: &#8216;For Me It&#8217;s Like A Dance&#8217;",
+      "link": "https://kotaku.com/lady-gaga-talks-about-inspiration-for-eating-someones-head-in-the-witcher-4-for-me-its-like-a-dance-2001008560",
+      "date": "2026-12-14T19:30:20.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/witcher-411.jpg",
+      "summary": "The singer said she loves motion capture performance and the way it leaves actors bare",
+      "tags": []
+    },
+    {
+      "title": "« Il n’est plus possible de simplement poser la manette pour s’en sortir » : l’équipe d’Until Dawn 2 nous raconte les secrets de conception de la prochaine exclu PlayStation",
+      "link": "https://www.jeuxvideo.com/news/2120172/il-n-est-plus-possible-de-simplement-poser-la-manette-pour-s-en-sortir-l-equipe-d-until-dawn-2-nous-raconte-les-secrets-de-conception-de-la-prochaine-exclu-playstation.htm",
+      "date": "2026-12-14T19:10:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797242711-139-card.jpg",
+      "summary": "Reprendre le flambeau d’une exclusivité horrifique devenue culte sur PS4 tout en renouvelant sa formule : tel est le défi auquel s’est attelé le studio Firesprite pour Until Dawn…",
+      "tags": []
+    },
+    {
+      "title": "Wizards of the Coast vient de proclamer le plus gros changement aux règles au format Commander depuis des années",
+      "link": "https://fr.ign.com/magic-the-gathering-trading-card-game/94850/wizards-of-the-coast-vient-de-proclamer-le-plus-gros-changement-aux-regles-au-format-commander-depui",
+      "date": "2026-12-14T19:01:37.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/w/wizards-of/wizards-of-the-coast-just-issued-the-biggest-commander-rules_45tj.jpg",
+      "summary": "Ca change la donne.",
+      "tags": []
+    },
+    {
+      "title": "Silksong’s DLC Feels Underwhelming So Far, But Its First Boss Is A Welcome Punch In The Face",
+      "link": "https://kotaku.com/silksongs-dlc-feels-thin-but-its-first-boss-is-a-welcome-punch-in-the-face-2001008536",
+      "date": "2026-12-14T19:00:30.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/sea-of-sorrow-1280x720.jpg",
+      "summary": "If you maybe forgot how Silksong works, the first boss is a great reminder",
+      "tags": []
+    },
+    {
+      "title": "Anya Taylor-Joy Is The Elfiest Elf Who Ever Elfed In Lord Of The Rings: The Hunt For Gollum Trailer",
+      "link": "https://kotaku.com/anya-taylor-joy-is-the-elfiest-elf-who-ever-elfed-in-lord-of-the-rings-the-hunt-for-gollum-trailer-2001008567",
+      "date": "2026-12-14T18:52:39.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/VS-YouTube-147TheLordoftheRingsTheHuntforGollumOfficialTeaserTrailer-YouTube-046-1280x720.jpg",
+      "summary": "And that's saying something because Lee Pace is in the movie too",
+      "tags": []
+    },
+    {
+      "title": "Codes Silver Palace : Liste des codes cadeaux actifs en décembre 2026, comment récupérer les récompenses gratuites",
+      "link": "https://www.jeuxvideo.com/news/2120397/silver-palace-liste-des-codes-actifs-en-decembre-2026-comment-recuperer-les-recompenses-gratuites.htm",
+      "date": "2026-12-14T18:45:11.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179727/1797273459-9395-card.jpg",
+      "summary": "Découvrez la liste des codes de récompenses gratuites à entrer dans les menus de Silver Palace pour bien débuter votre aventure dans ce nouveau gacha. Attention, certaines de ces…",
+      "tags": []
+    },
+    {
+      "title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
+      "link": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+      "date": "2026-12-14T18:42:09.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+      "summary": "Aim high, right?",
+      "tags": []
+    },
+    {
+      "title": "Rahul Kohli Says Saros’ Backlash May Have Soured Him On Acting In Games: ‘I Don’t Like The Community, Sorry’",
+      "link": "https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562",
+      "date": "2026-12-14T18:30:17.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-1280x720.jpg",
+      "summary": "The iZombie and Carrie actor says that he feels TV and film’s audience is ‘more forward thinking’",
+      "tags": []
+    },
+    {
+      "title": "Watson Bay GTA 6 : Code du coffre, Où trouver la Kamacho unique ?",
+      "link": "https://www.jeuxvideo.com/news/2120390/watson-bay-gta-6-code-du-coffre-ou-trouver-la-kamacho-unique.htm",
+      "date": "2026-12-14T18:18:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179727/1797271574-6755-card.jpg",
+      "summary": "Les opportunités de braquage dans les opérations de gang sont d'excellentes opportunités pour trouver de grosses récompenses dans GTA VI. Dans ce guide, on voit où trouver tous…",
+      "tags": []
+    },
+    {
+      "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+      "link": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+      "date": "2026-12-14T18:13:10.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/Nintendo_Logo_Nq9Ztsr.png?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "Nintendo has introduced new content guidelines for the Nintendo eShop targeting low-quality, misleading, and copycat games.",
+      "tags": []
+    },
+    {
+      "title": "Le combat dans le remake de Star Wars: KOTOR sera (globalement) en temps réel expliquent les directeurs du jeu",
+      "link": "https://fr.ign.com/star-wars-knights-of-the-old-republic-remake/94848/le-combat-dans-le-remake-de-star-wars-kotor-sera-globalement-en-temps-reel-expliquent-les-directeurs",
+      "date": "2026-12-14T18:08:04.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/s/star-wars-/star-wars-kotor-remake-will-have-mostly-real-time-combat-dir_2kf6.jpg",
+      "summary": "Un cœur en temps réel, une âme au tour par tour.",
+      "tags": []
+    },
+    {
+      "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
+      "link": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
+      "date": "2026-12-14T18:05:05.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/yYFhk42HeexHNWqBH5hkhQ-1920-80.jpg",
+      "summary": "Meer also hasn't experienced the DLC because he 'didn't have those' when he first played the games.",
+      "tags": []
+    },
+    {
+      "title": "Game and watch - ToeJam & Earl : le film d'Amazon sort enfin du congélateur avec un réalisateur aux commandes",
+      "link": "https://www.gamekult.com/actualite/toejam-earl-le-film-d-amazon-sort-enfin-du-congelateur-avec-un-realisateur-aux-commandes-3050873517.html",
+      "date": "2026-12-14T18:01:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873517/toejam-earl-le-film-d-amazon-sort-enfin-du-congelateur-avec-un-realisateur-aux-commandes-19a0c8fc__800_800__326-0-1234-900.jpg",
+      "summary": "Quatre ans après les premières annonces d'adaptation, le film ToeJam & Earl reprend vie chez Amazon, et c'est un musicien et cinéaste qui est officiellement chargé de réaliser et…",
+      "tags": []
+    },
+    {
+      "title": "Larian’s First Divinity Community Update Teases 2027 Plans, Features Lizard Cum",
+      "link": "https://kotaku.com/divinity-community-update-larian-studios-pax-east-baldurs-gate-3-2001008547",
+      "date": "2026-12-14T18:00:45.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/swenvincke-1280x720.jpg",
+      "summary": "The Baldur’s Gate 3 developer will show the game off at PAX East",
+      "tags": []
+    },
+    {
+      "title": "Steam Frame owner uses Gemini to fix 6 GHz wireless connection issues, hardware writer forced to admit AI can be useful sometimes once again",
+      "link": "https://www.pcgamer.com/hardware/vr-hardware/steam-frame-owner-uses-gemini-to-fix-6-ghz-wireless-connection-issues-hardware-writer-forced-to-admit-ai-can-be-useful-sometimes-once-again/",
+      "date": "2026-12-14T17:59:07.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/oKvebbkBzQt69UNYmB2DTn-1920-80.jpg",
+      "summary": "Fair's fair.",
+      "tags": []
+    },
+    {
+      "title": "Foundational boomer shooter Dusk is about to get a co-op mode after almost 10 years",
+      "link": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/",
+      "date": "2026-12-14T17:59:05.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/ercGzGYVkTfjehgYt5ZRPT-1920-80.jpg",
+      "summary": "Grab a bud and draw some blood as the retro FPS phenom expands its multiplayer options.",
+      "tags": []
+    },
+    {
+      "title": "Jouer à GTA 6 peut vous faire bannir votre compte ! Une IA de bannissement automatique serait en cause",
+      "link": "https://www.jeuxvideo.com/news/2120275/jouer-a-gta-6-peut-vous-faire-bannir-votre-compte-une-ia-de-bannissement-automatique-serait-en-cause.htm",
+      "date": "2026-12-14T17:45:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179726/1797262471-9077-card.jpg",
+      "summary": "On savait que les activités proposées par Rockstar dans GTA 6 n’étaient pas toutes franchement recommandables, mais pas de là à être sanctionnées dans la vraie vie... Plusieurs…",
+      "tags": []
+    },
+    {
+      "title": "Lady Gaga parle de son rôle d'Aurelia dans The Witcher 4 – « Je tiens vraiment à respecter et à honorer les fans de The Witcher »",
+      "link": "https://fr.ign.com/the-witcher-4-1/94845/lady-gaga-parle-de-son-role-daurelia-dans-the-witcher-4-je-tiens-vraiment-a-respecter-et-a-honorer-l",
+      "date": "2026-12-14T17:44:20.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/interview/l/lady-gaga-/lady-gaga-on-playing-aurelia-in-the-witcher-4-i-really-want_wk2t.jpg",
+      "summary": "Nous avons interviewé Lady Gaga et avons évoqué son parcours dans l’art de la performance ainsi que son interprétation du rôle de la gouverneure de Cintra.",
+      "tags": []
+    },
+    {
+      "title": "Le trailer pour Le Seigneur des Anneaux : La Traque de Gollum dévoile les premières images d’Aragorn et de Gandalf jeunes, et bien plus encore",
+      "link": "https://fr.ign.com/lord-of-the-rings-the-hunt-for-gollum/94843/le-trailer-pour-le-seigneur-des-anneaux-la-traque-de-gollum-devoile-les-premieres-images-daragorn-et",
+      "date": "2026-12-14T17:32:57.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/t/the-lord-o/the-lord-of-the-rings-the-hunt-for-gollum-trailer-reveals-fi_u7eu.jpg",
+      "summary": "Avant la communauté.",
+      "tags": []
+    },
+    {
+      "title": "Le Seigneur des Anneaux : La Traque de Gollum - Images du teaser",
+      "link": "https://fr.ign.com/lord-of-the-rings-the-hunt-for-gollum/94847/le-seigneur-des-anneaux-la-traque-de-gollum-images-du-teaser",
+      "date": "2026-12-14T17:32:57.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/gallery/t/the-lord-o/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr_xkqy.jpg",
+      "summary": "Images tirées du tout premier teaser pour le nouveau film préquelle à la communauté de l&#x27;anneaux.",
+      "tags": []
+    },
+    {
+      "title": "Le Seigneur des Anneaux : La Traque de Gollum - Premier teaser",
+      "link": "https://fr.ign.com/video/94844/le-seigneur-des-anneaux-la-traque-de-gollum",
+      "date": "2026-12-14T17:32:57.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/video/l/le-seigneu/le-seigneur-des-anneaux-la-traque-de-gollum_kwgp.jpg",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "Nintendo Makes A Big Move In Its Ongoing War With eShop Slop",
+      "link": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
+      "date": "2026-12-14T17:30:30.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/eshopslop-1280x720.jpg",
+      "summary": "New guidelines are seemingly designed to stop asset flips and low-effort garbage from flooding the Switch 2's store",
+      "tags": []
+    },
+    {
+      "title": "Lac Tallaloko GTA 6 : Code de la porte, comment avoir plus de 50000$ facilement ?",
+      "link": "https://www.jeuxvideo.com/news/2120382/lac-tallaloko-gta-6-code-de-la-porte-comment-avoir-plus-de-50000-facilement.htm",
+      "date": "2026-12-14T17:20:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179727/1797268205-3105-card.jpg",
+      "summary": "Si vous cherchez de quoi remplir votre objectif d'épargne de 2 millions pour avoir la meilleure fin de GTA VI, l'un des manoirs du Lac Tallaloko contient une arme unique et…",
+      "tags": []
+    },
+    {
+      "title": "Astérix et Obélix tome 42 : ce que nous révèle la première planche et l’intrus",
+      "link": "https://fr.ign.com/comics/94840/asterix-et-obelix-tome-42-ce-que-nous-revele-la-premiere-planche-et-lintrus",
+      "date": "2026-12-14T17:03:51.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/65-still-asterix-potion-jpg_n64c.jpg",
+      "summary": "Un intrus comme seul indice.",
+      "tags": []
+    },
+    {
+      "title": "Communiqué de presse / game awards 2026 - Lords of the Fallen 2 : le souls-like sort les griffes et précise sa date de sortie",
+      "link": "https://www.gamekult.com/actualite/lords-of-the-fallen-2-le-souls-like-sort-les-griffes-et-precise-sa-date-de-sortie-3050873516.html",
+      "date": "2026-12-14T17:02:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873516/lords-of-the-fallen-2-e91b83a0__800_800__529-0-2691-2160.jpg",
+      "summary": "Au fil d'une nouvelle bande-annonce très agressive, Lords of the Fallen 2 précise sa date de sortie au 29 avril 2027. De quoi glaner quelques infos supplémentaires dans le…",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Star Wars: Knights Of The Old Republic Dev On GenAI: &#8216;We Love Droids, But We Don&#8217;t Use AI&#8217;",
+      "link": "https://kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523",
+      "date": "2026-12-14T17:00:56.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/kotor-image-1280x720.jpg",
+      "summary": "Game director says that extends to coding as well",
+      "tags": []
+    },
+    {
+      "title": "Pour les joueurs aussi fans de mangas, notre sélection d’idées de cadeaux pour les fêtes",
+      "link": "https://fr.ign.com/mangas/94832/pour-les-joueurs-aussi-fans-de-mangas-notre-selection-didees-de-cadeaux-pour-les-fetes",
+      "date": "2026-12-14T17:00:24.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/61ava4qoldl-sl1108_9pf9.jpg",
+      "summary": "Pourquoi choisir entre manga et gaming quand on peut offrir les deux. Notre guide d&#x27;achats pour offrir un peu de lecture à un joueur, quelque soit ses préférences.",
+      "tags": []
+    },
+    {
+      "title": "New games showcase Discovery Games Week to take place in February 2027",
+      "link": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
+      "date": "2026-12-14T17:00:00.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "A new event has been announced to fill the gap left by the cancellation of February 2027's Steam Next Fest . Discovery Days Games Week is a team-up between Looking For Game's Lucy…",
+      "tags": []
+    },
+    {
+      "title": "Avec 250 Go, Final Fantasy 7 Revelation est plus gros que GTA 6, d'après la config PC",
+      "link": "https://fr.ign.com/final-fantasy-vii-remake-part-3/94841/avec-250-go-final-fantasy-7-revelation-est-plus-gros-que-gta-6-dapres-la-config-pc",
+      "date": "2026-12-14T16:54:34.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/a/at-250gb-f/at-250gb-final-fantasy-7-revelation-is-bigger-than-gta-6-pc_secw.jpg",
+      "summary": "Il va y avoir de la place pour tout le monde ?",
+      "tags": []
+    },
+    {
+      "title": "Les joueurs de GTA 6 pètent définitivement la physique du jeu pour s'envoyer en l'air en trotinette",
+      "link": "https://fr.ign.com/grand-theft-auto-6/94839/les-joueurs-de-gta-6-petent-definitivement-la-physique-du-jeu-pour-senvoyer-en-lair-en-trotinette",
+      "date": "2026-12-14T16:49:13.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/g/gta-6-play/gta-6-players-have-already-found-a-way-to-break-the-games-ph_zmfu.jpg",
+      "summary": "De là je vois ma maison.",
+      "tags": []
+    },
+    {
+      "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
+      "link": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
+      "date": "2026-12-14T16:42:23.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/gPHmnukusrWZfqPT2WnCxZ-1920-80.jpg",
+      "summary": "The closure was announced by the company's CEO on LinkedIn.",
+      "tags": []
+    },
+    {
+      "title": "Larian sort un court métrage pour annoncer du gameplay de Divinity début 2027",
+      "link": "https://fr.ign.com/divinity/94838/larian-sort-un-court-metrage-pour-annoncer-du-gameplay-de-divinity-debut-2027",
+      "date": "2026-12-14T16:35:24.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/l/larian-jus/larian-just-dropped-a-short-film-to-let-us-know-were-getting_5ssj.jpg",
+      "summary": "A l&#x27;aventure !",
+      "tags": []
+    },
+    {
+      "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
+      "link": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+      "date": "2026-12-14T16:31:00.000Z",
+      "sourceId": "gamedev",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt83be029a0729a6ca/6b200cd385f62c2ff579bb53/powerrangersbattle.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Shortly after announcing it is delisting its two Power Rangers titles, nWay has revealed that it is closing down completely.",
+      "tags": []
+    },
+    {
+      "title": "How That New Spyro Game Was Made In Two Years Without AI",
+      "link": "https://kotaku.com/spyro-a-realm-beyond-used-no-generative-ai-in-development-were-hand-wittled-2001007105",
+      "date": "2026-12-14T16:30:10.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/Spyro_Primary_KA_1920x1080_NoLogo-1280x720.jpg",
+      "summary": "'We're hand-whittled'",
+      "tags": []
+    },
+    {
+      "title": "Coin Master developer Moon Active reportedly cutting 200 jobs despite record revenue year",
+      "link": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+      "date": "2026-12-14T16:26:50.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/coin%20master%20free%20spins.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "Coin Master developer Moon Active is reportedly laying off around 200 employees, roughly 10% of its workforce.",
+      "tags": []
+    },
+    {
+      "title": "Game awards 2026 - Plus ouvert et plus gore, Back 4 Blood 2 s'éloigne radicalement de son prédécesseur et donc de Left 4 Dead",
+      "link": "https://www.gamekult.com/actualite/plus-ouvert-et-plus-gore-back-4-blood-2-s-eloigne-radicalement-de-son-predecesseur-et-donc-de-left-4-dead-3050873515.html",
+      "date": "2026-12-14T16:25:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873515/plus-ouvert-et-plus-gore-back-4-blood-2-s-eloigne-radicalement-de-son-predecesseur-et-donc-de-left-4-dead-46a0f0c4__800_800__793-0-2953-2160.jpg",
+      "summary": "Très discret depuis la fin des mises à jour de Back 4 Blood, Turtle Rock Studios n'était pas en train de se tourner les pouces pour autant. Comme annoncé aux Game Awards 2026, le…",
+      "tags": []
+    },
+    {
+      "title": "Realme 17 Ultra : ce que l’on sait du premier « Ultra » de la marque avant son lancement début 2027",
+      "link": "https://fr.ign.com/realme-17-ultra/94837/realme-17-ultra-ce-que-lon-sait-du-premier-ultra-de-la-marque-avant-son-lancement-debut-2027",
+      "date": "2026-12-14T16:24:18.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/realme-17-ultra_a7zg.jpg",
+      "summary": "Le premier Ultra de la série.",
+      "tags": []
+    },
+    {
+      "title": "Cette maison dans GTA 6 est remplie de robots qui vous attaquent si vous entrez",
+      "link": "https://www.jeuxvideo.com/news/2120257/cette-maison-dans-gta-6-est-remplie-de-robots-qui-vous-attaquent-si-vous-entrez.htm",
+      "date": "2026-12-14T16:15:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797244823-5243-card.jpg",
+      "summary": "Vous pensiez avoir tout vu dans GTA 6 ? Voici un événement bien caché qui va vous étonner... Attention, c'est pour un public averti !",
+      "tags": []
+    },
+    {
+      "title": "Critique Dune, Troisème partie : des vers et du sable à n’en plus finir",
+      "link": "https://fr.ign.com/dune-part-three/94836/critique-dune-troiseme-partie-des-vers-et-du-sable-a-nen-plus-finir",
+      "date": "2026-12-14T16:00:23.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/photo/default/dun3-t1-0054rv3-1773770232952_cm5y.jpg",
+      "summary": "Des vers et du sable à n’en plus finir. Une conclusion dont les mécaniques se grippent avec trop de sable dans les rouages, mais qui reste portée par son élan afin de finir en…",
+      "tags": []
+    },
+    {
+      "title": "Le Festival volant d'hiver Disney Dreamlight Valley 2026 : comment résoudre tous les casse-têtes de cet événement ?",
+      "link": "https://www.jeuxvideo.com/news/2120041/le-festival-volant-d-hiver-disney-dreamlight-valley-2026-comment-resoudre-tous-les-casse-tetes-de-cet-evenement.htm",
+      "date": "2026-12-14T16:00:15.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797244544-9093-card.jpg",
+      "summary": "Le Festival volant d'hiver est de retour dans dernière mise à jour de Disney Dreamlight Valley ! Du 3 au 31 décembre, rendez-vous dans le village de Noël depuis le portail sur…",
+      "tags": [
+        "patch"
+      ]
+    },
+    {
+      "title": "Swen Vincke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
+      "link": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
+      "date": "2026-12-14T15:52:12.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/2qA4x2XKKyvHrjZBnQPMkn-1920-80.jpg",
+      "summary": "\"Over an hour\" of gameplay coming in August.",
+      "tags": []
+    },
+    {
+      "title": "Game awards 2026 - 007 First Light dépasse les 5 millions de ventes et accueillera sa première mission 00 début 2027",
+      "link": "https://www.gamekult.com/actualite/007-first-light-depasse-les-5-millions-de-ventes-et-accueillera-sa-premiere-mission-00-debut-2027-3050873512.html",
+      "date": "2026-12-14T15:50:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873512/007-first-light-77d11387__800_800__130-242-759-872.jpg",
+      "summary": "007 First Light est peut-être reparti bredouille des Game Awards, mais le goût de la victoire est encore bien présent chez IO Interactive au moment d'annoncer que son jeu…",
+      "tags": []
+    },
+    {
+      "title": "ESA calls for federal tax credit for US game development",
+      "link": "https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/",
+      "date": "2026-12-14T15:45:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/139740/90479/esalogo_l660.jpg",
+      "summary": "The Entertainment Software Association (ESA) has urged US lawmakers to introduce a federal tax credit for video game development, affirming that the country needs stronger…",
+      "tags": []
+    },
+    {
+      "title": "4 takeaways from MaliyoCON 2: Blunt investors, the role of AI, one-hit debate returns and the need to not quit",
+      "link": "https://www.pocketgamer.biz/4-takeaways-from-maliyocon-2/",
+      "date": "2026-12-14T15:44:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142653/90477/maliyocon-2-takeaways_l660.jpg",
+      "summary": "MaliyoCON 2, billed as \"Africa's first mobile games conference\", has come to a close in Lagos after three days of talks, investor sessions and festival events for African game…",
+      "tags": []
+    },
+    {
+      "title": "The Mobile Mavens’ standout games companies of 2026 | Part 2",
+      "link": "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-2/",
+      "date": "2026-12-14T15:43:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142657/90478/mavensnotablecompaniespart2_l660.jpg",
+      "summary": "As part of our end-of-year Mobile Mavens series, we've been asking industry experts which companies stood out to them in 2026 and why. In part two, we hear from more of the Mavens…",
+      "tags": []
+    },
+    {
+      "title": "L'après Baldur's Gate 3 se précise : Larian dévoilera une heure de gameplay de Divinity le 22 avril 2027",
+      "link": "https://www.gamekult.com/actualite/l-apres-baldur-s-gate-3-se-precise-larian-devoilera-une-heure-de-gameplay-de-divinity-le-22-avril-2027-3050873520.html",
+      "date": "2026-12-14T15:28:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873520/l-apres-baldur-s-gate-3-se-precise-larian-devoilera-une-heure-de-gameplay-de-divinity-le-22-avril-2027-7a597777__800_800__847-0-2483-1636.jpg",
+      "summary": "Larian Studios rompt le silence et sort de sa boîte pour donner des nouvelles réjouissantes de Divinity, son prochain grand jeu de rôle dévoilé il y a un an. Figurez-vous que le…",
+      "tags": []
+    },
+    {
+      "title": "Scopely has quietly bought a stake in Godforge maker Fateless",
+      "link": "https://mobilegamer.biz/scopely-has-quietly-bought-a-stake-in-godforge-maker-fateless/",
+      "date": "2026-12-14T15:27:38.000Z",
+      "sourceId": "mgbiz",
+      "image": null,
+      "summary": "Company filings suggest that the Monopoly Go maker has paid about $14m for a ~22% stake, plus a ‘first refusal’ option to buy.",
+      "tags": []
+    },
+    {
+      "title": "What lessons should the games industry take from GTA 6? | Year in Review",
+      "link": "https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review",
+      "date": "2026-12-14T15:27:00.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/Jason_and_Lucia_03.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "Grand Theft Auto 6 had a seismic impact on the games industry this year, easily becoming the biggest entertainment launch of all time and receiving adulatory praise from reviewers…",
+      "tags": []
+    },
+    {
+      "title": "Up yours, memory crisis: Here are six of the best deals on gaming PCs with 32 GB of RAM I can find",
+      "link": "https://www.pcgamer.com/hardware/gaming-pcs/up-yours-memory-crisis-here-are-six-of-the-best-deals-on-gaming-pcs-with-32-gb-of-ram-i-can-find/",
+      "date": "2026-12-14T15:24:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/S9KQgD6zpAxQMkdMTQuy84-1920-80.jpg",
+      "summary": "Some DDR4, some DDR5.",
+      "tags": []
+    },
+    {
+      "title": "Communiqué de presse / game awards 2026 - Witchfire : le FPS roguelite sortira d'accès anticipé en février 2027",
+      "link": "https://www.gamekult.com/actualite/witchfire-le-fps-roguelite-sortira-d-acces-anticipe-en-fevrier-2027-3050873514.html",
+      "date": "2026-12-14T15:03:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873514/644986eb__800_800__749-57-1883-1190.jpg",
+      "summary": "Sur le radar des kiffeurs de FPS et de dark fantasy depuis quelques années, le roguelite Witchfire a affiné sa recette au fil des retours des joueurs et s'affirme désormais paré à…",
+      "tags": []
+    },
+    {
+      "title": "Plus grosse sortie de jeu vidéo gratuit du mois, Path of Exile 2 n'atteint pas ses objectifs de joueurs",
+      "link": "https://www.jeuxvideo.com/news/2120141/plus-grosse-sortie-de-jeu-video-gratuit-du-mois-path-of-exile-2-n-atteint-pas-ses-objectifs-de-joueurs.htm",
+      "date": "2026-12-14T15:00:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797240778-2694-card.jpg",
+      "summary": "Après deux années passées en accès anticipé, Path of Exile 2 avait toutes les cartes en main pour faire de sa sortie gratuite un véritable événement. Grinding Gear Games s'était…",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Women-Led Games launches grants of up to $20,000 for women-led studios",
+      "link": "https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/",
+      "date": "2026-12-14T15:00:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142670/90485/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios_l660.jpg",
+      "summary": "Women-Led Games has launched a new grant programme offering between $5,000 and $20,000 to women-led development teams. The initiative aims to increase women's representation in…",
+      "tags": []
+    },
+    {
+      "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
+      "link": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+      "date": "2026-12-14T14:59:30.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/immens.webp?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "AI-powered 3D game engine Immens, developed by a veteran team from Epic Games including the former lead evangelist for Unreal Engine, has debuted its first trailer , and announced…",
+      "tags": []
+    },
+    {
+      "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+      "link": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+      "date": "2026-12-14T14:57:15.000Z",
+      "sourceId": "gamedev",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt540724e911d274c4/6a74a04c5335bd66218dbfb3/Nintendo-Switch-2-rebajada.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Nintendo is cracking down on low-quality games that suffer from 'an apparent lack of sufficient review and quality control.'",
+      "tags": []
+    },
+    {
+      "title": "Genshin Impact - Trailer officiel du personnage Anastasya",
+      "link": "https://fr.ign.com/genshin-impact/94849/genshin-impact-trailer-officiel-du-personnage-anastasya",
+      "date": "2026-12-14T14:44:53.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/video/g/genshin-im/genshin-impact-official-anastasya-dawnbreak-character-traile_xk9b.jpg",
+      "summary": "Découvrez-en davantage sur Anastasya dans cette dernière bande-annonce du RPG Action Genshin Impact. Genshin Impact est disponible sur PlayStation 5 (PS5), l’App Store, Google…",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Cygames to migrate five games to AWS after Umamusume: Pretty Derby and others enter emergency maintenance",
+      "link": "https://www.pocketgamer.biz/cygames-to-migrate-five-games-to-aws-after-server-security-breaches/",
+      "date": "2026-12-14T14:41:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/140109/90483/umamusume-pretty-derby-story-act-1-finale_l660.jpg",
+      "summary": "Cygames has revealed plans to move five of its major live-service games in Japan to Amazon Web Services (AWS) after its third-party server provider NHN Techorus suffered two…",
+      "tags": []
+    },
+    {
+      "title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
+      "link": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/",
+      "date": "2026-12-14T14:21:26.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
+      "summary": "Steel cloud, silver lining.",
+      "tags": []
+    },
+    {
+      "title": "Game awards 2026 - Après Have a Nice Death, Magic Design revient avec le jeu de plongée NAUTUS",
+      "link": "https://www.gamekult.com/actualite/apres-have-a-nice-death-magic-design-revient-avec-le-jeu-de-plongee-nautus-3050873513.html",
+      "date": "2026-12-14T14:16:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873513/nautus-les-createurs-de-have-a-nice-death-plongent-avec-un-cousin-cooperatif-de-dave-the-diver-6c5c3d4c__800_800__488-0-1395-900.jpg",
+      "summary": "Changement d'ambiance radical pour Magic Design Studios. Après la satire bureaucratique de Have a Nice Death, le studio s'associe à Arc Games pour NAUTUS, une aventure sous-marine…",
+      "tags": []
+    },
+    {
+      "title": "Hollow Knight : Silksong - Sea of Sorrow - La mer du chagrin fait-elle notre bonheur ?",
+      "link": "https://fr.ign.com/hollow-knight-silksong/94826/hollow-knight-silksong-sea-of-sorrow-la-mer-du-chagrin-fait-elle-notre-bonheur",
+      "date": "2026-12-14T14:00:22.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/sea-of-sorrow-1_cd4v.jpg",
+      "summary": "Souquez les artimuses. C’est pas Hornet qui prend la mer, c’est la mer qui prend Hornet. Mais pas pour très longtemps. Voilà le pitch tout simple de la toute première extension du…",
+      "tags": []
+    },
+    {
+      "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
+      "link": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
+      "date": "2026-12-14T14:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/YmkcyuuxhRBgPE8XbLp6Ci-1920-80.png",
+      "summary": "Unclear if I'll still be slamming the Power Attack button as much as I used to.",
+      "tags": []
+    },
+    {
+      "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
+      "link": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
+      "date": "2026-12-14T14:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+      "summary": "\"Muchu shaka paka.\"",
+      "tags": []
+    },
+    {
+      "title": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
+      "link": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
+      "date": "2026-12-14T13:48:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/adxDm4NPjw2sAa66FXMp8f-1920-80.jpg",
+      "summary": "\"One good thing about the QA team at Capcom is they will give you very honest feedback.\"",
+      "tags": []
+    },
+    {
+      "title": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
+      "link": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
+      "date": "2026-12-14T13:36:54.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/ziicexnPjF5iWztHakpPxi-1920-80.jpg",
+      "summary": "I've tested a few of Secretlab's new Magnus accessories and it's the casters I'm impressed with most.",
+      "tags": []
+    },
+    {
+      "title": "Hot Five: Playrix reportedly cutting staff, Infinity Nikki’s second anniversary, and UK social media ban excludes games",
+      "link": "https://www.pocketgamer.biz/hot-five-playrix-reportedly-cutting-staff-infinity-nikkis-second-anniversary-and-uk-social-media-ban-excludes-games/",
+      "date": "2026-12-14T13:23:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142669/90481/hot-five-december-2-2026_l660.jpg",
+      "summary": "To help get you primed and ready for another week in mobile gaming, we've curated the biggest stories you need to know from the last seven days. 1) Playrix reportedly cutting…",
+      "tags": []
+    },
+    {
+      "title": "Canne à pêche Hollow Knight Silksong Sea of Sorrow : Comment obtenir l'outil Tisse-ligne dans le Manoir ?",
+      "link": "https://www.jeuxvideo.com/news/2120278/canne-a-peche-hollow-knight-silksong-sea-of-sorrow-comment-obtenir-l-outil-tisse-ligne-dans-le-manoir.htm",
+      "date": "2026-12-14T13:10:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179725/1797251379-5887-card.jpg",
+      "summary": "Le Tisse-ligne est un outil essentiel dans le DLC gratuit Sea of Sorrow de Hollow Knight Silksong pour débloquer le mini jeu de pêche. Découvrez les étapes à suivre pour l'obtenir…",
+      "tags": []
+    },
+    {
+      "title": "Game awards 2026 - Après le génial Chants of Sennaar, Rundisc revient avec The Fall of Sil Myrrha",
+      "link": "https://www.gamekult.com/actualite/apres-le-genial-chants-of-sennaar-rundisc-revient-avec-the-fall-of-sil-myrrha-3050873511.html",
+      "date": "2026-12-14T13:01:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873511/apres-le-genial-chants-of-sennaar-rundisc-revient-avec-the-fall-of-sil-myrrha-f5961b6f__800_800__442-0-1521-1080.jpg",
+      "summary": "Après le triomphe critique de Chants of Sennaar, le studio toulousain Rundisc a profité des Game Awards pour dévoiler The Fall of Sil Myrrha. Même monde, même patte graphique…",
+      "tags": []
+    },
+    {
+      "title": "CD Projekt explique pourquoi il est « extrêmement précieux » de faire appel à des Stars pour ses jeux",
+      "link": "https://fr.ign.com/the-witcher-4-1/94834/cd-projekt-explique-pourquoi-il-est-extremement-precieux-de-faire-appel-a-des-stars-pour-ses-jeux",
+      "date": "2026-12-14T12:46:46.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/t/the-reason/the-reason-why-cd-projekt-red-finds-casting-a-list-stars-ext_trt8.jpg",
+      "summary": "“Hey, cette personne à sa place dans à cette licence.”",
+      "tags": []
+    },
+    {
+      "title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
+      "link": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+      "date": "2026-12-14T12:40:08.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/CgHoVicGNwLPFSBKVVZA4a-1920-80.jpg",
+      "summary": "The Japanese X account is either warning gamers it's going to get even tougher... or is just, y'know, marketing.",
+      "tags": []
+    },
+    {
+      "title": "Supercell’s Squad Busters goes offline permanently today",
+      "link": "https://mobilegamer.biz/supercells-squad-busters-goes-offline-permanently-today/",
+      "date": "2026-12-14T12:40:08.000Z",
+      "sourceId": "mgbiz",
+      "image": null,
+      "summary": "The team battler’s servers were closed this morning following the game’s removal from the app stores on December 1.",
+      "tags": []
+    },
+    {
+      "title": "Kakao Games acquires 39.56% stake in Me2on for $74m",
+      "link": "https://www.pocketgamer.biz/kakao-games-acquires-3956-stake-in-me2on-for-68m/",
+      "date": "2026-12-14T12:31:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142666/90480/kakao-me2on_l660.jpg",
+      "summary": "Kakao Games has acquired a 39.56% stake in global casual game developer Me2on for approximately 98 billion won ($74 million), making it the company's largest shareholder. As…",
+      "tags": []
+    },
+    {
+      "title": "Kevin Feige précise que Miles Morales n'est pas dans Avengers: Secret Wars, mais reste muet sur le spidey de Tom Holland",
+      "link": "https://fr.ign.com/avengers-doomsday/94831/kevin-feige-precise-que-miles-morales-nest-pas-dans-avengers-secret-wars-mais-reste-muet-sur-la-pres",
+      "date": "2026-12-14T12:22:36.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/k/kevin-feig/kevin-feige-says-miles-morales-isnt-in-avengers-secret-wars_zmh8.jpg",
+      "summary": "A quand sur la toile ?",
+      "tags": []
+    },
+    {
+      "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+      "link": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+      "date": "2026-12-14T11:55:31.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/JNnPn2cEPatmUTG9JiMowA-1920-80.jpg",
+      "summary": "Ciara Berkeley's been getting her mocap legs.",
+      "tags": []
+    },
+    {
+      "title": "Huawei MatePad Air Z : tablette de 12 pouces dès 599 € en Europe, mais toujours absente du marché français",
+      "link": "https://fr.ign.com/huawei-matepad-air-z/94833/huawei-matepad-air-z-tablette-de-12-pouces-des-599-eur-en-europe-mais-toujours-absente-du-marche-fra",
+      "date": "2026-12-14T11:52:11.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/huawei-matepad-air-z_sjb9.jpg",
+      "summary": "Finesse, PaperMatte et bureautique IA.",
+      "tags": []
+    },
+    {
+      "title": "Game and watch / game awards 2026 - Fallout saison 3 : vous prendrez bien une bonne dose de fan-service avec la bande-annonce de la suite ?",
+      "link": "https://www.gamekult.com/actualite/fallout-saison-3-vous-prendrez-bien-un-bonne-de-fan-service-avec-la-bande-annonce-de-la-suite-3050873509.html",
+      "date": "2026-12-14T11:51:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873509/fallout-saison-3-vous-prendrez-bien-un-bonne-de-fan-service-avec-la-bande-annonce-de-la-suite-44c0c13f__800_800__480-0-1559-1080.jpg",
+      "summary": "Le tout premier trailer de la saison 3 de Fallout confirme le retour de la série en 2027 sur Amazon Prime Video, avec en bouquet final l'apparition du Gundam de la licence.",
+      "tags": []
+    },
+    {
+      "title": "Capcom a tout compris avec son futur jeu de zombie : il va faire tout le contraire du dernier épisode, et c'est une bonne nouvelle",
+      "link": "https://www.jeuxvideo.com/news/2120163/capcom-a-tout-compris-avec-son-futur-jeu-de-zombie-il-va-faire-tout-le-contraire-du-dernier-episode-et-c-est-une-bonne-nouvelle.htm",
+      "date": "2026-12-14T11:50:10.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797241933-7096-card.jpg",
+      "summary": "Dix ans après un quatrième volet qui avait fait l’unanimité contre lui, Capcom ressuscite sa saga culte avec Dead Rising Wreckoning. Dévoilé aux Game Awards 2026 et attendu pour…",
+      "tags": []
+    },
+    {
+      "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+      "link": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+      "date": "2026-12-14T11:48:25.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/uF2XfcsQfehZqyDk9BSemN-1920-80.jpg",
+      "summary": "Think of my precious gigabytes.",
+      "tags": []
+    },
+    {
+      "title": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors",
+      "link": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
+      "date": "2026-12-14T11:38:40.000Z",
+      "sourceId": "gibiz",
+      "image": "https://assetsio.gnwcdn.com/fnatic.png?width=690&quality=85&format=jpg&auto=webp",
+      "summary": "UPDATE : Esports organisation Fnatic has been bought out of administration by a consortium of investors including previous backer Boostrap Europe and its original founder Sam…",
+      "tags": []
+    },
+    {
+      "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
+      "link": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
+      "date": "2026-12-14T11:13:39.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/yCvVpTt3ZcgiJjr85uqvaj-1920-80.jpg",
+      "summary": "The extraction shooter is experiencing \"unexpected technical issues on the backend\".",
+      "tags": []
+    },
+    {
+      "title": "« Nous sommes submergés par tout l’amour que l'on reçoit » The Witcher 4 est déjà un immense carton avant sa sortie",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/the-witcher-4-carton-million-wishlist-728813?utm_source=RSS",
+      "date": "2026-12-14T11:06:38.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/728794_6b1fa1dc88d19.jpg",
+      "summary": "The Witcher 4 n'a même pas de date de sortie que c'est déjà un énorme succès auprès des fans. Le jeu a déjà franchi un premier cap important à une vitesse hallucinante peu après…",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "HBO Max : toutes les sorties de la semaine, avec une saga culte qui a bercé votre enfance",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/hbo-max-nouveautes-semaine-14-20-decembre-2026-728811?utm_source=RSS",
+      "date": "2026-12-14T10:58:59.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/701770_68c0276888dda.webp",
+      "summary": "Voici toutes les nouveautés à venir sur HBO Max cette semaine, avec la présence notamment d’une saga culte qui a bercé la jeunesse de millions de personnes.",
+      "tags": []
+    },
+    {
+      "title": "Énigme des cloches Silksong Sea of Sorrow : Dans quel ordre déclencher les tintements du Récif Tranchécume ?",
+      "link": "https://www.jeuxvideo.com/news/2120177/enigme-des-cloches-silksong-sea-of-sorrow-dans-quel-ordre-declencher-les-tintements-du-recif-tranchecume.htm",
+      "date": "2026-12-14T10:50:12.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797244953-3116-card.jpg",
+      "summary": "Le DLC gratuit Sea of Sorrow de Hollow Knight Silksong dispose de son lot d'épreuves, de secret et d'énigmes. Voici un guide dédié à la série de tintements à déclencher pour…",
+      "tags": []
+    },
+    {
       "title": "Jobs digest: moves and promotions at Scopely, Nexon, Roblox, Apple, SciPlay, AppLovin, more",
       "link": "https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-scopely-nexon-roblox-apple-sciplay-applovin-and-more/",
       "date": "2026-12-14T10:48:27.000Z",
@@ -127,12 +1250,30 @@
       "tags": []
     },
     {
+      "title": "PlayStation trouve les jeux modernes trop longs et veut des jeux plus courts",
+      "link": "https://www.jeuxvideo.com/news/2120123/playstation-trouve-les-jeux-modernes-trop-longs-et-veut-des-jeux-plus-courts.htm",
+      "date": "2026-12-14T10:48:24.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797243938-1761-card.jpg",
+      "summary": "À force de vouloir bâtir des mondes toujours plus vastes et interminables, les géants du jeu vidéo se sont enfermés dans une impasse économique. Lors d'une prise de parole…",
+      "tags": []
+    },
+    {
       "title": "Pour Lost Order (l'arlésienne de Yasumi Matsuno), Cygames explique pourquoi Platinum Games ne fait plus partie du projet",
       "link": "https://www.gamekult.com/actualite/pour-lost-order-l-arlesienne-de-yasumi-matsuno-cygames-explique-pourquoi-platinum-games-ne-fait-plus-partie-du-projet-3050873510.html",
       "date": "2026-12-14T10:46:00.000Z",
       "sourceId": "gamekult",
       "image": "https://cdn.gamekult.com/optim/images/news/30/3050873510/pour-lost-order-l-arlesienne-de-yasumi-matsuno-cygames-explique-pourquoi-platinum-games-ne-fait-plus-partie-du-projet-444b7c2d__800_800__272-0-1354-1080.png",
       "summary": "Cygames a présenté Lost Order la semaine dernière, dans une version complètement retravaillée par rapport au projet d'origine lancé en 2016. Pour l'occasion, le directeur Yuji…",
+      "tags": []
+    },
+    {
+      "title": "« C'est la même légende, mais racontée par un autre conteur » 20 ans plus tard, Star Wars KOTOR Remake va faire renaître un monument du RPG et restera fidèle au jeu original",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/star-wars-kotor-remake-changements-histoire-728806?utm_source=RSS",
+      "date": "2026-12-14T10:37:37.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/728651_6b1ac97137866.jpg",
+      "summary": "Après 5 ans d’attente, Star Wars KOTOR Remake est enfin sorti de l’ombre lors des Game Awards 2026. Les développeurs s’expriment sur leurs intentions de rester fidèles au RPG…",
       "tags": []
     },
     {
@@ -163,13 +1304,15 @@
       "tags": []
     },
     {
-      "title": "Kevin Feige précise que Miles Morales n'est pas dans Avengers: Secret Wars, mais reste muet sur la présence du spidey de Tom Holland",
-      "link": "https://fr.ign.com/avengers-doomsday/94831/kevin-feige-precise-que-miles-morales-nest-pas-dans-avengers-secret-wars-mais-reste-muet-sur-la-pres",
-      "date": "2026-12-14T10:19:04.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/k/kevin-feig/kevin-feige-says-miles-morales-isnt-in-avengers-secret-wars_ugn2.jpg",
-      "summary": "Quand sur la toile ?",
-      "tags": []
+      "title": "Hollow Knight Silksong : Où trouver la nouvelle carte du DLC Sea of Sorrow ?",
+      "link": "https://www.jeuxvideo.com/news/2120140/hollow-knight-silksong-ou-trouver-la-nouvelle-carte-du-dlc-sea-of-sorrow.htm",
+      "date": "2026-12-14T10:20:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179724/1797240773-5155-card.jpg",
+      "summary": "La mise à jour gratuite Sea of Sorrow invite Hornet à explorer les eaux troubles au large de Pharloom. Dans ce guide, découvrez les prérequis indispensables et le chemin exact…",
+      "tags": [
+        "patch"
+      ]
     },
     {
       "title": "Des joueurs Xbox débloquent un succès grossier sur GTA 6 et se font bannir par une IA de Microsoft, la société émet un communiqué",
@@ -187,15 +1330,6 @@
       "sourceId": "gamekult",
       "image": "https://cdn.gamekult.com/optim/images/news/30/3050873508/kotor-remake-son-realisateur-promet-de-rester-fidele-a-l-histoire-de-l-original-b8efef54__800_800__313-0-1214-900.jpg",
       "summary": "Ivan Zorkic, réalisateur du remake de Star Wars : Knights of the Old Republic, veut garder intacte l'essence du récit d'origine, comme il l'explique dans un entretien publié sur…",
-      "tags": []
-    },
-    {
-      "title": "How GTA 6&#8242;s &#8216;Tits Ass Drug Money&#8217; Achievement Led AI To Issue Multiple Xbox Account Suspensions",
-      "link": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
-      "date": "2026-12-14T10:00:52.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg",
-      "summary": "Trolls reporting player profiles took advantage of Microsoft's god-awful AI moderation tools",
       "tags": []
     },
     {
@@ -217,15 +1351,6 @@
       "tags": []
     },
     {
-      "title": "FF7 Revelation vous offrira des contenus gratuits à son lancement, voici comment les obtenir",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/ff7-revelation-cadeaux-offerts-comment-les-obtenir-728804?utm_source=RSS",
-      "date": "2026-12-14T09:35:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/722260_6a9ab1b6d73bf.jpg",
-      "summary": "À sa sortie en 2027, FF7 Revelation proposera différents cadeaux gratuits aux joueurs de FF7 Remake Intergrade et FF7 Rebirth. Voici les conditions pour les obtenir.",
-      "tags": []
-    },
-    {
       "title": "PG Connects London - last chance to save up to £150!",
       "link": "https://www.pocketgamer.biz/pg-connects-london-last-chance-to-save-up-to-150/",
       "date": "2026-12-14T09:31:00.000Z",
@@ -244,15 +1369,6 @@
       "tags": []
     },
     {
-      "title": "Intergalactic : une excellente nouvelle pour le prochain Naughty Dog malgré son silence",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/intergalactic-heretic-prophet-date-sortie-2027-728803?utm_source=RSS",
-      "date": "2026-12-14T09:26:44.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/644533_675feeda60dc3.png",
-      "summary": "Intergalactic The Heretic Prophet a disparu, mais Naughty Dog nous promet des infos l'année prochaine et une autre bonne nouvelle se confirme concernant sa sortie.",
-      "tags": []
-    },
-    {
       "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
       "link": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
       "date": "2026-12-14T09:13:50.000Z",
@@ -262,30 +1378,12 @@
       "tags": []
     },
     {
-      "title": "Magic's Leaked Nauctis Commander Deck Includes a $200 Reprint",
-      "link": "https://www.polygon.com/magic-mtg-leaked-nauctis-commander-decks-jaws-reprint-spawn-of-kalekao/",
-      "date": "2026-12-14T09:13:42.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7560755/jaws.jpg",
-      "summary": "One of the MTG Commander decks for the upcoming Nauctis set includes a Secret Lair-only card currently worth around $200.",
-      "tags": []
-    },
-    {
       "title": "Armed Fantasia : privé de 505 Games, le successeur de Wild Arms cherche un nouvel éditeur mais n'abandonne pas",
       "link": "https://www.gamekult.com/actualite/armed-fantasia-prive-de-505-games-le-successeur-de-wild-arms-cherche-un-nouvel-editeur-mais-n-abandonne-pas-3050873507.html",
       "date": "2026-12-14T09:12:00.000Z",
       "sourceId": "gamekult",
       "image": "https://cdn.gamekult.com/optim/images/news/30/3050873507/armed-fantasia-prive-de-505-games-le-successeur-de-wild-arms-cherche-un-nouvel-editeur-f724ad56__800_800__1082-0-3898-2813.png",
       "summary": "Le 11 décembre, Wild Bunch Productions a publié une déclaration à propos d'Armed Fantasia, le fameux successeur spirituel de Wild Arms dont le développement s'avère…",
-      "tags": []
-    },
-    {
-      "title": "8 Perfect 'Peanuts' Comics That Made Snoopy and Woodstock a Christmas Tradition",
-      "link": "https://www.polygon.com/best-christmas-day-peanuts-comics-starring-snoopy-and-woodstock/",
-      "date": "2026-12-14T09:01:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vs-youtube-snoopypresents12daysofsnoopyofficialtrailerappletv-youtube-0-02.jpg",
-      "summary": "Throughout his 50-year on Peanuts, the most memorable Christmas Day comics always starred Snoopy and Woodstock.",
       "tags": []
     },
     {
@@ -307,26 +1405,6 @@
       "tags": []
     },
     {
-      "title": "« Ils s’engagent dans la voie que nous suivons depuis très longtemps » Un vétéran de Naughty Dog donne son avis sur GTA 6, voici ce qu'il en pense",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/crossfire-developpeur-veteran-naughty-dog-declaration-gta-6-avis-728801?utm_source=RSS",
-      "date": "2026-12-14T08:53:37.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img//_6a96bddeaa08e.jpg",
-      "summary": "Attendu pour 2027, Crossfire devrait parler aux joueurs qui ont adoré GTA 6 selon l’un des co-fondateurs de That’s No Moon, qui ne cache pas sa confiance envers le projet.",
-      "tags": []
-    },
-    {
-      "title": "La nouvelle Nintendo Switch 2 collector risque de rapidement finir en rupture, voici où vous pouvez l'acheter",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/nintendo-switch-2-duskbloods-collector-728799?utm_source=RSS",
-      "date": "2026-12-14T08:43:13.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/698297_68662e7913312.jpg",
-      "summary": "La Nintendo Switch 2 The Duskbloods est disponible en précommande et elle risque de partir très vite, voici où l'acheter au meilleur prix pour ne pas rater votre chance.",
-      "tags": [
-        "release"
-      ]
-    },
-    {
       "title": "Lee Majors, l'homme qui valait 3 milliards, est à décédé à 87 ans",
       "link": "https://fr.ign.com/the-six-million-dollar-man/94822/lee-majors-lhomme-qui-valait-3-milliards-est-a-decede-a-87-ans",
       "date": "2026-12-14T08:40:39.000Z",
@@ -336,475 +1414,12 @@
       "tags": []
     },
     {
-      "title": "Disney+ : toutes les sorties de la semaine, avec la fin d'une série adorée et du cinéma français",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/disney-sorties-semaine-decembre-2026-s3-728798?utm_source=RSS",
-      "date": "2026-12-14T08:32:18.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/558679_663600dae83c8.png",
-      "summary": "Quelles sont les nouveautés séries et films de cette semaine sur Disney+ ? Ce sera calme, mais voici tous les nouveaux programmes attendus pour les prochains jours.",
-      "tags": []
-    },
-    {
-      "title": "« Maintenant vous devrez vivre avec » The Witcher 4 s’attaque à l’un des plus grands problèmes des RPG et vous risquez de vous reconnaître",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/the-witcher-4-choix-consequences-weber-728794?utm_source=RSS",
-      "date": "2026-12-14T08:06:48.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/728794_6b1fa1dc88d19.jpg",
-      "summary": "The Witcher 4 a sorti le grand jeu lors des Game Awards 2026 et ses développeurs en disent plus sur son système de choix et de conséquences, qui s’attaquera à l’un des plus vieux…",
-      "tags": []
-    },
-    {
-      "title": "PS Plus : l'un de vos jeux gratuits cultes a reçu une grande mise à jour surprise avec plein de nouveautés",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/ps-plus-bioshock-legacy-collection-mise-a-jour-gratuite-nouveautes-728795?utm_source=RSS",
-      "date": "2026-12-14T08:01:37.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/728795_6b1fa149cb512.jpg",
-      "summary": "En marge des annonces des Game Awards, BioShock a également réservé une autre belle surprise aux fans de la franchise, dont les abonnés au PS Plus peuvent aussi profiter.",
-      "tags": [
-        "patch"
-      ]
-    },
-    {
-      "title": "Game awards 2026 - Ovates of the Wheel : après la NES, puis la Super NES, Sabotage Studio s'apprête à rendre hommage à la période Nintendo 64",
-      "link": "https://www.gamekult.com/actualite/ovates-of-the-wheel-apres-la-nes-puis-la-super-nes-sabotage-studio-s-apprete-a-rendre-hommage-a-la-periode-nintendo-64-3050873506.html",
-      "date": "2026-12-14T07:56:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873506/ovates-of-the-wheel-apres-la-nes-puis-la-super-nes-sabotage-studio-s-apprete-a-rendre-hommage-a-la-periode-nintendo-64-e13fd034__800_800__654-0-1735-1080.jpg",
-      "summary": "Sabotage Studio, auteur de The Messenger et de Sea of Stars, travaille désormais sur Ovates of the Wheel, un jeu d'action-aventure en 3D à bas polygones, un hommage non-dissimulé…",
-      "tags": []
-    },
-    {
-      "title": "Steam propose encore 8 jeux gratuits dont d'énormes cartons, mais il faut faire vite",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/steam-jeux-gratuit-decembre-2026-rematch-728793?utm_source=RSS",
-      "date": "2026-12-14T07:48:15.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/720622_6a75dc5861d30.jpg",
-      "summary": "Steam propose toujours 8 jeux à tester gratuitement, dont des phénomènes qui ont déjà cartonné. Mais il ne reste plus beaucoup de temps, le bon plan est sur le point d'expirer.",
-      "tags": []
-    },
-    {
-      "title": "Il veut remercier son meilleur ami sur WoW en lui donnant de l'or, Blizzard bannit son compte vieux de 20 ans",
-      "link": "https://www.jeuxvideo.com/news/2119934/il-veut-remercier-son-meilleur-ami-sur-wow-en-lui-donnant-de-l-or-blizzard-bannit-son-compte-vieux-de-20-ans.htm",
-      "date": "2026-12-14T07:40:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179699/1796993721-5448-card.jpg",
-      "summary": "Après deux décennies passées sur World of Warcraft, on pourrait penser avoir suffisamment bien assimilé les règles du jeu pour ne plus risquer grand-chose. Pourtant, un joueur a…",
-      "tags": []
-    },
-    {
-      "title": "James Cameron répond aux allégations selon lesquelles il serait en froid avec Disney suite à son deal avec Skydance",
-      "link": "https://fr.ign.com/avatar-4/94820/james-cameron-repond-aux-allegations-selon-lesquelles-il-serait-en-froid-avec-disney-suite-a-son-dea",
-      "date": "2026-12-14T07:33:52.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/j/james-came/james-cameron-fires-back-against-claims-he-has-bad-blood-wit_15gm.jpg",
-      "summary": "De feu et de cendre.",
-      "tags": []
-    },
-    {
-      "title": "Al Leong, star de films d’arts martiaux vue dans « Die Hard » et « L’Arme fatale », est décédé à l’âge de 74 ans",
-      "link": "https://fr.ign.com/bill-teds-excellent-adventure-theater/94821/al-leong-star-de-films-darts-martiaux-vue-dans-die-hard-et-larme-fatale-est-decede-a-lage-de-74-ans",
-      "date": "2026-12-14T07:21:01.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/a/al-leong-m/al-leong-martial-arts-movie-star-from-die-hard-and-lethal-we_t3zf.jpg",
-      "summary": "« Si tu parviens à vivre un tiers de la vie que j’ai eue, alors tu t’en sors bien ! »",
-      "tags": []
-    },
-    {
-      "title": "Netflix : toutes les sorties de la semaine, avec des films et séries salués par la critique",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/netflix-sorties-semaine-14-20-decembre-2026-728771?utm_source=RSS",
-      "date": "2026-12-14T07:19:16.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/597038_66bdaf138349d.jpg",
-      "summary": "Voici le programme à venir cette semaine du côté de chez Netflix, avec de nouveaux films salués par la critique mais également de nouvelles séries très bien notées à découvrir.",
-      "tags": []
-    },
-    {
-      "title": "Des hackers sinophones ont employé l'IA pour compromettre 80 sites web gouvernementaux américains en quelques heures, selon des chercheurs",
-      "link": "https://www.gameblog.fr/trends/des-hackers-sinophones-ont-employe-lia-pour-compromettre-80-sites-web-gouvernementaux-americains-en-quelques-heures-selon-des-chercheurs-728792?utm_source=RSS",
-      "date": "2026-12-14T07:00:31.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img//_6b1f80686e287.webp",
-      "summary": "81 serveurs fédéraux piratés en 13 heures grâce à l'IA. Un seul individu a réussi ce qu'une équipe entière mettait des semaines à accomplir. La CISA refuse de commenter l'ampleur…",
-      "tags": []
-    },
-    {
-      "title": "Until Dawn 2 : une présentation de gameplay aux choix cornéliens et des détails sur la bande originale",
-      "link": "https://www.gamekult.com/actualite/until-dawn-2-une-presentation-de-gameplay-aux-choix-corneliens-et-des-details-sur-la-bande-originale-3050873505.html",
-      "date": "2026-12-14T06:38:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873505/until-dawn-2-7fb99542__800_800__328-156-1521-1350.jpg",
-      "summary": "Le saviez-vous ? Depuis 2024, Sony Pictures possède la chaîne Alamo Drafthouse, un concept de cinéma un peu spécial qui combine projection de film, restauration et événementiel…",
-      "tags": []
-    },
-    {
-      "title": "Seuls les plus de 30 ans connaissent ces jeux cultes des Megadrive, Saturn et Dreamcast. SEGA vous demande quelle série vous voulez voir renaître",
-      "link": "https://www.jeuxvideo.com/news/2119966/seuls-les-plus-de-30-ans-connaissent-ces-jeux-cultes-des-megadrive-saturn-et-dreamcast-sega-vous-demande-quelle-serie-vous-voulez-voir-renaitre.htm",
-      "date": "2026-12-14T06:05:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179700/1796998963-8727-card.jpg",
-      "summary": "Il fut un temps où l'on dévorait MegaForce chaque mois et où « SEGA, c'est plus fort que toi » résonnait dans toutes les cours de récréation. Ce temps-là, l'éditeur japonais ne…",
-      "tags": []
-    },
-    {
-      "title": "On vous en conjure : arrêtez de finir vos jeux vidéo ! Pourquoi vouloir les finir à tout prix gâche votre passion",
-      "link": "https://www.jeuxvideo.com/news/2119094/on-vous-en-conjure-arretez-de-finir-vos-jeux-video-pourquoi-vouloir-les-finir-a-tout-prix-gache-votre-passion.htm",
-      "date": "2026-12-14T05:05:21.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179674/1796740260-4174-card.jpg",
-      "summary": "Qu’il s’agisse d’un monde ouvert de cent heures ou d’un jeu indépendant plein de secrets, le syndrome du 100 % transforme notre passion en une interminable liste de courses. Il…",
-      "tags": []
-    },
-    {
-      "title": "Mémoire cash - Avant les milliards de GTA VI, comment un bug et des scandales ont lancé le premier Grand Theft Auto",
-      "link": "https://www.gamekult.com/actualite/avant-les-milliards-de-gta-vi-comment-un-bug-et-des-scandales-ont-lance-le-premier-grand-theft-auto-3050873416.html",
-      "date": "2026-12-14T05:01:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873416/grand-theft-auto-1-4ed245a8__800_800__0-256-2000-2258.jpg",
-      "summary": "Pendant que GTA VI écrase le marché sous son budget pharaonique et sa démesure technique, il est peut-être temps de faire un détour par 1997 et Grand Theft Auto pour mesurer le…",
-      "tags": []
-    },
-    {
-      "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
-      "link": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
-      "date": "2026-12-14T03:23:16.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg",
-      "summary": "Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched.",
-      "tags": []
-    },
-    {
-      "title": "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
-      "link": "https://www.polygon.com/star-wars-ahsoka-escape-from-thrawn-2027/",
-      "date": "2026-12-14T03:11:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg",
-      "summary": "Star Wars to tell Ezra's story during Ahsoka season 1 in new comic Escape From Thrawn coming in 2027",
-      "tags": []
-    },
-    {
-      "title": "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
-      "link": "https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/",
-      "date": "2026-12-14T02:35:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22233661/Cyberpunk2077.jpg",
-      "summary": "CD Projekt Red and Paramount Pictures are making a Cyberpunk 2077 live-action movie with Transformers producer on board.",
-      "tags": []
-    },
-    {
-      "title": "Pokémon Horizons Officially Returns to Netflix in 2027",
-      "link": "https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/",
-      "date": "2026-12-14T02:05:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25119859/Pokemon_Horizons_The_Series_Key_Art_Vertical.jpg",
-      "summary": "The Pokémon anime Pokémon Horizons officially returns with season 4 on Netflix in February 2027 ahead of Pokémon Winds and Waves.",
-      "tags": []
-    },
-    {
-      "title": "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
-      "link": "https://www.polygon.com/sci-fi-book-perfect-trilogies/",
-      "date": "2026-12-14T01:08:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/aaaaqsvwbmutuyygxfebvcswpskx9vscutyezcvln4bmjy5p2d4pwu51_oflom3na20dbxxonxrs7ee9kr-qdczlqzr0ize-yjcjafijzt4_yyl15aopiprohh05jfdl7plobqbnyjhxiyqv8fy8qlhtl9dn.jpg",
-      "summary": "Not all sci-fi trilogies are made equal, as some are impeccable from start to finish.",
-      "tags": []
-    },
-    {
-      "title": "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
-      "link": "https://www.polygon.com/best-x-men-franchise-movie-scenes/",
-      "date": "2026-12-14T01:01:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/maxresdefault.jpg",
-      "summary": "From Quicksilver's incredible rescues to Magneto's brutal revenge, these X-Men movie scenes are superhero cinema at its best.",
-      "tags": []
-    },
-    {
-      "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
-      "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
-      "date": "2026-12-14T01:00:46.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/43ATXJSV5JVwRRBRSQBBYN-1920-80.jpg",
-      "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
-      "tags": []
-    },
-    {
-      "title": "Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20",
-      "link": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
-      "date": "2026-12-13T23:27:56.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/microsoftsolitaire.jpg",
-      "summary": "Once upon a time you got UNO for free",
-      "tags": []
-    },
-    {
-      "title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
-      "link": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
-      "date": "2026-12-13T22:58:37.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/eKBhYJSm93srEmJVD27erP-1920-80.jpg",
-      "summary": "The man who was once young Batman (and Sonic, and Ezio) may just be regular Batman in games to come.",
-      "tags": []
-    },
-    {
-      "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
-      "link": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
-      "date": "2026-12-13T22:58:21.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/stLMLhJVkSe8nvCxD24qrA-1920-80.jpg",
-      "summary": "I want your love and I want to play Gwent—you and me could write a critically acclaimed Polish fantasy novel series.",
-      "tags": []
-    },
-    {
       "title": "Grand Theft Auto VI wins eight of nine",
       "link": "https://www.gamefile.news/p/grand-theft-auto-vi-wins-eight-of",
       "date": "2026-12-13T22:18:29.000Z",
       "sourceId": "gamefile",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/A5RCZHIkXuM",
       "summary": "Plus: An on-stage call for an Xbox boycott, a slew of game announcements, and more.",
-      "tags": []
-    },
-    {
-      "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
-      "link": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
-      "date": "2026-12-13T22:07:36.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg",
-      "summary": "Fortnite reveals exclusive sneak peek at Avengers: Doomsday ahead of new in-game crossover event with Marvel.",
-      "tags": []
-    },
-    {
-      "title": "La créatrice de la série The Witcher sur Netflix réagit aux critiques sur le non-respect des livres et des jeux vidéo",
-      "link": "https://www.jeuxvideo.com/news/2119583/la-creatrice-de-la-serie-the-witcher-sur-netflix-reagit-aux-critiques-sur-le-non-respect-des-livres-et-des-jeux-video.htm",
-      "date": "2026-12-13T21:20:10.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179690/1796899766-8262-card.jpg",
-      "summary": "Depuis le 30 octobre 2025, les abonnés à Netflix peuvent découvrir la quatrième saison de The Witcher. Une saison marquée par le remplacement de Henry Cavill par Liam Hemsworth et…",
-      "tags": []
-    },
-    {
-      "title": "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
-      "link": "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326",
-      "date": "2026-12-13T21:04:57.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2021/11/4b644a1cc563a8253e570a5202646f4c-1280x720.jpg",
-      "summary": "Developers Fenris Creations say they have fixed the vulnerability, but warn players that their personal information may have been compromised, especially accounts predating 2019",
-      "tags": []
-    },
-    {
-      "title": "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
-      "link": "https://www.polygon.com/x-files-how-the-ghosts-stole-christmas-special-28th-anniversary/",
-      "date": "2026-12-13T21:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/xfiles-how-the-ghost.jpg",
-      "summary": "Revisit The X-Files’ “How the Ghosts Stole Christmas,” a holiday ghost story starring Lily Tomlin and Ed Asner.",
-      "tags": []
-    },
-    {
-      "title": "YouTuber Determined To Solve &#8217;80s Puzzle Book Denied Permit To Dig Up Montreal Park: &#8216;I Should Be Digging A Hole Right Now&#8217;",
-      "link": "https://kotaku.com/youtuber-determined-to-solve-80s-puzzle-book-denied-permit-to-dig-up-montreal-park-i-should-be-digging-a-hole-right-now-2001008322",
-      "date": "2026-12-13T20:16:01.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/thesecretbook.jpg",
-      "summary": "Oh you better believe we have some 1980s treasure hunt fantasy riddle book drama",
-      "tags": []
-    },
-    {
-      "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
-      "link": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
-      "date": "2026-12-13T19:31:40.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
-      "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
-      "tags": []
-    },
-    {
-      "title": "3 jours pour atteindre le Top 1 sur son jeu préféré : comment cet étudiant en astrophysique a pu créér son propre outil de triche avec une simple IA",
-      "link": "https://www.jeuxvideo.com/news/2119877/3-jours-pour-atteindre-le-top-1-sur-son-jeu-prefere-comment-cet-etudiant-en-astrophysique-a-pu-creer-son-propre-outil-de-triche-avec-une-simple-ia.htm",
-      "date": "2026-12-13T19:10:10.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179699/1796986317-8054-card.jpg",
-      "summary": "Certains joueurs passent des centaines d'heures à perfectionner leur stratégie pour espérer se hisser au sommet d'un classement mondial. Un étudiant taïwanais y est parvenu en…",
-      "tags": []
-    },
-    {
-      "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
-      "link": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
-      "date": "2026-12-13T18:41:21.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1920-80.jpg",
-      "summary": "One of the best ideas they had for Deadly Shadows.",
-      "tags": []
-    },
-    {
-      "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
-      "link": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
-      "date": "2026-12-13T18:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg",
-      "summary": "Doing Leonida Justice.",
-      "tags": []
-    },
-    {
-      "title": "Le jeu vidéo Twin Peaks : entre survival horror et esthétique PlayStation 1 dans un cadre post saison 2",
-      "link": "https://www.jeuxvideo.com/news/2119820/le-jeu-video-twin-peaks-entre-survival-horror-et-esthetique-playstation-1-dans-un-cadre-post-saison-2.htm",
-      "date": "2026-12-13T17:30:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179698/1796981423-3974-card.png",
-      "summary": "Dévoilé lors du Day of the Devs du 9 décembre 2026, Twin Peaks : The Game marque la première véritable adaptation vidéoludique officielle en survival horror de l’œuvre culte de…",
-      "tags": []
-    },
-    {
-      "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
-      "link": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
-      "date": "2026-12-13T17:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/GBPaiGzXSukv6QpUYrPuSY-1920-80.png",
-      "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
-      "tags": []
-    },
-    {
-      "title": "Study Suggests AI Cyber Attacks Can Be Slowed Down By Tetris",
-      "link": "https://kotaku.com/study-suggests-ai-cyber-attacks-can-be-slowed-down-by-tetris-2001008318",
-      "date": "2026-12-13T16:44:22.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/tetriseffectconnected-1280x762.jpg",
-      "summary": "A cybersecurity firm wanted to see how distractable and dubious AI attackers would behave around classic games, hindering net hacks with NetHack",
-      "tags": []
-    },
-    {
-      "title": "Durée de vie GTA 6 : Combien de temps pour finir l'histoire et à 100% ?",
-      "link": "https://www.jeuxvideo.com/news/2120113/duree-de-vie-gta-6-combien-de-temps-pour-finir-l-histoire-et-a-100.htm",
-      "date": "2026-12-13T16:15:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179718/1797176630-9933-card.jpg",
-      "summary": "Découvrez notre estimation de la durée de vie de GTA VI, que vous comptiez le terminer en ligne droite ou à 100%. Comme vous pouvez vous en douter, le temps qu'il va vous falloir…",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 : ces fans ont recréé la maison de Jason dans d'autres jeux, et le résultat est bluffant",
-      "link": "https://www.jeuxvideo.com/news/2119679/gta-6-ces-fans-ont-recree-la-maison-de-jason-dans-d-autres-jeux-et-le-resultat-est-bluffant.htm",
-      "date": "2026-12-13T16:15:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179698/1796984599-3449-card.jpg",
-      "summary": "Depuis la sortie de Grand Theft Auto VI, un décor inattendu obsède les joueurs sur les réseaux sociaux. Bien avant les braquages spectaculaires, une simple maison sur pilotis…",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "Game and watch - La terrible version annulée de Sonic a été mise dans \"Tic & Tac\" sans l'aval de Sega",
-      "link": "https://www.gamekult.com/actualite/la-terrible-version-annulee-de-sonic-a-ete-mise-dans-tic-tac-sans-l-aval-de-sega-3050873378.html",
-      "date": "2026-12-13T16:10:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873378/la-terrible-version-annulee-de-sonic-a-ete-mise-dans-tic-tac-sans-l-aval-de-sega-2a825ecf__800_800__367-0-904-537.png",
-      "summary": "Sachez-le : vous pouvez intégrer un personnage qui ne vous appartient pas dans une œuvre, à condition qu'il s'agisse d'une parodie pure et dure. C'est exactement ce qu'a fait le…",
-      "tags": []
-    },
-    {
-      "title": "Churros au sirop sucré DLC The Keepsake Sea : comment préparer ce dessert 3 étoiles ?",
-      "link": "https://www.jeuxvideo.com/news/2120079/churros-au-sirop-sucre-dlc-the-keepsake-sea-comment-preparer-ce-dessert-3-etoiles.htm",
-      "date": "2026-12-13T16:00:21.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179701/1797006315-6784-card.jpg",
-      "summary": "Les Churros au sirop sucré peuvent être utiles pour faire plaisir aux villageois du dernier DLC de Disney Dreamlight Valley, The Keepsake Sea. Si vous ne savez pas comment les…",
-      "tags": []
-    },
-    {
-      "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
-      "link": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
-      "date": "2026-12-13T16:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg",
-      "summary": "\"YOU CAN REST.\"",
-      "tags": []
-    },
-    {
-      "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
-      "link": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
-      "date": "2026-12-13T15:50:27.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
-      "summary": "A new upgrade system for shells is also coming in 2027.",
-      "tags": []
-    },
-    {
-      "title": "En jouant à GTA 6, il découvre que sa femme a participé au jeu : elle lui a caché pendant 2 ans",
-      "link": "https://www.jeuxvideo.com/news/2119932/en-jouant-a-gta-6-il-decouvre-que-sa-femme-a-participe-au-jeu-elle-lui-a-cache-pendant-2-ans.htm",
-      "date": "2026-12-13T15:00:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179700/1796995322-2508-card.jpg",
-      "summary": "Vice City n'a jamais semblé aussi vivante. Avec GTA 6, Rockstar Games signe l'un des mondes ouverts urbains les plus réalistes jamais conçus (si ce n'est le plus réaliste), et ce…",
-      "tags": []
-    },
-    {
-      "title": "Dawn of War 4 has made me embrace evil, immortal machines",
-      "link": "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines/",
-      "date": "2026-12-13T15:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/9ZdJLJHqcnovjeEtN5r7hJ-1920-80.jpg",
-      "summary": "These cold, uncaring automatons have wormed their way into my heart.",
-      "tags": []
-    },
-    {
-      "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
-      "link": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
-      "date": "2026-12-13T14:15:48.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
-      "summary": "The sourceport has largely been supplanted by UZDoom over the last twelve months.",
-      "tags": []
-    },
-    {
-      "title": "\"Nous ne sommes pas des pions\" : Rayman Legends Retold abrite un message caché anti-IA qui fait du bruit",
-      "link": "https://www.gamekult.com/actualite/nous-ne-sommes-pas-des-pions-rayman-legends-retold-abrite-un-message-cache-anti-ia-qui-fait-du-bruit-3050873376.html",
-      "date": "2026-12-13T14:05:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873376/nous-ne-sommes-pas-des-pions-rayman-legends-retold-abrite-un-message-cache-anti-ia-qui-fait-du-bruit-1b5c14bc__800_800__434-0-1155-720.jpg",
-      "summary": "Ces bons vieux codes de triche ont tendance à disparaître avec les années, et Rayman Legends Retold, sorti il y a quelques jours, fait honneur à la tradition : en tapant une…",
-      "tags": []
-    },
-    {
-      "title": "Chiens & Chats GTA 6 : Comment les caresser, les nourrir et les adopter ?",
-      "link": "https://www.jeuxvideo.com/news/2120020/chiens-chats-gta-6-comment-les-caresser-les-nourrir-et-les-adopter.htm",
-      "date": "2026-12-13T12:40:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179700/1797001131-8288-card.jpg",
-      "summary": "Au-delà des braquages et des courses-poursuites, prendre le temps de s'occuper des animaux de Leonida offre de véritables avantages de gameplay. Dans ce guide, découvrez comment…",
-      "tags": []
-    },
-    {
-      "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
-      "link": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
-      "date": "2026-12-13T12:24:13.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/NRnZEzkyvdXudjAyoY9aXY-1920-80.jpg",
-      "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
-      "tags": []
-    },
-    {
-      "title": "\"C'est exactement ce que les fans veulent\" : The Elder Scrolls VI Sentinel a été montré à un joueur, malade du cancer",
-      "link": "https://www.gamekult.com/actualite/c-est-exactement-ce-que-les-fans-veulent-the-elder-scrolls-vi-sentinel-a-ete-montre-a-un-joueur-malade-du-cancer-3050873369.html",
-      "date": "2026-12-13T12:04:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873369/c-est-exactement-ce-que-les-fans-veulent-the-elder-scrolls-vi-sentinel-a-ete-montre-a-un-joueur-malade-du-cancer-5e5e324b__800_800__453-249-3019-2815.jpg",
-      "summary": "\"Je ne sais pas combien de temps il me reste à vivre\", écrivait Kingvince1512 sur le subreddit de Skyrim. Atteint d'un sarcome d'Ewing depuis 15 ans, un cancer rare qui se…",
-      "tags": []
-    },
-    {
-      "title": "Ce qui manque vraiment dans GTA 6 et qui était dans les autres GTA",
-      "link": "https://www.jeuxvideo.com/news/2118343/ce-qui-manque-vraiment-dans-gta-6-et-qui-etait-dans-les-autres-gta.htm",
-      "date": "2026-12-13T11:50:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179682/1796822386-1668-card.jpg",
-      "summary": "Certes, GTA 6 pulvérise les records avec près de 60 millions de ventes en trois semaines, mais ce succès s’accompagne d’une coupe franche dans l’ADN historique de la saga. Du…",
-      "tags": []
-    },
-    {
-      "title": "The games industry's failure to engage with the EU's Digital Fairness Act | Week in Mobile Games podcast",
-      "link": "https://www.pocketgamer.biz/week-in-mobile-games-podcast-114/",
-      "date": "2026-12-12T15:30:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142652/90476/week-in-mobile-games-114_l660.jpg",
-      "summary": "PocketGamer.biz head of content Craig Chapple, deputy editor Paige Cook, editorial director for events Mariam Ahmad and data and features editor Aaron Astle talk through the…",
       "tags": []
     },
     {
