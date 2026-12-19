@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:08:05.233Z",
+  "generatedAt": "2026-12-19T22:13:51.289Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -29,7 +29,7 @@
       "url": "https://www.gamedeveloper.com/rss.xml",
       "items": 50,
       "newest": "2026-12-18T19:30:00.000Z",
-      "kept": 1
+      "kept": 0
     },
     "gibiz": {
       "status": "ok",
@@ -42,8 +42,8 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-19T16:15:07.000Z",
-      "kept": 8
+      "newest": "2026-12-19T19:10:10.000Z",
+      "kept": 6
     },
     "gameblog": {
       "status": "ok",
@@ -63,21 +63,21 @@
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-19T19:00:56.000Z",
-      "kept": 10
+      "newest": "2026-12-19T20:30:31.000Z",
+      "kept": 7
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
-      "newest": "2026-12-19T18:43:29.000Z",
+      "newest": "2026-12-19T20:09:16.000Z",
       "kept": 12
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-19T17:48:19.000Z",
+      "newest": "2026-12-19T21:00:17.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -118,6 +118,60 @@
   },
   "articles": [
     {
+      "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
+      "link": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
+      "date": "2026-12-19T21:00:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg",
+      "summary": "Now that we know we can have even more pop stars in our CDPR games, it's time to get Chappell Roan on the phone for the Cyberpunk 2077 sequel.",
+      "tags": []
+    },
+    {
+      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+      "link": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "date": "2026-12-19T20:30:31.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg",
+      "summary": "With the aid of an SUV and a pile of tires, a now-viral clip shows players how they can register a war machine as if it were any other vehicle",
+      "tags": []
+    },
+    {
+      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+      "link": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "date": "2026-12-19T20:09:16.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1920-80.png",
+      "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+      "tags": []
+    },
+    {
+      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+      "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+      "date": "2026-12-19T19:41:29.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
+      "summary": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+      "tags": []
+    },
+    {
+      "title": "Long-Rumored, Extra-Violent Assembly Cut Of Gremlins Leaks Online",
+      "link": "https://kotaku.com/long-rumored-extra-violent-assembly-cut-of-gremlins-leaks-online-2001011117",
+      "date": "2026-12-19T19:36:08.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2025/11/gremlins_1984_photo_1920x1080-8-1280x720.jpg",
+      "summary": "Originally drafted as an R-rated horror comedy, the uncovered footage is a much more gruesome version of Joe Dante’s yuletide calamity",
+      "tags": []
+    },
+    {
+      "title": "Il envoie son SSD Cyberpunk 2077 ultra-rare en réparation... et le fabricant le jette à la poubelle",
+      "link": "https://www.jeuxvideo.com/news/2120976/il-envoie-son-ssd-cyberpunk-2077-ultra-rare-en-reparation-et-le-fabricant-le-jette-a-la-poubelle.htm",
+      "date": "2026-12-19T19:10:10.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179759/1797590535-7956-card.jpeg",
+      "summary": "Il y a quelques semaines de cela, le Youtubeur Avrona a envoyé son SSD collector Cyberpunk 2077, limité à 2 077 exemplaires, au SAV de Seagate pour une simple panne. Malgré des…",
+      "tags": []
+    },
+    {
       "title": "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence",
       "link": "https://kotaku.com/new-trailer-and-plot-details-for-naruto-shadow-rising-released-live-action-naruto-movie-credited-for-its-existence-2001011107",
       "date": "2026-12-19T19:00:56.000Z",
@@ -136,12 +190,12 @@
       "tags": []
     },
     {
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+      "link": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
       "date": "2026-12-19T18:00:00.000Z",
       "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/UMkukXK9EVcP3nzuFKyhiF-1920-80.jpg",
-      "summary": "Get clapped, Clocky.",
+      "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
+      "summary": "A tale of two Dwangos.",
       "tags": []
     },
     {
@@ -154,12 +208,12 @@
       "tags": []
     },
     {
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "link": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+      "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
       "date": "2026-12-19T18:00:00.000Z",
       "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
-      "summary": "A tale of two Dwangos.",
+      "image": "https://cdn.mos.cms.futurecdn.net/UMkukXK9EVcP3nzuFKyhiF-1920-80.jpg",
+      "summary": "Get clapped, Clocky.",
       "tags": []
     },
     {
@@ -300,30 +354,12 @@
       "tags": []
     },
     {
-      "title": "5 Best Team-Ups in 'Avengers: Doomsday,' Ranked",
-      "link": "https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/",
-      "date": "2026-12-19T14:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-18-at-2-43-02-pm.jpg",
-      "summary": "Avengers: Doomsday features a variety of interesting team-ups of Marvel heroes. These are the five best",
-      "tags": []
-    },
-    {
       "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
       "link": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
       "date": "2026-12-19T13:52:23.000Z",
       "sourceId": "pcgamer",
       "image": "https://cdn.mos.cms.futurecdn.net/AboqE2UJ2ybU9QWLZ2za6W-1920-80.jpg",
       "summary": "\"We have something in mind in particular.\"",
-      "tags": []
-    },
-    {
-      "title": "Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming",
-      "link": "https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/",
-      "date": "2026-12-19T13:45:16.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/msdpufi_ec066.jpg",
-      "summary": "Pulp Fiction is leaving Paramount Plus in December, a week after Tarantino’s Cliff Booth movie hits Netflix.",
       "tags": []
     },
     {
@@ -617,104 +653,12 @@
       "tags": []
     },
     {
-      "title": "Avengers: Doomsday: The Kotaku Review",
-      "link": "https://kotaku.com/avengers-doomsday-review-robert-downey-jr-doctor-doom-steve-rogers-chris-evans-2001010859",
-      "date": "2026-12-18T21:32:41.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/doomsday-2-1280x720.jpg",
-      "summary": "The MCU’s biggest crossover spends most of its runtime trying (and failing) to justify its existence",
-      "tags": []
-    },
-    {
-      "title": "Les joueurs de 2026 incapables d'avancer dans Professeur Layton : le studio réagit et modifie son jeu",
-      "link": "https://www.jeuxvideo.com/news/2121024/les-joueurs-de-2026-incapables-d-avancer-dans-professeur-layton-le-studio-reagit-et-modifie-son-jeu.htm",
-      "date": "2026-12-18T21:20:12.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179760/1797597732-148-card.jpg",
-      "summary": "À peine une semaine après le lancement mondial de Professeur Layton et le Nouveau Monde à Vapeur, Level-5 déploie déjà une mise à jour 1.0.2 riche en correctifs sur PS5 et PC…",
-      "tags": [
-        "patch"
-      ]
-    },
-    {
       "title": "Revealed: the top new PC/console games of 2026",
       "link": "https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games",
       "date": "2026-12-18T20:42:11.000Z",
       "sourceId": "gdco",
       "image": "https://substackcdn.com/image/fetch/$s_!_iK5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c685250-73fb-4f6c-95c3-6c646086fed0_1920x1080.png",
       "summary": "Also: release counts per platform, and the final discovery news of the year.",
-      "tags": []
-    },
-    {
-      "title": "Les jeux en soldes Steam que je vous recommande vivement",
-      "link": "https://www.jeuxvideo.com/news/2121049/les-jeux-en-soldes-steam-que-je-vous-recommande-vivement.htm",
-      "date": "2026-12-18T20:40:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179760/1797600120-8304-card.jpg",
-      "summary": "Comme vous le savez, en ce moment, c’est les soldes d’hiver sur Steam (jusqu’au 4 janvier prochain). Je vous recommande 4 jeux et il y en a pour tous les goûts !",
-      "tags": []
-    },
-    {
-      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-      "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-      "date": "2026-12-18T20:04:21.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png",
-      "summary": "Fly before you buy.",
-      "tags": []
-    },
-    {
-      "title": "Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There",
-      "link": "https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822",
-      "date": "2026-12-18T20:00:43.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg",
-      "summary": "The company does a lot of testing to ensure the PlayStation 5 works in extreme circumstances",
-      "tags": []
-    },
-    {
-      "title": "Avengers: Doomsday Is Fantastic For The First 15 Minutes",
-      "link": "https://kotaku.com/avengers-doomsday-is-fantastic-for-the-first-15-minutes-2001010817",
-      "date": "2026-12-18T19:30:33.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/xmen-1-1280x721.jpg",
-      "summary": "Things start out on a very high note",
-      "tags": []
-    },
-    {
-      "title": "007 First Light sequel announced in conjunction with Amazon MGM",
-      "link": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
-      "date": "2026-12-18T19:30:00.000Z",
-      "sourceId": "gamedev",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltd76e7ed3de3b8f61/6a214566205cd54cfb80721b/First_Light_Header.png?width=720&quality=80&disable=upscale",
-      "summary": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
-      "tags": []
-    },
-    {
-      "title": "Valve Won&#8217;t Approve Third-Party Steam Events Trying To Fill The Gap Left By The Cancellation Of Next Fest",
-      "link": "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833",
-      "date": "2026-12-18T19:29:59.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2024/08/08e8070f2ec503f6cfb5d117ba69b95e-1280x720.jpg",
-      "summary": "The company says that third-party events 'broadly centered around demo' don't fit newly updated Steam requirements",
-      "tags": []
-    },
-    {
-      "title": "Despite Bad Reviews, Avengers: Doomsday Has Already Broken A Massive Box Office Record",
-      "link": "https://kotaku.com/despite-bad-reviews-avengers-doomsday-has-already-broken-a-massive-box-office-record-2001010816",
-      "date": "2026-12-18T19:16:53.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/doomsday1.jpg",
-      "summary": "The new MCU movie just made more money than any other film via Thursday previews",
-      "tags": []
-    },
-    {
-      "title": "Final Fantasy : une licence de vieux ? Les chiffres sur l'âge des joueurs révèlent un problème à l'aube des 40 ans de la série",
-      "link": "https://www.jeuxvideo.com/news/2121003/final-fantasy-une-licence-de-vieux-les-chiffres-sur-l-age-des-joueurs-revelent-un-probleme-a-l-aube-des-40-ans-de-la-serie.htm",
-      "date": "2026-12-18T19:10:06.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179759/1797589924-5714-card.jpg",
-      "summary": "À l'aube de son quarantième anniversaire, la saga culte de Square Enix fait face à un constat statistique sans appel. Entre le Japon et les États-Unis, le public de Final Fantasy…",
       "tags": []
     },
     {
