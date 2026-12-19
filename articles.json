@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:30:35.930Z",
+  "generatedAt": "2026-12-19T09:36:31.717Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -21,8 +21,8 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2026-12-18T16:05:59.000Z",
-      "kept": 19
+      "newest": "2026-12-19T09:20:20.000Z",
+      "kept": 13
     },
     "gamedev": {
       "status": "ok",
@@ -36,35 +36,35 @@
       "url": "https://www.gamesindustry.biz/feed",
       "items": 100,
       "newest": "2026-12-18T15:12:30.000Z",
-      "kept": 5
+      "kept": 4
     },
     "jv": {
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-18T21:20:12.000Z",
-      "kept": 16
+      "newest": "2026-12-19T07:40:08.000Z",
+      "kept": 14
     },
     "gameblog": {
       "status": "ok",
       "url": "https://www.gameblog.fr/rssmap/rss_all.xml",
       "items": 13,
-      "newest": "2026-12-18T15:05:47.000Z",
+      "newest": "2026-12-19T09:30:00.000Z",
       "kept": 13
     },
     "gamekult": {
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 48,
-      "newest": "2026-12-18T18:19:00.000Z",
-      "kept": 16
+      "newest": "2026-12-19T08:05:00.000Z",
+      "kept": 14
     },
     "kotaku": {
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-18T23:00:46.000Z",
-      "kept": 19
+      "newest": "2026-12-19T04:52:21.000Z",
+      "kept": 20
     },
     "pcgamer": {
       "status": "ok",
@@ -77,7 +77,7 @@
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-19T01:01:28.000Z",
+      "newest": "2026-12-19T09:04:17.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -118,6 +118,161 @@
   },
   "articles": [
     {
+      "title": "« J’aurais essayé de donner plus de liberté aux joueurs » Avant FF7 Revelation, le créateur du jeu partage son plus grand regret concernant FF7 Remake",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/ff7-remake-createur-naoki-hamaguchi-partage-plus-grand-regret-728962?utm_source=RSS",
+      "date": "2026-12-19T09:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/451628_64e7069289492.jpg",
+      "summary": "À l’approche de la sortie de FF7 Revelation, Naoki Hamaguchi partage son plus grand regret concernant les jeux FF7 Remake, et revient sur la pertinence d’en avoir fait une…",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "Un film Halo et une série Warcraft confirmés après le partenariat d'Xbox avec Skydance",
+      "link": "https://fr.ign.com/halo-combat-evolved/94968/un-film-halo-et-une-serie-warcraft-confirmes-apres-le-partenariat-dxbox-avec-skydance",
+      "date": "2026-12-19T09:20:20.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/h/halo-movie/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-w_p1dy.jpg",
+      "summary": "D’autres adaptations sont prévues.",
+      "tags": []
+    },
+    {
+      "title": "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
+      "link": "https://www.polygon.com/deep-impact-free-streaming-tubi/",
+      "date": "2026-12-19T09:04:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/msddeim_ec005.jpg",
+      "summary": "The 1998 disaster movie Deep Impact is a better movie than Armageddon, check it our for free on Tubi",
+      "tags": []
+    },
+    {
+      "title": "Les Sims 4 offre des contenus gratuits à tout le monde. Voici les 7 packs à récupérer",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/sims-4-contenus-gratuits-728963?utm_source=RSS",
+      "date": "2026-12-19T09:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/466076_650864b233b29.jpg",
+      "summary": "Maxis et ses créateurs partenaires continuent de régaler tous les joueurs des Sims 4 en leur offrant des packs gratuits, conçus par la communauté de moddeurs.",
+      "tags": []
+    },
+    {
+      "title": "Prime Video : toutes les nouveautés confirmées de janvier 2027, avec la suite de deux films Top 1",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/prime-video-janvier-2027-confirmes-728958?utm_source=RSS",
+      "date": "2026-12-19T08:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/448660_64e0636c76c3c.jpg",
+      "summary": "Quels seront les nouveaux films et séries sur Prime Video en janvier 2027 ? Voici toutes les sorties déjà confirmées pour le début de l’année prochaine.",
+      "tags": []
+    },
+    {
+      "title": "De plus en plus de jeux PS3 deviennent illisibles et on ne peut pas y faire grand-chose",
+      "link": "https://www.gamekult.com/actualite/de-plus-en-plus-de-jeux-ps3-deviennent-illisibles-et-on-ne-peut-pas-y-faire-grand-chose-3050873522.html",
+      "date": "2026-12-19T08:05:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873522/de-plus-en-plus-de-jeux-ps3-deviennent-illisibles-et-on-ne-peut-pas-y-faire-grand-chose-bb20b332__800_800__74-0-554-480.jpg",
+      "summary": "Par la conjoncture actuelle, il y a de quoi être rassuré quand on a un jeu vidéo en boîte, joliment posé sur son étagère. Qui pourrait bien nous enlever le droit d'insérer la…",
+      "tags": []
+    },
+    {
+      "title": "When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD?",
+      "link": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
+      "date": "2026-12-19T08:00:16.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-robert-downey-jr-in-avengers-doomsday.jpg",
+      "summary": "Here’s when you can watch Marvel’s worlds collides in your living room",
+      "tags": []
+    },
+    {
+      "title": "« Il n'y a rien d'artificiel » The Witcher 4 va nous mettre une claque monumentale, c'est officiel",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/the-witcher-4-graphismes-declaration-728961?utm_source=RSS",
+      "date": "2026-12-19T08:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/728794_6b1fa1dc88d19.jpg",
+      "summary": "The Witcher 4 nous a impressionnés aux Game Awards 2026, et les développeurs confirment que ce sera bien pareil en jeu. On nous promet donc une claque monumentale.",
+      "tags": []
+    },
+    {
+      "title": "Mémoire cash - Derrière ses personnages anguleux, Street Fighter EX cachait une mécanique chirurgicale",
+      "link": "https://www.gamekult.com/actualite/derriere-ses-personnages-anguleux-street-fighter-ex-cachait-une-mecanique-chirurgicale-3050867568.html",
+      "date": "2026-12-19T08:00:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050867568/street-fighter-ex-le-passage-a-la-3d-dans-la-douleur-pour-capcom-5dcad928__800_800__725-0-2125-1400.jpg",
+      "summary": "En 1996, Capcom confiait sa licence reine Street Fighter aux mains expertes d’Arika pour une transition polygonale périlleuse, coincée entre une rigidité structurelle et des…",
+      "tags": []
+    },
+    {
+      "title": "Finir un jeu vous fatigue et vous changez constamment de titre ? Voici la solution que j'ai trouvé",
+      "link": "https://www.jeuxvideo.com/news/2120898/finir-un-jeu-vous-fatigue-et-vous-changez-constamment-de-titre-voici-la-solution-que-j-ai-trouve.htm",
+      "date": "2026-12-19T07:40:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179751/1797513947-5852-card.jpg",
+      "summary": "Lancer une partie devrait être un plaisir, pas une seconde journée de travail. Pourtant, entre la paralysie du choix et les mondes ouverts interminables, finir un jeu vidéo est…",
+      "tags": []
+    },
+    {
+      "title": "PS Plus Extra & Premium : les sorties de janvier 2027 confirmées par PlayStation, avec deux grandes licences",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/ps-plus-extra-sorties-janvier-2027-728932?utm_source=RSS",
+      "date": "2026-12-19T07:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/728932_6b240353a3046.jpg",
+      "summary": "PlayStation a dévoilé officiellement la liste des sorties du catalogue du PS Plus Extra et Premium en janvier 2027. Voici les premiers sortants de l’année.",
+      "tags": []
+    },
+    {
+      "title": "Netflix : toutes les nouveautés confirmées de janvier 2027 avec d'énormes films et des séries ultra attendues",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/netflix-sorties-confirmees-janvier-2027-films-series-728931?utm_source=RSS",
+      "date": "2026-12-19T07:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/597269_66bdb0ddcc064.jpg",
+      "summary": "Netflix prévoit du très lourd pour janvier 2027 avec de gros films et le retour de plusieurs séries que vous adorez déjà et dont les suites étaient extrêmement attendues.",
+      "tags": []
+    },
+    {
+      "title": "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
+      "link": "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/",
+      "date": "2026-12-19T05:00:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-cyclops.avif",
+      "summary": "Nine X-Men charcters from the Fox X-Men films return for Avengers: Doomsday. Here is a ranking of who got the best comeback.",
+      "tags": []
+    },
+    {
+      "title": "Mémoire cash - Kid Icarus, petit ange oublié trop tôt dans l'ombre de Metroid",
+      "link": "https://www.gamekult.com/actualite/kid-icarus-petit-ange-oublie-trop-tot-dans-l-ombre-de-metroid-3050873577.html",
+      "date": "2026-12-19T05:00:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873577/kid-icarus-petit-ange-oublie-trop-tot-1095ab5b__800_800__78-130-995-1047.jpg",
+      "summary": "Aujourd’hui totalement oubliée, la licence Kid Icarus a toujours eu un rôle un peu bâtard d’expérimentation chez Nintendo, et ce dès son premier épisode sorti le 19 décembre 1986…",
+      "tags": []
+    },
+    {
+      "title": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+      "link": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+      "date": "2026-12-19T04:52:21.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/Halo-news-1280x720.jpg",
+      "summary": "If at first you don't succeed...",
+      "tags": []
+    },
+    {
+      "title": "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
+      "link": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/",
+      "date": "2026-12-19T04:00:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/shuri-letita-wright-in-avengers-doomsday.jpg",
+      "summary": "Doom is the flood and the ark",
+      "tags": []
+    },
+    {
+      "title": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
+      "link": "https://www.polygon.com/forgotten-ps-vita-games/",
+      "date": "2026-12-19T04:00:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/aurora-child-of-light.jpg",
+      "summary": "These portable classics are as underrated as the system",
+      "tags": []
+    },
+    {
       "title": "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
       "link": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
       "date": "2026-12-19T01:01:28.000Z",
@@ -145,7 +300,7 @@
       "tags": []
     },
     {
-      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
       "link": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
       "date": "2026-12-19T00:11:02.000Z",
       "sourceId": "pcgamer",
@@ -228,15 +383,6 @@
       "tags": []
     },
     {
-      "title": "8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20)",
-      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/",
-      "date": "2026-12-18T21:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unaccustomed_earth_n_s1_e8_00_29_21_15r.jpg",
-      "summary": "In this week's TV streaming column, there's the release of an animated show set in a well-established world, a Taylor Sheridan spinoff, and more.",
-      "tags": []
-    },
-    {
       "title": "Revealed: the top new PC/console games of 2026",
       "link": "https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games",
       "date": "2026-12-18T20:42:11.000Z",
@@ -270,15 +416,6 @@
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg",
       "summary": "The company does a lot of testing to ensure the PlayStation 5 works in extreme circumstances",
-      "tags": []
-    },
-    {
-      "title": "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
-      "link": "https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/",
-      "date": "2026-12-18T20:00:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alia-anya-taylor-joy-sits-on-a-throne-in-dune-part-3.jpeg",
-      "summary": "Don’t drink the Water of Life while pregnant",
       "tags": []
     },
     {
@@ -324,33 +461,6 @@
       "sourceId": "jv",
       "image": "https://image.jeuxvideo.com/medias-lg/179759/1797589924-5714-card.jpg",
       "summary": "À l'aube de son quarantième anniversaire, la saga culte de Square Enix fait face à un constat statistique sans appel. Entre le Japon et les États-Unis, le public de Final Fantasy…",
-      "tags": []
-    },
-    {
-      "title": "Dune 3’s Guild Navigator Explained: How Prescience Works and Why It Looks So Weird",
-      "link": "https://www.polygon.com/dune-3-prescience-guild-navigator-explainer/",
-      "date": "2026-12-18T19:00:19.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alia-anya-talyor-joy-sits-next-to-paul-atreides-timothee-chalamet-in-dune-part-3.jpeg",
-      "summary": "The movie’s weirdest creature demonstrates another spice power",
-      "tags": []
-    },
-    {
-      "title": "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
-      "link": "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/",
-      "date": "2026-12-18T18:52:05.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vampire-party-poncle-steam.jpg",
-      "summary": "Poncle has just surprise-dropped a free game on Steam, and fans only have a couple of days to claim it.",
-      "tags": []
-    },
-    {
-      "title": "The 3DS helped Amber Glenn chase her dreams",
-      "link": "https://www.polygon.com/video/the-3ds-helped-amber-glenn-chase-her-dreams/",
-      "date": "2026-12-18T18:51:39.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-3ds-helped-amber-glenn-chase-her-dreams.png",
-      "summary": "The 3DS helped Amber Glenn chase her dreams",
       "tags": []
     },
     {
@@ -1105,208 +1215,6 @@
       "tags": [
         "patch"
       ]
-    },
-    {
-      "title": "PS5 : l'un des plus gros jeux de janvier 2027 est jouable gratuitement pour tous",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/stranger-than-heaven-ps5-xbox-series-gemo-gratuite-728950?utm_source=RSS",
-      "date": "2026-12-18T09:32:50.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img//_6703add971111.jpg",
-      "summary": "L'un des plus gros jeux PS5 et Xbox Series de janvier 2027 est déjà jouable gratuitement dès maintenant et ce n'est pas la seule surprise puisque c'est carrément tout le début du…",
-      "tags": []
-    },
-    {
-      "title": "Record du monde GTA 6 : ce joueur a terminé le jeu en 21 heures en optimisant tout",
-      "link": "https://www.jeuxvideo.com/news/2120877/record-du-monde-gta-6-ce-joueur-a-termine-le-jeu-en-21-heures-en-optimisant-tout.htm",
-      "date": "2026-12-18T09:30:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179751/1797505266-9761-card.jpg",
-      "summary": "Moins d’un mois après la sortie mondiale de Grand Theft Auto VI, le streamer Twitch English_Ben a signé le tout premier record du monde homologué de speedrun. En enchaînant les 90…",
-      "tags": []
-    },
-    {
-      "title": "Yakuza Kiwami 3 & Dark Ties -images du jeu",
-      "link": "https://fr.ign.com/yakuza-kiwami-3-dark-ties/94953/yakuza-kiwami-3-dark-ties-review-screens",
-      "date": "2026-12-18T09:25:59.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/gallery/y/yakuza-kiw/yakuza-kiwami-3-dark-ties-review-screens_c1xu.jpg",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "« Je ne les flatte pas » – Masayoshi Yokoyama, le patron de RGG, se prend une sauce suite à ses propos sur les fans féminines de Yakuza",
-      "link": "https://fr.ign.com/yakuza/94952/je-ne-les-flatte-pas-masayoshi-yokoyama-le-patron-de-rgg-se-prend-une-sauce-suite-a-ses-propos-sur-l",
-      "date": "2026-12-18T09:25:59.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/i/i-dont-pan/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-bac_vjw5.png",
-      "summary": "Dame da ne.",
-      "tags": []
-    },
-    {
-      "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures",
-      "link": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
-      "date": "2026-12-18T09:22:40.000Z",
-      "sourceId": "gibiz",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-18-091445.png?width=690&quality=85&format=jpg&auto=webp",
-      "summary": "The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year.",
-      "tags": []
-    },
-    {
-      "title": "Contrairement aux films et aux livres originaux, la série Harry Potter intégrera l'électricité - voici pourquoi",
-      "link": "https://fr.ign.com/harry-potter-the-series/94954/contrairement-aux-films-et-aux-livres-originaux-la-serie-harry-potter-integrera-lelectricite-voici-p",
-      "date": "2026-12-18T09:11:00.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/w/why-the-ha/why-the-harry-potter-tv-series-features-electricity-while-th_9qjb.jpg",
-      "summary": "La raison ? Parce que les bougies présentent un risque d’incendie, mais pas que.",
-      "tags": []
-    },
-    {
-      "title": "BioShock Remake : l'équipe a demandé au créateur du jeu original ce qu'il aurait voulu améliorer",
-      "link": "https://www.gamekult.com/actualite/bioshock-remake-l-equipe-a-demande-au-createur-du-jeu-original-ce-qu-il-aurait-voulu-ameliorer-3050873580.html",
-      "date": "2026-12-18T09:11:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873580/bioshock-remake-l-equipe-a-demande-au-createur-du-jeu-original-ce-qu-il-aurait-voulu-ameliorer-a74d5abf__800_800__324-0-1232-900.jpg",
-      "summary": "Dévoilé aux Game Awards 2026, le remake complet du premier BioShock garde un lien direct avec son créateur. Avant de reconstruire Rapture, les développeurs sont allés sonder Ken…",
-      "tags": []
-    },
-    {
-      "title": "« Il y aura des surprises pour tout le monde » La success story de Clair Obscur Expedition 33 n'a plus de limites, Sandfall fait une nouvelle annonce pour la France",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/clair-obscur-expedition-33-concert-a-painted-symphony-nouvelle-date-728948?utm_source=RSS",
-      "date": "2026-12-18T09:06:46.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/704944_6904692d3b82a.jpg",
-      "summary": "Vous n’avez pas pu obtenir de place pour l’ultime concert de Clair Obscur Expedition 33 ? Bonne nouvelle : une autre date vient d’être ajoutée, voici tout ce qu’il faut savoir.",
-      "tags": []
-    },
-    {
-      "title": "« Ça va être putain de génial » Après Cyberpunk 2077, Keanu Reeves s'enflamme pour son retour en Johnny Silverhand",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/cyberpunk-2077-keanu-reeves-serie-728945?utm_source=RSS",
-      "date": "2026-12-18T08:59:24.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/411014_6385d907c19d4.jpg",
-      "summary": "Keanu Reeves reprendra du service en tant que Johnny Silverhand dans la prochaine série d’animation se déroulant dans l’univers de Cyberpunk 2077. Voici ce qu’il en pense.",
-      "tags": []
-    },
-    {
-      "title": "Un film L'Attaque des Titans en  live-action est en préparation chez Warner Bros",
-      "link": "https://fr.ign.com/attack-on-titan-1/94950/un-film-lattaque-des-titans-en-live-action-est-en-preparation-chez-warner-bros",
-      "date": "2026-12-18T08:56:25.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/a/attack-on-/attack-on-titan-live-action-movie-in-the-works-for-warner-br_njx9.jpg",
-      "summary": "Sasageyo !",
-      "tags": []
-    },
-    {
-      "title": "Quand sortira la PS6 ? Sony affirme en tout cas que la PS5 se porte si bien qu'il n'est pas nécessaire de « précipiter une transition générationnelle »",
-      "link": "https://fr.ign.com/playstation-6/94948/quand-sortira-la-ps6-sony-affirme-en-tout-cas-que-la-ps5-se-porte-si-bien-quil-nest-pas-necessaire-d",
-      "date": "2026-12-18T08:45:33.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/w/when-will-/when-will-ps6-come-out-sony-says-ps5-is-doing-so-well-it-doe_6wyy.jpg",
-      "summary": "Peut-être, mais elle est toujours aussi chère.",
-      "tags": []
-    },
-    {
-      "title": "Crimson Desert s'offre une nouvelle mise à jour avec des nouveautés gratuites, quoi de neuf ?",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/crimson-desert-mise-a-jour-patch-decembre-2026-728947?utm_source=RSS",
-      "date": "2026-12-18T08:45:06.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/708924_6960b8b92a11c.jpg",
-      "summary": "Crimson Desert se met à jour avec le patch 2.07.02 sur consoles et PC en cette fin décembre 2026. On a le droit à de gros changement pour une fonctionnalité intéressante, mais…",
-      "tags": [
-        "patch"
-      ]
-    },
-    {
-      "title": "« Ça a surpassé les films » Harry Potter : les premiers avis sur la nouvelle série sont tombés, et ça promet déjà du très lourd",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/harry-potter-serie-hbo-premiers-avis-728946?utm_source=RSS",
-      "date": "2026-12-18T08:34:07.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/728896_6b229ceabe8cb.jpg",
-      "summary": "À une semaine de son lancement, les premiers avis sur la série Harry Potter de HBO sont tombés, et cela n’augure déjà que le meilleur pour les fans des aventures du sorcier.",
-      "tags": []
-    },
-    {
-      "title": "« Les consommateurs ont continué à l’acheter même après les hausses de prix » La PS6 sortira-t-elle en 2027 ? Voici la réponse de PlayStation",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/ps6-sortie-2027-declaration-728939?utm_source=RSS",
-      "date": "2026-12-18T08:13:54.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/596303_66e92b6b28d4b.jpg",
-      "summary": "Quelques rumeurs sur une éventuelle sortie de la PS6 en 2027 continuaient de circuler, alors même que tout convergeait vers un lancement plus tardif. PlayStation ne laisse…",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "Fate/Extra Record - preview PC",
-      "link": "https://fr.ign.com/fateextra-record/94940/fateextra-record-preview-pc",
-      "date": "2026-12-18T08:00:23.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/fate-demo-pc-6_4ngp.png",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Preview Fate/EXTRA Record ou le JRPG qui prend son temps avant de dévoiler pleinement son potentiel",
-      "link": "https://fr.ign.com/fateextra-record/94938/preview-fateextra-record-ou-le-jrpg-qui-prend-son-temps-avant-de-devoiler-pleinement-son-potentiel",
-      "date": "2026-12-18T08:00:23.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/extra-record_4m17.jpg",
-      "summary": "Pour notre première découverte de l&#x27;univers de Fate, ce remake nous réserve quelques belles surprises. Entre narration intrigante et combats tactiques prometteurs, les…",
-      "tags": []
-    },
-    {
-      "title": "Mémoire cash - Dissidia : Final Fantasy, l'audacieuse transposition du RPG en jeu de combat",
-      "link": "https://www.gamekult.com/actualite/dissidia-final-fantasy-l-audacieuse-transposition-du-rpg-en-jeu-de-combat-3050867520.html",
-      "date": "2026-12-18T08:00:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050867520/4f0db8ec__800_800__405-0-1558-1152.jpg",
-      "summary": "Conçu pour célébrer le 20ème anniversaire de la franchise Final Fantasy sur une idée de Tetsuya Nomura (qui pensait d'abord proposer une variation de Kingdom Hearts), Dissidia a…",
-      "tags": []
-    },
-    {
-      "title": "40 ans après, on s'aperçoit que la NES peut faire tourner de la 3D et c'est très impressionnant",
-      "link": "https://www.jeuxvideo.com/news/2120853/40-ans-apres-on-s-apercoit-que-la-nes-peut-faire-tourner-de-la-3d-et-c-est-tres-impressionnant.htm",
-      "date": "2026-12-18T07:40:11.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179750/1797500526-1492-card.jpg",
-      "summary": "Un développeur a mis au point un moteur expérimental qui fait tourner un jeu de plateforme en 3D façon Super Mario 64 sur une véritable NES d'origine, quarante ans après sa…",
-      "tags": []
-    },
-    {
-      "title": "Ce joueur a passé 92 heures à monter niveau 100 sur Path of Exile 2. Au final, il a sacrifié son personnage pour une bonne raison",
-      "link": "https://www.jeuxvideo.com/news/2120871/ce-joueur-a-passe-92-heures-a-monter-niveau-100-sur-path-of-exile-2-au-final-il-a-sacrifie-son-personnage-pour-une-bonne-raison.htm",
-      "date": "2026-12-18T07:40:10.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179751/1797511684-4557-card.jpg",
-      "summary": "Atteindre le niveau 100 sur Path of Exile 2 demande un investissement colossal, mais un joueur vient d'aller encore plus loin en supprimant volontairement son héros au profit de…",
-      "tags": []
-    },
-    {
-      "title": "Sega laisse les joueurs voter pour les licences cultes qui rejoindront le « SEGA Universe » en 2027",
-      "link": "https://www.gamekult.com/actualite/sega-laisse-les-joueurs-voter-pour-les-licences-cultes-qui-rejoindront-le-sega-universe-en-2027-3050873579.html",
-      "date": "2026-12-18T07:08:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873579/sega-laisse-les-joueurs-voter-pour-les-licences-cultes-qui-rejoindront-le-sega-universe-en-2027-f6ee444d__800_800__269-0-1343-1066.jpg",
-      "summary": "Jusqu'au 5 janvier 2027, Sega soumet 36 classiques de son catalogue à un vote mondial. Les dix élus intégreront le programme « SEGA Universe », vitrine transmédia pensée autant…",
-      "tags": []
-    },
-    {
-      "title": "World of Warcraft : Forever passe en mode Extrême/Hardcore début 2027",
-      "link": "https://www.gamekult.com/actualite/world-of-warcraft-forever-passe-en-mode-extreme-hardcore-debut-2027-3050873578.html",
-      "date": "2026-12-18T06:21:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873578/world-of-warcraft-forever-passe-en-mode-extreme-hardcore-debut-2027-57854622__800_800__447-0-1526-1080.jpg",
-      "summary": "Blizzard va ajouter un mode Hardcore à World of Warcraft : Forever avec mort définitive, option solo autonome et titres dédiés, pour les joueurs qui oseront viser le niveau 60.",
-      "tags": []
-    },
-    {
-      "title": "Mémoire cash - Road Avenger : quand Mad Max rencontre l'animation japonaise des années 80, c'est notre petit cœur qui fait boum",
-      "link": "https://www.gamekult.com/actualite/road-avenger-quand-mad-max-rencontre-l-animation-japonaise-des-annees-80-c-est-notre-petit-coeur-qui-fait-boum-3050873381.html",
-      "date": "2026-12-18T05:00:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873381/memoire-road-avenger-2a586cae__800_800__788-0-1800-1013.png",
-      "summary": "La vie n'a pas toujours été facile pour la gent féminine dans les jeux vidéo. Si la demoiselle n'était pas en détresse, c'est peut-être qu'elle était morte. C'est dur, mais c'est…",
-      "tags": []
     },
     {
       "title": "From a $1.8bn exit to a second hit: Spyke Games CEO Rina Onur Şirinoğlu on starting again",
