@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:27:06.454Z",
+  "generatedAt": "2026-12-20T12:49:33.813Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -12,7 +12,7 @@
     "polygon": "ok",
     "gamefile": "ok",
     "pgbiz": "ok",
-    "mgbiz": "ok",
+    "mgbiz": "stale",
     "gdco": "ok",
     "htmag": "ok"
   },
@@ -21,8 +21,8 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2026-12-19T10:47:36.000Z",
-      "kept": 6
+      "newest": "2026-12-20T09:49:53.000Z",
+      "kept": 1
     },
     "gamedev": {
       "status": "ok",
@@ -36,28 +36,28 @@
       "url": "https://www.gamesindustry.biz/feed",
       "items": 100,
       "newest": "2026-12-19T12:23:20.000Z",
-      "kept": 1
+      "kept": 0
     },
     "jv": {
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-19T21:20:09.000Z",
+      "newest": "2026-12-20T09:30:13.000Z",
       "kept": 7
     },
     "gameblog": {
       "status": "ok",
       "url": "https://www.gameblog.fr/rssmap/rss_all.xml",
       "items": 13,
-      "newest": "2026-12-19T15:09:22.000Z",
-      "kept": 8
+      "newest": "2026-12-20T10:30:00.000Z",
+      "kept": 9
     },
     "gamekult": {
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 46,
-      "newest": "2026-12-20T05:00:00.000Z",
-      "kept": 7
+      "newest": "2026-12-20T12:24:00.000Z",
+      "kept": 8
     },
     "kotaku": {
       "status": "ok",
@@ -70,14 +70,14 @@
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
-      "newest": "2026-12-20T00:19:38.000Z",
+      "newest": "2026-12-20T12:41:58.000Z",
       "kept": 14
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-20T03:15:16.000Z",
+      "newest": "2026-12-20T12:08:17.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -92,14 +92,14 @@
       "url": "https://www.pocketgamer.biz/rss/",
       "items": 50,
       "newest": "2026-12-19T13:11:00.000Z",
-      "kept": 11
+      "kept": 8
     },
     "mgbiz": {
-      "status": "ok",
+      "status": "stale",
       "url": "https://mobilegamer.biz/feed/",
       "items": 10,
       "newest": "2026-12-18T12:09:25.000Z",
-      "kept": 1
+      "kept": 0
     },
     "gdco": {
       "status": "ok",
@@ -117,6 +117,240 @@
     }
   },
   "articles": [
+    {
+      "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+      "link": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+      "date": "2026-12-20T12:41:58.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/48BpkAiiiMwcokqnQauHvN-1920-80.jpg",
+      "summary": "DaniDev is vedinad.",
+      "tags": []
+    },
+    {
+      "title": "\"Il est sorti avec 7 000 bugs\" : le premier Divinity est sorti dans un état catastrophique à l'insu des développeurs",
+      "link": "https://www.gamekult.com/actualite/il-est-sorti-avec-7-000-bugs-le-premier-divinity-est-sorti-dans-un-etat-catastrophique-a-l-insu-des-developpeurs-3050873576.html",
+      "date": "2026-12-20T12:24:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873576/il-est-sorti-avec-7-000-bugs-le-premier-divinity-est-sorti-dans-un-etat-catastrophique-a-l-insu-des-developpeurs-97422905__800_800__888-0-3050-2160.jpg",
+      "summary": "Les choses commencent à s'affiner doucement pour Divinity, qui marquera le grand retour de la franchise culte de Larian. Le studio a confirmé qu'il dévoilera une heure de gameplay…",
+      "tags": []
+    },
+    {
+      "title": "When EVERYTHING about your game is a secret",
+      "link": "https://www.polygon.com/video/when-everything-about-your-game-is-a-secret/",
+      "date": "2026-12-20T12:08:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/when-everything-about-your-game-is-a-secret-4.png",
+      "summary": "Ben Starr and Alix Regan share a moment from when they realized they were playing a character in the Knights of the Old Republic remake.",
+      "tags": []
+    },
+    {
+      "title": "5 Biggest Changes the Denis Villeneuve Sci-Fi Sequel Makes to Dune Messiah",
+      "link": "https://www.polygon.com/dune-part-three-changes-dune-messiah/",
+      "date": "2026-12-20T12:00:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/dun3-t2-0007.jpg",
+      "summary": "Dune: Part Three reinvents Dune Messiah. From Chani’s rebellion to a worm heist, here are the 5 biggest changes the film makes to Frank Herbert’s book",
+      "tags": []
+    },
+    {
+      "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+      "link": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+      "date": "2026-12-20T11:09:28.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-1920-80.jpg",
+      "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
+      "tags": []
+    },
+    {
+      "title": "35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV",
+      "link": "https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/",
+      "date": "2026-12-20T11:00:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24665892/GettyImages_954098300.jpg",
+      "summary": "Streaming free on Pluto TV, Double Impact features one of Jean-Claude Van Damme's best acting performances and plenty of unintentional comedy.",
+      "tags": []
+    },
+    {
+      "title": "6 Elite Fantasy Books that Defined the 2000s",
+      "link": "https://www.polygon.com/fantasy-books-defined-the-2000s/",
+      "date": "2026-12-20T10:57:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/181207_0082_213cfe16.jpeg",
+      "summary": "Harry Potter and the Deathly Hallows by J.K Rowling and The Name of the Wind by Brandon Sanderson are among the best fantasy books of the 2000s.",
+      "tags": []
+    },
+    {
+      "title": "TEST TCL 27P2A Pro-A  : un excellent écran ultra performant et abordable",
+      "link": "https://www.gameblog.fr/jeu-video/ed/story/test-ecran-pc-tcl-27p2a-pro-a-728992?utm_source=RSS",
+      "date": "2026-12-20T10:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/review/728982_6b2549b7bfd95.png",
+      "summary": "Ces dernières années, le géant de la tech TCL s'est montré particulièrement prolifique en décuplant sa force de frappe sur différents marchés, dont celui des moniteurs PC. En…",
+      "tags": []
+    },
+    {
+      "title": "Ratchet & Clank 1 revient sur PS5 avec le PlayStation Plus et pour la première fois, il y a du neuf",
+      "link": "https://www.gamekult.com/actualite/ratchet-clank-1-revient-sur-ps5-avec-le-playstation-plus-et-pour-la-premiere-fois-il-y-a-du-neuf-3050873559.html",
+      "date": "2026-12-20T10:22:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873559/ratchet-clank-1-revient-sur-ps5-avec-le-playstation-plus-et-pour-la-premiere-fois-il-y-a-du-neuf-4f68b547__800_800__231-0-1431-1200.jpg",
+      "summary": "Si vous êtes abonnés au PlayStation Plus dans sa formule Premium, vous avez désormais l'occasion de (re)jouer à ce bon vieux Ratchet & Clank premier du nom. Ce n'est pas le…",
+      "tags": []
+    },
+    {
+      "title": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
+      "link": "https://www.polygon.com/avengers-doomsday-fantastic-four-malice-explained/",
+      "date": "2026-12-20T10:00:16.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif",
+      "summary": "The end of Avengers: Doomsday teases a sinister turn for the Fantastic Four in Secret Wars, and it's lifted from a dark comics storyline.",
+      "tags": []
+    },
+    {
+      "title": "Qui de Baldur's Gate 3, Red Dead Redemption 2 et Elden Ring est le meilleur ? A vous de choisir avec les Steam Awards 2026",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/steam-awards-2026-votes-728973?utm_source=RSS",
+      "date": "2026-12-20T10:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/504772_6577e7c36e0bf.jpg",
+      "summary": "Steam a lancé ses fameuses soldes d’hiver qui permettent de faire des emplettes sans se ruiner. Fidèle à ses traditions, Valve a également ouvert les votes des Steam Awards 2026.",
+      "tags": []
+    },
+    {
+      "title": "Avengers: Doomsday éclate le record d'ouverture de Spider-Man: Brand New Days avec 180 millions de dollars",
+      "link": "https://fr.ign.com/avengers-doomsday/94978/avengers-doomsday-eclate-le-record-douverture-de-spider-man-brand-new-days-avec-180-millions-de-doll",
+      "date": "2026-12-20T09:49:53.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/a/avengers-d/avengers-doomsday-stomps-spider-man-brand-new-days-record-fo_2ny3.png",
+      "summary": "A en péter le multiverse.",
+      "tags": []
+    },
+    {
+      "title": "En 2026, ces 16 pépites du jeu vidéo sont sorties et tout le monde s'en fiche",
+      "link": "https://www.jeuxvideo.com/news/2120449/en-2026-ces-16-pepites-du-jeu-video-sont-sorties-et-tout-le-monde-s-en-fiche.htm",
+      "date": "2026-12-20T09:30:13.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179733/1797330112-6216-card.jpg",
+      "summary": "Alors que l'année 2026 touche à sa fin, les bilans tournent en boucle autour du raz-de-marée GTA 6 et du lancement de Zelda Ocarina of Time sur Switch 2. Pourtant, loin du vacarme…",
+      "tags": []
+    },
+    {
+      "title": "Lady Gaga dans The Witcher 4, c'est une mauvaise idée et voici pourquoi",
+      "link": "https://www.jeuxvideo.com/news/2120423/lady-gaga-dans-the-witcher-4-c-est-une-mauvaise-idee-et-voici-pourquoi.htm",
+      "date": "2026-12-20T09:30:13.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179752/1797515394-3515-card.jpg",
+      "summary": "L’arrivée de Lady Gaga dans The Witcher 4 divise profondément les fans. Derrière cette annonce marquante des Game Awards 2026, CD Projekt Red prend le risque de fragiliser la…",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 : Où trouver le chapeau de Red Dead Redemption 2 ?",
+      "link": "https://www.jeuxvideo.com/news/2121180/gta-6-ou-trouver-le-chapeau-de-red-dead-redemption-2.htm",
+      "date": "2026-12-20T09:30:12.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179775/1797749579-5930-card.jpg",
+      "summary": "Ce nouveau guide vous explique comment trouver le vide-grenier caché de Port Gellhorn dans GTA VI et récupérer le célèbre chapeau d'Arthur Morgan issu de Red Dead Redemption 2.",
+      "tags": []
+    },
+    {
+      "title": "Nintendo Switch 2 : les promos de fin d'année sont arrivées, jusqu’à -98% sur les jeux",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/nintendo-switch-2-promos-festives-2026-728971?utm_source=RSS",
+      "date": "2026-12-20T09:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/704498_68fb77e0e4dc7.jpg",
+      "summary": "L’eShop accueille son ultime salve de promotions Nintendo Switch de l’année avec les « Promotions Festives ». L’occasion d’acheter des jeux récents à petit prix.",
+      "tags": []
+    },
+    {
+      "title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
+      "link": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
+      "date": "2026-12-20T09:04:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fires-of-december.jpg",
+      "summary": "Brandon Sanderson’s The Fires of December is a sweet, second-chance romantasy that gets bogged down in Cosmere lore.",
+      "tags": []
+    },
+    {
+      "title": "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
+      "link": "https://www.polygon.com/the-beekeeper-jason-statham-perfect-action-movie-free-on-tubi/",
+      "date": "2026-12-20T09:04:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/the-beekeeper-2.jpg",
+      "summary": "This is one of Staham's buzziest films (pun somewhat intended)",
+      "tags": []
+    },
+    {
+      "title": "Disney+ : toutes les sorties confirmées de janvier 2027, avec la suite d'une série extrêmement attendue depuis 3 ans",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/disney-plus-toutes-sorties-confirmees-janvier-2027-728975?utm_source=RSS",
+      "date": "2026-12-20T09:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/675662_67c9668bddfd0.jpg",
+      "summary": "Voici une partie des programmes déjà confirmés par Disney+ pour le mois de janvier 2027, avec des films sortis récemment et la suite d’une série attendue depuis longtemps.",
+      "tags": []
+    },
+    {
+      "title": "Après un an de silence, ce futur Stardew Valley-like improbable donne enfin de ses nouvelles, et ça promet",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/palworld-palfarm-stardew-valley-like-infos-728969?utm_source=RSS",
+      "date": "2026-12-20T08:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/728969_6b252dbe98824.jpg",
+      "summary": "Annoncé l’an dernier, Palworld Palfarm, un futur Stardew Valley-like signé Pocketpair, nous donne de ses nouvelles à travers une vidéo inédite des coulisses du jeu.",
+      "tags": []
+    },
+    {
+      "title": "Gravure de mods - Toujours pas de remake pour Dino Crisis, mais un mod impressionnant qui transforme le jeu culte de Capcom",
+      "link": "https://www.gamekult.com/actualite/toujours-pas-de-remake-pour-dino-crisis-mais-un-mod-impressionnant-qui-transforme-le-jeu-culte-de-capcom-3050873555.html",
+      "date": "2026-12-20T08:04:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873555/toujours-pas-de-remake-pour-dino-crisis-mais-un-mod-impressionnant-qui-transforme-le-jeu-culte-de-capcom-7fe17fbc__800_800__502-475-1858-1831.jpg",
+      "summary": "Des années et des années que les joueurs réclament à corps et à cri un retour officiel de Dino Crisis, mais rien, toujours rien de la part de Capcom. Certains désespèrent…",
+      "tags": []
+    },
+    {
+      "title": "Pokemon Pokopia : tous les codes gratuits et cadeaux mystères de décembre 2026",
+      "link": "https://www.gameblog.fr/jeu-video/ed/soluces/pokemon-pokopia-guide-codes-gratuits-cadeaux-mysteres-decembre-2026-728972?utm_source=RSS",
+      "date": "2026-12-20T08:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img//_69b2772312a99.jpg",
+      "summary": "Voici la liste de tous les codes gratuits et autres cadeaux mystères à récupérer pour Pokemon Pokopia sur Nintendo Switch 2 au mois de décembre 2026.",
+      "tags": []
+    },
+    {
+      "title": "Mémoire cash - Cave Story : avant Steam, l'acte de naissance du jeu vidéo indépendant",
+      "link": "https://www.gamekult.com/actualite/cave-story-avant-steam-l-acte-de-naissance-du-jeu-video-independant-3050867569.html",
+      "date": "2026-12-20T08:00:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050867569/memoires-cave-story-3df27978__800_800__813-0-1966-1152.jpg",
+      "summary": "Dans les années 2000, le jeu indépendant était loin d'être aussi dense et populaire qu'aujourd'hui... mais il avait déjà ses étoiles filantes et ses classiques. On pourrait parler…",
+      "tags": []
+    },
+    {
+      "title": "Apple TV : les sorties confirmées de janvier 2027 avec une énorme série évènement tirée d'un des plus grands chefs-d'œuvre de la science-fiction",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/apple-tv-sorties-films-series-confirmees-janvier-2027-728974?utm_source=RSS",
+      "date": "2026-12-20T07:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/694988_6826dae436172.png",
+      "summary": "Apple TV prépare du lourd pour janvier 2027 avec plusieurs séries dont l'adaptation d'un véritable chef-d'œuvre de la science-fiction. À surveiller de très près si vous êtes fans…",
+      "tags": []
+    },
+    {
+      "title": "Prime Gaming : 2 jeux gratuits à garder à vie sont à récupérer d'urgence dont un très bien noté",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/amazon-luna-prime-gaming-jeux-gratuits-werewolf-clem-728964?utm_source=RSS",
+      "date": "2026-12-20T07:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/426861_6486cf6b7c067.jpg",
+      "summary": "Anciennement Prime Gaming, Amazon Luna continue d'offrir des jeux gratuits. Deux doivent d'ailleurs être récupérés en urgence. Dans le lot, on retrouve un puzzlegame unique en son…",
+      "tags": []
+    },
+    {
+      "title": "Après le dungeon crawler, Vampire Survivors s'attaque aux party games avec... Vampire Party (et c'est gratuit !)",
+      "link": "https://www.gamekult.com/actualite/apres-le-dungeon-crawler-vampire-survivors-s-attaque-aux-party-games-avec-vampire-party-et-c-est-gratuit-3050873601.html",
+      "date": "2026-12-20T06:31:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873601/08ef25ad__800_800__410-0-1491-1080.jpg",
+      "summary": "Alors que Jujutsu Kaisen Rumble : Survivaton étendra la galaxie Vampire Survivors l'an prochain, Poncle sort un cadeau de Noël surprise avec le party game Vampire Party et c'est…",
+      "tags": []
+    },
     {
       "title": "Mémoire cash - En plus d'être sublime, QuackShot a pris à contrepied la linéarité habituelle des jeux de plateforme",
       "link": "https://www.gamekult.com/actualite/en-plus-d-etre-sublime-quackshot-a-pris-a-contrepied-la-linearite-habituelle-des-jeux-de-plateforme-3050873573.html",
@@ -172,24 +406,6 @@
       "tags": []
     },
     {
-      "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
-      "link": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
-      "date": "2026-12-19T23:10:16.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg",
-      "summary": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
-      "tags": []
-    },
-    {
-      "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
-      "link": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
-      "date": "2026-12-19T23:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mystique-edited.jpg",
-      "summary": "Avengers: Doomsday’s best fights run on decades of character history. Its worst, including the climax, feels like spectacle with nothing at stake.",
-      "tags": []
-    },
-    {
       "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
       "link": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
       "date": "2026-12-19T22:50:57.000Z",
@@ -235,15 +451,6 @@
       "tags": []
     },
     {
-      "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
-      "link": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
-      "date": "2026-12-19T21:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg",
-      "summary": "Now that we know we can have even more pop stars in our CDPR games, it's time to get Chappell Roan on the phone for the Cyberpunk 2077 sequel.",
-      "tags": []
-    },
-    {
       "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
       "link": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
       "date": "2026-12-19T20:30:31.000Z",
@@ -259,15 +466,6 @@
       "sourceId": "pcgamer",
       "image": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1920-80.png",
       "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
-      "tags": []
-    },
-    {
-      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
-      "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-      "date": "2026-12-19T19:41:29.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
-      "summary": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
       "tags": []
     },
     {
@@ -307,12 +505,12 @@
       "tags": []
     },
     {
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+      "link": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
       "date": "2026-12-19T18:00:00.000Z",
       "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/UMkukXK9EVcP3nzuFKyhiF-1920-80.jpg",
-      "summary": "Get clapped, Clocky.",
+      "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
+      "summary": "A tale of two Dwangos.",
       "tags": []
     },
     {
@@ -325,21 +523,12 @@
       "tags": []
     },
     {
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "link": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+      "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
       "date": "2026-12-19T18:00:00.000Z",
       "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
-      "summary": "A tale of two Dwangos.",
-      "tags": []
-    },
-    {
-      "title": "This is why he sounds so familiar...",
-      "link": "https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/",
-      "date": "2026-12-19T17:48:19.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/this-is-why-he-sounds-so-familiar-1.png",
-      "summary": "Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio.",
+      "image": "https://cdn.mos.cms.futurecdn.net/UMkukXK9EVcP3nzuFKyhiF-1920-80.jpg",
+      "summary": "Get clapped, Clocky.",
       "tags": []
     },
     {
@@ -361,15 +550,6 @@
       "tags": []
     },
     {
-      "title": "My Hero Academia's Next Movie Is Doing Something Very Unexpected",
-      "link": "https://www.polygon.com/my-hero-academia-new-movie-original-story/",
-      "date": "2026-12-19T16:23:24.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11939803/My_Hero_Academia_Season_3.jpg",
-      "summary": "Kohei Horikoshi is writing an original story for the next My Hero Academia movie",
-      "tags": []
-    },
-    {
       "title": "Un expert du jeu vidéo ose dire qu'il n'y aura plus jamais de consoles Xbox, et c'est n'importe quoi",
       "link": "https://www.jeuxvideo.com/news/2121026/un-expert-du-jeu-video-ose-dire-qu-il-n-y-aura-plus-jamais-de-consoles-xbox-et-c-est-n-importe-quoi.htm",
       "date": "2026-12-19T16:15:07.000Z",
@@ -377,17 +557,6 @@
       "image": "https://image.jeuxvideo.com/medias-lg/179760/1797599119-3979-card.jpg",
       "summary": "Un analyste prédit la fin de Xbox en tant que fabricant de consoles et une scission dès 2027. Derrière cette prédiction se cache une réalité industrielle bien plus nuancée, où…",
       "tags": []
-    },
-    {
-      "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
-      "link": "https://www.polygon.com/indie-release-date-gta-6-murals/",
-      "date": "2026-12-19T16:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg",
-      "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
-      "tags": [
-        "release"
-      ]
     },
     {
       "title": "My Christmas list of dream MMOs that'll probably never happen",
@@ -399,7 +568,7 @@
       "tags": []
     },
     {
-      "title": "Epic Games Store : le quatrième jeu gratuit de Noël a leaké et il est noté 5/5",
+      "title": "Epic Games Store : le quatrième jeu gratuit de Noël dispo et il est noté 5/5",
       "link": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeu-gratuit-noel-2026-4-728994?utm_source=RSS",
       "date": "2026-12-19T15:09:22.000Z",
       "sourceId": "gameblog",
@@ -450,215 +619,6 @@
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg",
       "summary": "Fine, I'll do it myself",
-      "tags": []
-    },
-    {
-      "title": "\"Privilégier le personnage et l'histoire\" : dans The Witcher 4, le personnage de Lady Gaga n'a pas été écrit pour elle",
-      "link": "https://www.gamekult.com/actualite/privilegier-le-personnage-et-l-histoire-dans-the-witcher-4-le-personnage-de-lady-gaga-n-a-pas-ete-ecrit-pour-elle-3050873525.html",
-      "date": "2026-12-19T12:24:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873525/privilegier-le-personnage-et-l-histoire-dans-the-witcher-4-le-personnage-de-lady-gaga-n-a-pas-ete-ecrit-pour-elle-f7f0e454__800_800__258-0-979-720.jpg",
-      "summary": "The Witcher 4 a montré de sa superbe aux derniers Game Awards, avec le reveal en grande pompe d'une certaine Lady Gaga dans le rôle d'Aurelia. CD Projekt est revenu sur l'écriture…",
-      "tags": []
-    },
-    {
-      "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-      "link": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-      "date": "2026-12-19T12:23:20.000Z",
-      "sourceId": "gibiz",
-      "image": "https://assetsio.gnwcdn.com/XBOX_SKYDANCE_BW_1920x1080_12_18_2026.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "summary": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies…",
-      "tags": []
-    },
-    {
-      "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-      "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
-      "date": "2026-12-19T12:16:41.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
-      "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
-      "tags": []
-    },
-    {
-      "title": "Si vous deviez mourir demain, voici ce qui arrivera à tous vos jeux vidéo, compte PlayStation, Steam...",
-      "link": "https://www.jeuxvideo.com/news/2121027/si-vous-deviez-mourir-demain-voici-ce-qui-arrivera-a-tous-vos-jeux-video-compte-playstation-steam.htm",
-      "date": "2026-12-19T11:50:12.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179760/1797603725-6865-card.jpg",
-      "summary": "Des centaines de jeux achetés, des abonnements actifs, un inventaire de skins et des milliers d’heures de sauvegardes : votre ludothèque numérique représente un vrai petit trésor…",
-      "tags": []
-    },
-    {
-      "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-      "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-      "date": "2026-12-19T11:00:27.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/UEAAbV2C5EhTD7AMrgpUm6-1920-80.jpg",
-      "summary": "Toss your friends in Vampire Party.",
-      "tags": []
-    },
-    {
-      "title": "Un premier trailer pour l'anime Kagurabachi",
-      "link": "https://fr.ign.com/tv/94976/un-premier-trailer-pour-lanime-kagurabachi",
-      "date": "2026-12-19T10:47:36.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/kagurabachi-bande-annonce_nz9r.jpg",
-      "summary": "Aussi hypé que le manga ?",
-      "tags": []
-    },
-    {
-      "title": "Le mangaka Kishimoto livre un long message aux fans de Naruto qui attendent son nouveau titre, Shadow Rising, prévu pour 2027 dans le Jump",
-      "link": "https://fr.ign.com/naruto/94975/le-mangaka-kishimoto-livre-un-long-message-aux-fans-de-naruto-qui-attendent-son-nouveau-titre-shadow",
-      "date": "2026-12-19T10:29:28.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/s/sony-and-l/sony-and-lionsgate-team-up-for-naruto-movie-filming-to-begin_es75.jpg",
-      "summary": "Les fans sont prêts.",
-      "tags": []
-    },
-    {
-      "title": "Game and watch - Tous les costumes du film Resident Evil ont été achetés par une seule personne, et ça pose problème",
-      "link": "https://www.gamekult.com/actualite/tous-les-costumes-du-film-resident-evil-ont-ete-achetes-par-une-seule-personne-et-ca-pose-probleme-3050873524.html",
-      "date": "2026-12-19T10:08:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873524/tous-les-costumes-du-film-resident-evil-ont-ete-achetes-par-une-seule-personne-et-ca-pose-probleme-15398586__800_800__62-44-754-735.jpg",
-      "summary": "Vous ne serez pas surpris si l'on vous dit que, de temps à autre, des pièces ultra-collectors de l'industrie du cinéma sont vendues à prix d'or. En revanche, lorsqu'un seul…",
-      "tags": []
-    },
-    {
-      "title": "GOG vous offre un nouveau jeu gratuit bien noté et à garder. Comment le récupérer ?",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/gog-jeu-gratuit-728993?utm_source=RSS",
-      "date": "2026-12-19T10:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/602120_66cf316cd675b.jpg",
-      "summary": "GOG enfile à son tour son grand manteau rouge afin de promouvoir sa dernière opération commerciale. Un nouveau jeu gratuit, à conserver, peut maintenant être réclamé.",
-      "tags": []
-    },
-    {
-      "title": "Un nouveau film My Hero Academia annoncé",
-      "link": "https://fr.ign.com/my-hero-academia-le-film/94973/un-nouveau-film-my-hero-academia-annonce",
-      "date": "2026-12-19T09:58:26.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/vlcsnap-2026-12-19-10h43m46s945_w4gz.jpg",
-      "summary": "La vie après la fin ?",
-      "tags": []
-    },
-    {
-      "title": "Si vous n'avez pas pu voir la scène post-générique d'Avengers: Doomsday, voici une amusante reproduction sans Infinity Vision",
-      "link": "https://fr.ign.com/avengers-doomsday/94970/si-vous-navez-pas-pu-voir-la-scene-post-generique-davengers-doomsday-voici-une-amusante-reproduction",
-      "date": "2026-12-19T09:38:13.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/a/avengers-d/avengers-doomsday-post-credits-scene-hilariously-recreated-b_ebw3.jpg",
-      "summary": "« Nous disposons d’une imprimante couleur et savons ce que cette scène contient. »",
-      "tags": []
-    },
-    {
-      "title": "'Endgame, comment j'ai p*tain de raté ça ?' — Samuel L. Jackson se demande comment Marvel a pu laisser Nick Fury en dehors des films Avengers comme Doomsday",
-      "link": "https://fr.ign.com/avengers-doomsday/94969/endgame-comment-jai-ptain-de-rate-ca--samuel-l-jackson-se-demande-comment-marvel-a-pu-laisser-nick-f",
-      "date": "2026-12-19T09:31:07.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/e/endgame-ho/endgame-how-the-fk-did-i-miss-that-samuel-l-jackson-doesnt-k_vfqb.jpg",
-      "summary": "Une partie d’un univers plus vaste.",
-      "tags": []
-    },
-    {
-      "title": "Il y a plus de 20 ans, une génération entière a bâti sa culture musicale grâce aux jeux vidéo : retour sur le phénomène oublié des jeux musicaux",
-      "link": "https://www.jeuxvideo.com/news/2117542/il-y-a-plus-de-20-ans-une-generation-entiere-a-bati-sa-culture-musicale-grace-aux-jeux-video-retour-sur-le-phenomene-oublie-des-jeux-musicaux.htm",
-      "date": "2026-12-19T09:30:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179752/1797517311-5126-card.jpeg",
-      "summary": "Est-ce qu'il vous arrive de repenser avec nostalgie à vos parties de Guitar Hero des années 2000-2010 ? Personnellement, oui. Je me rappelle des aprem passées avec les potes…",
-      "tags": []
-    },
-    {
-      "title": "« J’aurais essayé de donner plus de liberté aux joueurs » Avant FF7 Revelation, le créateur du jeu partage son plus grand regret concernant FF7 Remake",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/ff7-remake-createur-naoki-hamaguchi-partage-plus-grand-regret-728962?utm_source=RSS",
-      "date": "2026-12-19T09:30:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/451628_64e7069289492.jpg",
-      "summary": "À l’approche de la sortie de FF7 Revelation, Naoki Hamaguchi partage son plus grand regret concernant les jeux FF7 Remake, et revient sur la pertinence d’en avoir fait une…",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "Un film Halo et une série Warcraft confirmés après le partenariat d'Xbox avec Skydance",
-      "link": "https://fr.ign.com/halo-combat-evolved/94968/un-film-halo-et-une-serie-warcraft-confirmes-apres-le-partenariat-dxbox-avec-skydance",
-      "date": "2026-12-19T09:20:20.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/h/halo-movie/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-w_p1dy.jpg",
-      "summary": "D’autres adaptations sont prévues.",
-      "tags": []
-    },
-    {
-      "title": "Les Sims 4 offre des contenus gratuits à tout le monde. Voici les 7 packs à récupérer",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/sims-4-contenus-gratuits-728963?utm_source=RSS",
-      "date": "2026-12-19T09:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/466076_650864b233b29.jpg",
-      "summary": "Maxis et ses créateurs partenaires continuent de régaler tous les joueurs des Sims 4 en leur offrant des packs gratuits, conçus par la communauté de moddeurs.",
-      "tags": []
-    },
-    {
-      "title": "Prime Video : toutes les nouveautés confirmées de janvier 2027, avec la suite de deux films Top 1",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/prime-video-janvier-2027-confirmes-728958?utm_source=RSS",
-      "date": "2026-12-19T08:30:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/448660_64e0636c76c3c.jpg",
-      "summary": "Quels seront les nouveaux films et séries sur Prime Video en janvier 2027 ? Voici toutes les sorties déjà confirmées pour le début de l’année prochaine.",
-      "tags": []
-    },
-    {
-      "title": "De plus en plus de jeux PS3 deviennent illisibles et on ne peut pas y faire grand-chose",
-      "link": "https://www.gamekult.com/actualite/de-plus-en-plus-de-jeux-ps3-deviennent-illisibles-et-on-ne-peut-pas-y-faire-grand-chose-3050873522.html",
-      "date": "2026-12-19T08:05:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873522/de-plus-en-plus-de-jeux-ps3-deviennent-illisibles-et-on-ne-peut-pas-y-faire-grand-chose-bb20b332__800_800__74-0-554-480.jpg",
-      "summary": "Par la conjoncture actuelle, il y a de quoi être rassuré quand on a un jeu vidéo en boîte, joliment posé sur son étagère. Qui pourrait bien nous enlever le droit d'insérer la…",
-      "tags": []
-    },
-    {
-      "title": "« Il n'y a rien d'artificiel » The Witcher 4 va nous mettre une claque monumentale, c'est officiel",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/the-witcher-4-graphismes-declaration-728961?utm_source=RSS",
-      "date": "2026-12-19T08:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/728794_6b1fa1dc88d19.jpg",
-      "summary": "The Witcher 4 nous a impressionnés aux Game Awards 2026, et les développeurs confirment que ce sera bien pareil en jeu. On nous promet donc une claque monumentale.",
-      "tags": []
-    },
-    {
-      "title": "Mémoire cash - Derrière ses personnages anguleux, Street Fighter EX cachait une mécanique chirurgicale",
-      "link": "https://www.gamekult.com/actualite/derriere-ses-personnages-anguleux-street-fighter-ex-cachait-une-mecanique-chirurgicale-3050867568.html",
-      "date": "2026-12-19T08:00:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050867568/street-fighter-ex-le-passage-a-la-3d-dans-la-douleur-pour-capcom-5dcad928__800_800__725-0-2125-1400.jpg",
-      "summary": "En 1996, Capcom confiait sa licence reine Street Fighter aux mains expertes d’Arika pour une transition polygonale périlleuse, coincée entre une rigidité structurelle et des…",
-      "tags": []
-    },
-    {
-      "title": "Finir un jeu vous fatigue et vous changez constamment de titre ? Voici la solution que j'ai trouvé",
-      "link": "https://www.jeuxvideo.com/news/2120898/finir-un-jeu-vous-fatigue-et-vous-changez-constamment-de-titre-voici-la-solution-que-j-ai-trouve.htm",
-      "date": "2026-12-19T07:40:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179751/1797513947-5852-card.jpg",
-      "summary": "Lancer une partie devrait être un plaisir, pas une seconde journée de travail. Pourtant, entre la paralysie du choix et les mondes ouverts interminables, finir un jeu vidéo est…",
-      "tags": []
-    },
-    {
-      "title": "PS Plus Extra & Premium : les sorties de janvier 2027 confirmées par PlayStation, avec deux grandes licences",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/ps-plus-extra-sorties-janvier-2027-728932?utm_source=RSS",
-      "date": "2026-12-19T07:30:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/728932_6b240353a3046.jpg",
-      "summary": "PlayStation a dévoilé officiellement la liste des sorties du catalogue du PS Plus Extra et Premium en janvier 2027. Voici les premiers sortants de l’année.",
-      "tags": []
-    },
-    {
-      "title": "Netflix : toutes les nouveautés confirmées de janvier 2027 avec d'énormes films et des séries ultra attendues",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/netflix-sorties-confirmees-janvier-2027-films-series-728931?utm_source=RSS",
-      "date": "2026-12-19T07:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/597269_66bdb0ddcc064.jpg",
-      "summary": "Netflix prévoit du très lourd pour janvier 2027 avec de gros films et le retour de plusieurs séries que vous adorez déjà et dont les suites étaient extrêmement attendues.",
       "tags": []
     },
     {
@@ -740,42 +700,6 @@
       "sourceId": "pgbiz",
       "image": "https://media.pocketgamer.biz/images/142751/90515/appgallery-editors-choice-awards-pg_l660.jpg",
       "summary": "Huawei has announced the winners of the AppGallery Editors' Choice Awards 2026, marking the seventh annual edition of its flagship programme recognising standout mobile games…",
-      "tags": []
-    },
-    {
-      "title": "New game digest: Minecraft Dungeons, Ananta, Suikoden, Demon Hunter and more",
-      "link": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
-      "date": "2026-12-18T12:09:25.000Z",
-      "sourceId": "mgbiz",
-      "image": null,
-      "summary": "There's also a few indie games and the new title from Trip Hawkins' studio Games for a Living in this week's round-up.",
-      "tags": []
-    },
-    {
-      "title": "PGC London 2027: essential inspiration for game makers",
-      "link": "https://www.pocketgamer.biz/pgc-london-2027-essential-inspiration-for-game-makers/",
-      "date": "2026-12-18T12:00:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142697/90517/pgc-ldn27-pgbiz-article-image-trackreveal-1200x600_l660.jpg",
-      "summary": "The UK's biggest B2B event for the games industry, PG Connects London returns on January 18th and 19th, 2027. Over two days - and two venues - you'll get to connect, discover…",
-      "tags": []
-    },
-    {
-      "title": "GameMaker lays off staff as it changes its business model",
-      "link": "https://www.pocketgamer.biz/gamemaker-lays-off-staff-as-it-changes-its-business-model/",
-      "date": "2026-12-18T11:37:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142784/90531/gamemaker_l660.jpg",
-      "summary": "GameMaker has laid off an unspecified number of staff as the company restructures and changes its business model. As reported by Gamesindustry.biz, affected staff began sharing…",
-      "tags": []
-    },
-    {
-      "title": "Mattel Game Studios East appoints Devin Nambiar as general manager",
-      "link": "https://www.pocketgamer.biz/mattel-game-studios-east-appoints-devin-nambiar-as-general-manager/",
-      "date": "2026-12-18T11:32:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142783/90530/mattel-game-studio_l660.jpg",
-      "summary": "Mattel Game Studios East has appointed Devin Nambiar as its new general manager and head as Amy Huang steps down after eight years leading the business. As reported by GamesBeat…",
       "tags": []
     },
     {
