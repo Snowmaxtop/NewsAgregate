@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:39:24.959Z",
+  "generatedAt": "2026-12-22T22:26:28.428Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -21,8 +21,8 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2026-12-22T17:00:21.000Z",
-      "kept": 22
+      "newest": "2026-12-22T18:39:44.000Z",
+      "kept": 23
     },
     "gamedev": {
       "status": "ok",
@@ -42,8 +42,8 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-22T16:15:09.000Z",
-      "kept": 14
+      "newest": "2026-12-22T20:40:10.000Z",
+      "kept": 13
     },
     "gameblog": {
       "status": "ok",
@@ -56,35 +56,35 @@
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 48,
-      "newest": "2026-12-22T17:18:00.000Z",
+      "newest": "2026-12-22T17:40:00.000Z",
       "kept": 12
     },
     "kotaku": {
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-22T17:37:00.000Z",
-      "kept": 18
+      "newest": "2026-12-22T22:00:02.000Z",
+      "kept": 19
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
-      "newest": "2026-12-22T17:32:35.000Z",
-      "kept": 18
+      "newest": "2026-12-22T21:10:20.000Z",
+      "kept": 17
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-22T17:01:19.000Z",
+      "newest": "2026-12-22T21:51:30.000Z",
       "kept": 10
     },
     "gamefile": {
       "status": "ok",
       "url": "https://www.gamefile.news/feed",
       "items": 20,
-      "newest": "2026-12-20T22:54:28.000Z",
+      "newest": "2026-12-22T19:48:46.000Z",
       "kept": 4
     },
     "pgbiz": {
@@ -106,7 +106,7 @@
       "url": "https://newsletter.gamediscover.co/feed",
       "items": 20,
       "newest": "2026-12-18T20:42:11.000Z",
-      "kept": 2
+      "kept": 1
     },
     "htmag": {
       "status": "ok",
@@ -117,6 +117,260 @@
     }
   },
   "articles": [
+    {
+      "title": "Turok Origins: &#8216;Is It Going To Set The World On Fire? I Don’t Think We Have That Expectation, But We Think It’s Really Good&#8217;",
+      "link": "https://kotaku.com/turok-origins-is-it-going-to-set-the-world-on-fire-i-dont-think-we-have-that-expectation-but-we-think-its-really-good-2001012356",
+      "date": "2026-12-22T22:00:02.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/Turok-Origins-1280x720.jpg",
+      "summary": "Saber Interactive's CEO hypes up the return of a classic, sort of",
+      "tags": []
+    },
+    {
+      "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+      "link": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+      "date": "2026-12-22T21:51:30.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg",
+      "summary": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+      "tags": []
+    },
+    {
+      "title": "KOTOR Won&#8217;t Be On Game Pass Day One",
+      "link": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366",
+      "date": "2026-12-22T21:35:15.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/kotorr-1280x721.jpg",
+      "summary": "An Xbox trailer stating otherwise seems to have been a mistake",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "The 11 Best Video Game Hidden Gems of 2026",
+      "link": "https://www.polygon.com/best-gaming-hidden-gems-2026/",
+      "date": "2026-12-22T21:30:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg",
+      "summary": "2026 brought us a long list of deep cuts and hidden gems that will keep you playing catch-up well into 2027.",
+      "tags": []
+    },
+    {
+      "title": "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
+      "link": "https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/",
+      "date": "2026-12-22T21:24:01.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/crusader-kings-3-1.jpg",
+      "summary": "Crusader Kings 3 developer Paradox Interactive is getting slammed by players for openly embracing generative AI.",
+      "tags": []
+    },
+    {
+      "title": "The US Government Is Officially Suing Roblox",
+      "link": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/",
+      "date": "2026-12-22T21:20:51.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png",
+      "summary": "The FTC is suing Roblox over failing to protect children and teens from predators on the service, and deceiving parents about safety.",
+      "tags": []
+    },
+    {
+      "title": "Lost Ark players, it's time to get ready for the big handover in January",
+      "link": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+      "date": "2026-12-22T21:10:20.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC-1920-80.jpg",
+      "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+      "tags": []
+    },
+    {
+      "title": "58 Years Later, Captain Kirk's Best Star Trek Quote Is the Greatest Line in Sci-Fi History",
+      "link": "https://www.polygon.com/star-trek-best-captain-kirk-quote-original-series/",
+      "date": "2026-12-22T21:04:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/captain-kirk-og.png",
+      "summary": "Captain Kirk's speech in 'Return to Tomorrow' says more about what Star Trek stands for than any other line in the original series.",
+      "tags": []
+    },
+    {
+      "title": "À 31 ans, Post Malone, star mondiale de la musique, crée son propre jeu vidéo de rêve avec des moyens démesurés pour une simple personne.",
+      "link": "https://www.jeuxvideo.com/news/2121250/a-31-ans-post-malone-star-mondiale-de-la-musique-cree-son-propre-jeu-video-de-reve-avec-des-moyens-demesures-pour-une-simple-personne.htm",
+      "date": "2026-12-22T20:40:10.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179786/1797863466-2785-card.jpeg",
+      "summary": "Quand une superstar de la musique décide de réaliser son rêve de gosse, ça donne Sundown. Dévoilé aux Game Awards 2026, ce jeu de cartes avec déplacements tactiques dans un…",
+      "tags": []
+    },
+    {
+      "title": "The Best Puzzle Games Of 2026",
+      "link": "https://kotaku.com/the-best-puzzle-games-of-2026-2001012289",
+      "date": "2026-12-22T20:34:27.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/best-puzzle-games-2026-FINAL-FOR-REAL-THIS-TIME-1280x720.jpg",
+      "summary": "Stained glass, lost game manuals, and too many fairies; it was another incredible year for puzzlers",
+      "tags": []
+    },
+    {
+      "title": "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
+      "link": "https://kotaku.com/the-legend-of-zelda-movie-trailer-makes-a-whimsical-world-look-so-grey-and-joyless-2001012291",
+      "date": "2026-12-22T20:18:48.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/link-colors.jpg",
+      "summary": "Where have all the colors gone?",
+      "tags": []
+    },
+    {
+      "title": "7 of 2026's best RPGs prove there's no one way to master the genre",
+      "link": "https://www.polygon.com/what-makes-a-great-rpg-in-2026-even-the-experts-disagree/",
+      "date": "2026-12-22T20:11:09.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bestrpgs.jpg",
+      "summary": "Those behind Dawnwalker, Zero Parades, Final Fantasy Resonance, Queen's Domain, Esoteric Ebb, and Arknight Endfield discuss modern RPGs in new video.",
+      "tags": []
+    },
+    {
+      "title": "FTC sues Roblox over 'empty promises' about child safety",
+      "link": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "date": "2026-12-22T19:57:44.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-1920-80.jpg",
+      "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue…",
+      "tags": []
+    },
+    {
+      "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more",
+      "link": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
+      "date": "2026-12-22T19:48:46.000Z",
+      "sourceId": "gamefile",
+      "image": "https://substackcdn.com/image/fetch/$s_!1ROV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05afc5f7-1410-4488-a6e2-aa0c5c18ede8_1920x1080.jpeg",
+      "summary": "We even briefly discussed the future of SnowRunner.",
+      "tags": []
+    },
+    {
+      "title": "Let&#8217;s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6",
+      "link": "https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296",
+      "date": "2026-12-22T19:35:29.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/GTa-6-best-needle-drops-1280x720.jpg",
+      "summary": "Don't blame me if some of these songs get stuck in your head again!",
+      "tags": []
+    },
+    {
+      "title": "The Best Video Game Characters Of 2026",
+      "link": "https://kotaku.com/the-best-video-game-characters-of-2026-2001011732",
+      "date": "2026-12-22T19:18:18.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/Best-characters-2026-final-1280x720.jpg",
+      "summary": "From zeroes to heroes, here are the best characters we met in games this year",
+      "tags": []
+    },
+    {
+      "title": "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread",
+      "link": "https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/",
+      "date": "2026-12-22T19:16:46.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-legend-of-zelda-official-movie-trailer-blood-moon.jpeg",
+      "summary": "Nintendo might tie the Blood Moon directly into Ganondorf's origin story for The Legend of Zelda movie",
+      "tags": []
+    },
+    {
+      "title": "Nintendo Switch 2 : \"À partir de maintenant, je n'achèterai QUE des exclus\" Le portage de ce jeu l'a achevé",
+      "link": "https://www.jeuxvideo.com/news/2120794/nintendo-switch-2-a-partir-de-maintenant-je-n-acheterai-que-des-exclus-le-portage-de-ce-jeu-l-a-acheve.htm",
+      "date": "2026-12-22T19:10:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179743/1797433331-1243-card.jpg",
+      "summary": "Malgré l’amélioration technique de la dernière console de Nintendo, certains jeux montrent ses limites techniques. Sur Reddit, un utilisateur affirme avoir été tellement déçu de…",
+      "tags": []
+    },
+    {
+      "title": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
+      "link": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/",
+      "date": "2026-12-22T19:04:33.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
+      "summary": "Rockstar has announced GTA 6 action figures coming from Sideshow collectibles",
+      "tags": []
+    },
+    {
+      "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
+      "link": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+      "date": "2026-12-22T18:40:04.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg",
+      "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
+      "tags": []
+    },
+    {
+      "title": "Idées cadeaux : pourquoi les cartes numériques pourraient être le meilleur choix pour les gamers",
+      "link": "https://fr.ign.com/grand-theft-auto-6/95040/idees-cadeaux-pourquoi-les-cartes-numeriques-pourraient-etre-le-meilleur-choix-pour-les-gamers",
+      "date": "2026-12-22T18:39:44.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/s/steam-fans/steam-fans-are-begging-for-a-no-ai-filter-as-steam-next-fest_p697.jpg",
+      "summary": "Acheter un jeu à quelqu&#x27;un d&#x27;autre est un gros risque.",
+      "tags": []
+    },
+    {
+      "title": "Tom Cruise’s 2026 Box Office Bomb Officially Comes to Streaming This Week",
+      "link": "https://www.polygon.com/digger-tom-cruise-streaming-release-date-home-video/",
+      "date": "2026-12-22T18:18:20.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bcb0b80e-a4ed-4b58-9ca0-6969d267399a-1.jpg",
+      "summary": "Digger is officially coming to streaming before the end of 2026.",
+      "tags": []
+    },
+    {
+      "title": "You're all being too nice in Exodus' demo",
+      "link": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+      "date": "2026-12-22T18:15:51.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/kcSfHbRAR4G3mSuxcTAmR7-1920-80.jpg",
+      "summary": "Where are my rotters at?",
+      "tags": []
+    },
+    {
+      "title": "On vous a listé tous les personnages, ennemis et lieux des jeux qu'on a repérés dans la bande-annonce du film The Legend of Zelda",
+      "link": "https://fr.ign.com/the-legend-of-zelda-movie-live-action/95039/on-vous-a-liste-tous-les-personnages-ennemis-et-lieux-des-jeux-quon-a-reperes-dans-la-bande-annonce",
+      "date": "2026-12-22T18:14:17.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/t/the-legend/the-legend-of-zelda-movie-trailer-all-the-characters-enemies_behm.jpg",
+      "summary": "Zelda Breath of Ocarina of Time.",
+      "tags": []
+    },
+    {
+      "title": "Everyone’s Favorite Part Of The Zelda Movie Trailer Is Howard From The Big Bang Theory",
+      "link": "https://kotaku.com/everyones-favorite-part-of-the-zelda-movie-trailer-is-howard-from-the-big-bang-theory-2001012182",
+      "date": "2026-12-22T18:04:38.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/beedle-1280x729.jpg",
+      "summary": "'Oh hey, the Gorons actually look pretty coo-HOWARD WOLOWITZ?'",
+      "tags": []
+    },
+    {
+      "title": "Avengers: Doomsday Officially Hits $1B at Box Office, Trailing Behind Another Avengers Movie",
+      "link": "https://www.polygon.com/avengers-doosmday-1-billion-box-office/",
+      "date": "2026-12-22T18:02:52.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers_-doomsday-doctor-doom.jpeg",
+      "summary": "Avengers: Doomsday hit $1 billion at the box office, only six days into its run.",
+      "tags": []
+    },
+    {
+      "title": "Ce MMO de SF plus vieux que World of Warcraft se réinvente avec un Extraction Shooter... Ce n'est pas une copie d'Arc Raiders !",
+      "link": "https://www.jeuxvideo.com/news/2121247/ce-mmo-de-sf-plus-vieux-que-world-of-warcraft-se-reinvente-avec-un-extraction-shooter-ce-n-est-pas-une-copie-d-arc-raiders.htm",
+      "date": "2026-12-22T17:45:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179786/1797862420-8585-card.jpg",
+      "summary": "En 2003, plus d'un an avant l'arrivée de World of Warcraft, EVE Online ouvrait les portes de New Eden. Depuis, cet univers de science-fiction n'a cessé de s'étendre, du combat…",
+      "tags": []
+    },
+    {
+      "title": "Forza Horizon 6 : l'extension Racers Paradise mettra à l'honneur les plages, le reggae et les ananas écrasés",
+      "link": "https://www.gamekult.com/actualite/forza-horizon-6-l-extension-racers-paradise-mettra-a-l-honneur-les-plages-le-reggae-et-les-ananas-ecrases-3050873640.html",
+      "date": "2026-12-22T17:40:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873640/forza-horizon-6-l-extension-racers-paradise-mettra-a-l-honneur-les-plages-le-reggae-et-les-ananas-ecrases-ff8d7a57__800_800__349-0-1070-720.jpg",
+      "summary": "Le Japon continental, c'est bien, mais c'est peut-être encore mieux avec des palmiers et du sable chaud : c'est exactement la promesse de Racers Paradise, la grosse extension de…",
+      "tags": []
+    },
     {
       "title": "The Best Games To Play After Finishing GTA 6",
       "link": "https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273",
@@ -133,6 +387,15 @@
       "sourceId": "gamedev",
       "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltaf4636cf2bec4c65/6ac545181ba7959435dbc244/ps5profeatured.jpg?width=720&quality=80&disable=upscale",
       "summary": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
+      "tags": []
+    },
+    {
+      "title": "Test Stage Tour : du bon matos pour un jeu qui l'est beaucoup moins",
+      "link": "https://fr.ign.com/stage-tour/95000/test-stage-tour-du-bon-matos-pour-un-jeu-qui-lest-beaucoup-moins",
+      "date": "2026-12-22T17:33:03.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/stage-tour-key-art_pucx.jpg",
+      "summary": "Du bon matos pour un jeu qui l&#x27;est beaucoup moins Stage Tour tente de raviver une vieille flamme par une proposition manquant clairement d&#x27;identité, d&#x27;audace et…",
       "tags": []
     },
     {
@@ -172,25 +435,7 @@
       "tags": []
     },
     {
-      "title": "Jason Statham's The Beekeeper 2 Is Officially Expanding Its Universe Before Release",
-      "link": "https://www.polygon.com/beekeeper-2-arg-cipher-1/",
-      "date": "2026-12-22T17:01:19.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bk2_tp_00001.png",
-      "summary": "A Beekeeper ARG has launched and Polygon exclusively has the first cipher clue.",
-      "tags": []
-    },
-    {
-      "title": "Is There an ‘Avengers: Doomsday’ Extended Cut? Here’s What We Actually Know",
-      "link": "https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes/",
-      "date": "2026-12-22T17:01:19.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-magneto-shuri-copy.jpg",
-      "summary": "From confirmed deleted fight scenes to rumors of a longer cut, here's what we know about the Avengers: Doomsday extended cut.",
-      "tags": []
-    },
-    {
-      "title": "Judge Lets Sony Off The Hook In PS5 Tariff Refund Lawsuit",
+      "title": "Judge Lets Sony Off The Hook In $500 Million PS5 Tariff Refund Lawsuit",
       "link": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253",
       "date": "2026-12-22T17:00:46.000Z",
       "sourceId": "kotaku",
@@ -219,15 +464,6 @@
       ]
     },
     {
-      "title": "The 'Zelda' Movie Officially Makes A Major Change To The Series' Villain",
-      "link": "https://www.polygon.com/the-legend-of-zelda-movie-ganondorf-origin-uli-lakutefu/",
-      "date": "2026-12-22T16:36:38.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-legend-of-zelda-movie-ganondorf.jpg",
-      "summary": "Uli Latukefu’s Ganondorf is not the villain Zelda fans know from the games, and that might be a good thing for Nintendo’s movie",
-      "tags": []
-    },
-    {
       "title": "Shigeru Miyamoto rend hommage au regretté Sam Neill après avoir confirmé son rôle de roi d'Hyrule dans le film The Legend of Zelda",
       "link": "https://fr.ign.com/the-legend-of-zelda-movie-live-action/95037/shigeru-miyamoto-rend-hommage-au-regrette-sam-neill-apres-avoir-confirme-son-role-de-roi-dhyrule-dan",
       "date": "2026-12-22T16:33:13.000Z",
@@ -237,48 +473,12 @@
       "tags": []
     },
     {
-      "title": "Zelda Movie Trailer Breakdown Reveals It Really Is Just Breath of the Wild",
-      "link": "https://www.polygon.com/the-legend-of-zelda-movie-trailer-breakdown/",
-      "date": "2026-12-22T16:30:53.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-legend-of-zelda-official-movie-trailer-_-in-theatres-april-30-2027-4k-1-33-screenshot.jpeg",
-      "summary": "The first trailer for The Legend of Zelda shows that the movie is drawing a lot of inspiration from Breath of the Wild.",
-      "tags": []
-    },
-    {
-      "title": "10 Hilarious 'Peanuts' Comics About Snowball Fights",
-      "link": "https://www.polygon.com/10-funniest-peanuts-snowball-fights/",
-      "date": "2026-12-22T16:30:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-21-at-5-14-51-pm.jpg",
-      "summary": "Many of Charles Schulz’s Peanuts comics featured snowball fights. These are the 10 funniest",
-      "tags": []
-    },
-    {
       "title": "16 Things We Noticed In The Legend Of Zelda Movie Trailer",
       "link": "https://kotaku.com/16-things-we-noticed-in-the-legend-of-zelda-movie-trailer-2001012177",
       "date": "2026-12-22T16:30:14.000Z",
       "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/Zeldamovie12-1280x720.jpg",
+      "image": "https://kotaku.com/app/uploads/2026/12/linksa-1280x720.jpg",
       "summary": "Is it some sort of rule that every fantasy/action trailer needs a deep voice saying, 'And so it begins'?",
-      "tags": []
-    },
-    {
-      "title": "Pokémon Go 'Winter Holiday' 2026 event guide",
-      "link": "https://www.polygon.com/pokemon-go-winter-holiday-2026-festive-costume-rolycoly-shiny/",
-      "date": "2026-12-22T16:17:54.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed.png",
-      "summary": "Here's everything you need to know about Pokémon Go's 2026 \"Winter Holiday\" event including the new costumed Pokémon.",
-      "tags": []
-    },
-    {
-      "title": "What free games are on Epic Games Store today (Dec. 22)?",
-      "link": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-      "date": "2026-12-22T16:17:41.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dungeon-clawler.jpg",
-      "summary": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
       "tags": []
     },
     {
@@ -288,15 +488,6 @@
       "sourceId": "jv",
       "image": "https://image.jeuxvideo.com/medias-lg/179794/1797944863-7741-card.jpg",
       "summary": "Il y a parfois un monde entre ce que les développeurs de jeux vidéo racontent publiquement et ce qui se passe derrière les portes des studios. À en croire l'une des grandes…",
-      "tags": []
-    },
-    {
-      "title": "Avengers: Secret Wars Will Reportedly Debut Ryan Gosling’s MCU Hero",
-      "link": "https://www.polygon.com/avengers-secret-wars-ryan-gosling-ghost-rider/",
-      "date": "2026-12-22T16:10:42.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25052951/fallguy3.jpg",
-      "summary": "A new report claims Ryan Gosling's Ghost Rider will debut in Avengers: Secret Wars ahead of his solo 2028 Marvel Cinematic Universe movie.",
       "tags": []
     },
     {
@@ -327,20 +518,11 @@
       "tags": []
     },
     {
-      "title": "All 1010 mural locations in GTA 6",
-      "link": "https://www.polygon.com/gta-6-1010-murals-locations-snapmatic-post/",
-      "date": "2026-12-22T16:01:12.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-1010-murals-1.jpg",
-      "summary": "1010's murals will appear after you find 1010's Snapmatic post in GTA 6. Here's how to find the post and where to find every mural.",
-      "tags": []
-    },
-    {
       "title": "The Internet Has Fallen In Love With The Legend Of Zelda Trailer: ‘Ganondorf Hot’",
       "link": "https://kotaku.com/the-internet-has-fallen-in-love-with-the-legend-of-zelda-trailer-and-its-actors-gannondorf-hot-2001012170",
       "date": "2026-12-22T16:00:18.000Z",
       "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/herooftime-1-1280x720.jpg",
+      "image": "https://kotaku.com/app/uploads/2026/12/zelda-movie-1280x715.jpg",
       "summary": "Still waiting to hear Link deliver that 'Well excuse me, Princess' though",
       "tags": []
     },
@@ -351,15 +533,6 @@
       "sourceId": "jv",
       "image": "https://image.jeuxvideo.com/medias-lg/179794/1797936986-988-card.jpg",
       "summary": "L'événement Stitchmas a démarré le 18 décembre dernier dans Disney Dreamlight Valley : aidez Stitch à fêter Noël dans la vallée et à exaucer les souhaits des villageois. Pour…",
-      "tags": []
-    },
-    {
-      "title": "Marvel Quietly Confirms the Fates of Avengers: Doomsday’s Heroes in Secret Wars",
-      "link": "https://www.polygon.com/avengers-secret-wars-doomsday-cast-returning-heroes-mcu-instagram-reveal/",
-      "date": "2026-12-22T15:59:22.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/thor-steve-rogers-doomsday.jpeg",
-      "summary": "Marvel is teasing the Avengers: Secret Wars cast entirely on social media, but it also hints that some heroes won’t return",
       "tags": []
     },
     {
@@ -390,7 +563,7 @@
       "tags": []
     },
     {
-      "title": "Voici notre décryptage de la bande-annonce du film The Legend of Zelda",
+      "title": "Notre premier décryptage à chaud de la bande-annonce du film The Legend of Zelda",
       "link": "https://fr.ign.com/the-legend-of-zelda-movie-live-action/95036/ce-que-raconte-la-bande-annonce-du-film-the-legend-of-zelda",
       "date": "2026-12-22T15:35:55.000Z",
       "sourceId": "ign",
@@ -1082,170 +1255,6 @@
       "tags": []
     },
     {
-      "title": "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game",
-      "link": "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743",
-      "date": "2026-12-21T22:20:45.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/ffx-event-018-1280x720.jpg",
-      "summary": "25 years later, it’s still Square Enix’s best",
-      "tags": []
-    },
-    {
-      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-      "link": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-      "date": "2026-12-21T22:16:23.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR-1920-80.jpg",
-      "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
-      "tags": []
-    },
-    {
-      "title": "PlayStation s'offre un bad buzz juste avant Noël après un tweet concernant les jeux physiques",
-      "link": "https://fr.ign.com/playstation-5/95016/playstation-soffre-un-bad-buzz-juste-avant-noel-apres-un-tweet-concernant-les-jeux-physiques",
-      "date": "2026-12-21T22:04:18.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/p/playstatio/playstation-deletes-nostalgic-christmas-tweet-after-backlash_wdct.jpg",
-      "summary": "Le tweet a beau avoir été supprimé, Internet a été trop rapide.",
-      "tags": []
-    },
-    {
-      "title": "Many Of 2026&#8217;s Best And Biggest Games Are On Sale On PS5 Right Now",
-      "link": "https://kotaku.com/many-of-2026s-best-and-biggest-games-are-on-sale-on-ps5-right-now-2001011749",
-      "date": "2026-12-21T21:30:32.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/PSN-sale-xmas-1280x720.jpg",
-      "summary": "The PSN Store's winter sale is live for everyone with deals on 007 First Light, Ace Combat 8, Blood of Dawnwalker, and Star Wars: Galactic Racer",
-      "tags": []
-    },
-    {
-      "title": "5 ans de travail contre 20 minutes avec ChatGPT : dégoûté par un clone gratuit de son jeu, ce développeur indépendant quitte l'industrie",
-      "link": "https://www.jeuxvideo.com/news/2121213/5-ans-de-travail-contre-20-minutes-avec-chatgpt-degoute-par-un-clone-gratuit-de-son-jeu-ce-developpeur-independant-quitte-l-industrie.htm",
-      "date": "2026-12-21T21:20:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179785/1797847419-9070-card.jpg",
-      "summary": "Pendant plus de cinq ans, Ross a façonné seul SPGP : Super Polygon Grand Prix sans jamais toucher à l'intelligence artificielle. Il aura suffi de 20 minutes, 11 dollars et d'une…",
-      "tags": []
-    },
-    {
-      "title": "Prepare To Learn Who Princess Donut Is Because Dungeon Crawler Carl Is Getting A Movie",
-      "link": "https://kotaku.com/prepare-to-learn-who-princess-donut-is-because-dungeon-crawler-carl-is-getting-a-movie-2001011761",
-      "date": "2026-12-21T21:00:57.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/dungeons-1280x722.jpg",
-      "summary": "Prepare for a lot of feet jokes, too",
-      "tags": []
-    },
-    {
-      "title": "WoW Forever : les joueurs redoutent un « désastre » pour le mode Hardcore",
-      "link": "https://www.jeuxvideo.com/news/2121261/wow-forever-les-joueurs-redoutent-un-desastre-pour-le-mode-hardcore.htm",
-      "date": "2026-12-21T20:40:10.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179786/1797860530-6437-card.jpg",
-      "summary": "Et si le plus grand danger d'Azeroth n'était finalement ni ses monstres ni ses redoutables boss ? Alors que Blizzard s'apprête à remettre les nerfs des joueurs de World of…",
-      "tags": [
-        "patch"
-      ]
-    },
-    {
-      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-      "link": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-      "date": "2026-12-21T20:37:14.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
-      "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
-      "tags": []
-    },
-    {
-      "title": "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: &#8216;It’s Purely Human Plagiarism&#8217;",
-      "link": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747",
-      "date": "2026-12-21T20:30:16.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/copies.jpg",
-      "summary": "Higgsfield AI's promotional material looks very similar to art for the horror thriller Dark Days",
-      "tags": []
-    },
-    {
-      "title": "Dune: Part Three Feels Neutered And Is Worse For It",
-      "link": "https://kotaku.com/dune-part-three-feels-neutered-and-is-worse-for-it-2001011679",
-      "date": "2026-12-21T20:00:50.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/03/dune3-1280x720.jpg",
-      "summary": "When you suck all the odd bits out, there's not much left to hold up an interesting story",
-      "tags": []
-    },
-    {
-      "title": "PS6 : pourquoi Sony refuse de précipiter la prochaine génération. Son PDG réagit.",
-      "link": "https://www.jeuxvideo.com/news/2121215/ps6-pourquoi-sony-refuse-de-precipiter-la-prochaine-generation-son-pdg-reagit.htm",
-      "date": "2026-12-21T19:10:11.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179785/1797848383-532-card.jpeg",
-      "summary": "La PlayStation 5 vient de souffler sa sixième bougie, mais Sony n'est pas pressé de passer à la PS6. Le 17 décembre 2026, Hiroki Totoki, PDG de Sony Group, a clarifié la feuille…",
-      "tags": []
-    },
-    {
-      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
-      "link": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
-      "date": "2026-12-21T18:59:40.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/XB7J2RrfYJaiqKM3nj5Zz9-1920-80.jpg",
-      "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
-      "tags": []
-    },
-    {
-      "title": "Mysterious Creator Behind 2025 Steam Hit Megabonk Finally Reveals Himself And Tells People To Pirate The Game",
-      "link": "https://kotaku.com/mysterious-creator-behind-2025-steam-hit-megabonk-finally-reveals-himself-and-tells-people-to-pirate-the-game-2001011729",
-      "date": "2026-12-21T18:30:25.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2025/09/07_megabonk-1280x721.jpg",
-      "summary": "Some online had correctly theorized YouTuber DaniDev was behind the popular Steam hit",
-      "tags": []
-    },
-    {
-      "title": "La plupart des joueurs de GTA 6 prennent leur temps, seuls 11% des fans ont terminé l'histoire",
-      "link": "https://fr.ign.com/grand-theft-auto-6/95013/la-plupart-des-joueurs-de-gta-6-prennent-leur-temps-seuls-11-des-fans-ont-termine-lhistoire",
-      "date": "2026-12-21T18:29:11.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/m/most-gta-6/most-gta-6-players-are-taking-their-time-with-just-11-of-fan_62fe.jpg",
-      "summary": "Lent et posé.",
-      "tags": []
-    },
-    {
-      "title": "Test : Planet Zoo 2 : La gestion de zoo qui veut satisfaire ses vétérans avant tout",
-      "link": "https://www.gamekult.com/jeux/planet-zoo-2-3050888892/test.html",
-      "date": "2026-12-21T18:00:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/review/30/3050873597/planet-zoo-2-la-gestion-de-zoo-qui-veut-satisfaire-ses-veterans-avant-tout-b6c5dbd3__800_800__487-13-1284-810.jpg",
-      "summary": "Après une première itération réussie, mais perfectible, Frontier Developments remet le couvert avec Planet Zoo 2. Le souci, c’est que le studio a créé de nouveaux problèmes tout…",
-      "tags": []
-    },
-    {
-      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-      "link": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-      "date": "2026-12-21T17:49:40.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-1920-80.jpg",
-      "summary": "Larkspur Interactive will announce its debut title next year.",
-      "tags": []
-    },
-    {
-      "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
-      "link": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
-      "date": "2026-12-21T17:45:38.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/tjeZbLkJHHscrfpsinjegi-1920-80.jpg",
-      "summary": "\"Recruit companions. Level them up into powerful allies.\" That's all I need to hear.",
-      "tags": []
-    },
-    {
-      "title": "On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoire du jeu vidéo en 10 jours donne le vertige",
-      "link": "https://www.jeuxvideo.com/news/2121249/on-le-savait-enorme-mais-voir-gta-6-ecraser-50-ans-d-histoire-du-jeu-video-en-10-jours-donne-le-vertige.htm",
-      "date": "2026-12-21T17:45:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179786/1797860208-668-card.jpg",
-      "summary": "On pouvait s’en douter, GTA 6 allait être un mastodonte inédit dans l’histoire du jeu vidéo, mais est-ce qu’on s'attendait à un tel raz-de-marée ? En dix jours à peine, le titre…",
-      "tags": []
-    },
-    {
       "title": "Burn rate, tax credits and AI: What investors want from games studios in 2027",
       "link": "https://www.pocketgamer.biz/burn-rate-tax-deadlines-and-ai-what-it-takes-to-get-a-games-studio-funded-in-2027/",
       "date": "2026-12-21T15:50:00.000Z",
@@ -1414,24 +1423,6 @@
       "sourceId": "gamefile",
       "image": "https://substackcdn.com/image/fetch/$s_!3_Rb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b61c2e6-b6dc-41fb-a85c-f48396b36932_4032x3024.jpeg",
       "summary": "Is that a ceiling? It has spikes?? Time for another very transparent update.",
-      "tags": []
-    },
-    {
-      "title": "Which new games ‘ruled’ The Game Awards in 2026?",
-      "link": "https://newsletter.gamediscover.co/p/which-new-games-ruled-the-game-awards",
-      "date": "2026-12-15T19:18:15.000Z",
-      "sourceId": "gdco",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/2BzzL39yxYU",
-      "summary": "We've got, obviously, data. Also: the latest news & a new GameDiscoverCo Show.",
-      "tags": []
-    },
-    {
-      "title": "Grand Theft Auto’s Vanishing (And Reappearing) Rivals",
-      "link": "https://www.gamefile.news/p/grand-theft-auto-changing-rivals",
-      "date": "2026-12-15T18:12:22.000Z",
-      "sourceId": "gamefile",
-      "image": "https://substackcdn.com/image/fetch/$s_!piCg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F457e8147-1b13-455f-abbf-f31e43e1638c_2146x1376.png",
-      "summary": "From Driver to Saints Row to Scarface, GTA used to face a pack of challengers. By GTA VI, most were gone. But some new ones are on the horizon and some old ones are plotting a…",
       "tags": []
     },
     {
