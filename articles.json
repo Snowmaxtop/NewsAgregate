@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:02:00.727Z",
+  "generatedAt": "2026-12-26T01:14:22.695Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -13,7 +13,7 @@
     "gamefile": "ok",
     "pgbiz": "ok",
     "mgbiz": "stale",
-    "gdco": "ok",
+    "gdco": "stale",
     "htmag": "ok"
   },
   "sourceHealth": {
@@ -42,8 +42,8 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-25T19:10:08.000Z",
-      "kept": 11
+      "newest": "2026-12-25T21:20:09.000Z",
+      "kept": 12
     },
     "gameblog": {
       "status": "ok",
@@ -63,21 +63,21 @@
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-25T18:53:02.000Z",
-      "kept": 1
+      "newest": "2026-12-25T21:17:20.000Z",
+      "kept": 2
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
       "newest": "2026-12-25T20:00:00.000Z",
-      "kept": 12
+      "kept": 9
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-25T21:00:17.000Z",
+      "newest": "2026-12-26T01:01:17.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -85,7 +85,7 @@
       "url": "https://www.gamefile.news/feed",
       "items": 20,
       "newest": "2026-12-23T18:50:29.000Z",
-      "kept": 4
+      "kept": 3
     },
     "pgbiz": {
       "status": "ok",
@@ -102,7 +102,7 @@
       "kept": 0
     },
     "gdco": {
-      "status": "ok",
+      "status": "stale",
       "url": "https://newsletter.gamediscover.co/feed",
       "items": 20,
       "newest": "2026-12-18T20:42:11.000Z",
@@ -118,12 +118,102 @@
   },
   "articles": [
     {
+      "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
+      "link": "https://www.polygon.com/low-commitment-open-world-rpgs/",
+      "date": "2026-12-26T01:01:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png",
+      "summary": "Busy schedule with no time to game? These eight open-world RPGs fit into short sessions, one quest or shrine at a time.",
+      "tags": []
+    },
+    {
+      "title": "6 Upcoming Steam Games to Wishlist After Christmas",
+      "link": "https://www.polygon.com/wishlister-dec-25/",
+      "date": "2026-12-26T00:30:16.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/c2135-climbing-wall.jpg",
+      "summary": "Now that your holiday shopping is done, it's time to window shop for upcoming Steam games that you can add to your wishlist today.",
+      "tags": []
+    },
+    {
+      "title": "The 25 Best Switch 2 Games",
+      "link": "https://www.polygon.com/best-switch-2-games-december-2026/",
+      "date": "2026-12-26T00:24:56.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg",
+      "summary": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more.",
+      "tags": []
+    },
+    {
+      "title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
+      "link": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
+      "date": "2026-12-25T23:30:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16282061/fin04_jw3_1sht_johnwick_vf.jpg",
+      "summary": "Keanu Reeves will officially star in an animated John Wick prequel movie from creator Chad Stahelski. John Wick 5 is also in development.",
+      "tags": []
+    },
+    {
+      "title": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
+      "link": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
+      "date": "2026-12-25T22:30:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/solasta-2-party-loading-screen.jpg",
+      "summary": "Dragon Age might not ever get a new entry, but you can fill the void soon with these four exciting upcoming fantasy RPGs.",
+      "tags": []
+    },
+    {
+      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
+      "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
+      "date": "2026-12-25T22:00:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/her-private-hell-1.jpg",
+      "summary": "In this week's streaming column, we have the new Nicolas Winding Refn, Quentin Tarantino's new story, and more.",
+      "tags": []
+    },
+    {
+      "title": "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
+      "link": "https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/",
+      "date": "2026-12-25T21:30:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2433440/interstellar.0.jpg",
+      "summary": "Interstellar, Christopher Nolan's sci-fi space epic, is getting an official Lego set, thanks to the fan-fueled Lego Ideas program.",
+      "tags": []
+    },
+    {
+      "title": "Star Wars KOTOR a mal vieilli : le remake va tout changer",
+      "link": "https://www.jeuxvideo.com/news/2121628/star-wars-kotor-a-mal-vieilli-le-remake-va-tout-changer.htm",
+      "date": "2026-12-25T21:20:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179811/1798106680-9643-card.jpg",
+      "summary": "KOTOR a redéfini le RPG à sa sortie et demeure l'une des meilleures adaptations vidéoludiques de Star Wars. Hélas, même les légendes de la galaxie finissent par prendre un coup de…",
+      "tags": []
+    },
+    {
+      "title": "Robert Eggers&#8217; Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
+      "link": "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492",
+      "date": "2026-12-25T21:17:20.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/werwulfdafoe-1280x787.jpg",
+      "summary": "While the ascendant horror director had more fleshed out fables in The Witch and The Lighthouse, his latest film renders an uncanny and overall filthy era of human misery",
+      "tags": []
+    },
+    {
       "title": "8 New TV Shows to Watch this Weekend on Netflix, HBO and AMC (December 25 – 27)",
       "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27/",
       "date": "2026-12-25T21:00:17.000Z",
       "sourceId": "polygon",
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/dominic-mclaughlin_0.jpg",
       "summary": "In this week's TV column, there's the release of one of the most discussed TV shows of the year, the ending of a Netflix hit, and more.",
+      "tags": []
+    },
+    {
+      "title": "C'est le meilleur jeu Harry Potter disponible à ce jour et il est à moins de 8€ sur PS5, c'est un peu ça la magie de Noël",
+      "link": "https://www.jeuxvideo.com/news/2121647/c-est-le-meilleur-jeu-harry-potter-disponible-a-ce-jour-et-il-est-a-moins-de-8-sur-ps5-c-est-un-peu-ca-la-magie-de-noel.htm",
+      "date": "2026-12-25T20:40:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179811/1798108206-6929-card.jpg",
+      "summary": "À l'occasion de la Super Promo de Janvier, Hogwarts Legacy : L'Héritage de Poudlard s'effondre à 7,49 € sur le PlayStation Store. Une remise historique de 90 % qui transforme le…",
       "tags": []
     },
     {
@@ -154,15 +244,6 @@
       "tags": []
     },
     {
-      "title": "The 7 Best James Bond Games of All Time, Ranked Once and For All",
-      "link": "https://www.polygon.com/best-james-bond-games-ranked/",
-      "date": "2026-12-25T19:31:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a-1920x1080.jpg",
-      "summary": "From an N64 classic to IOI’s 2026 GOTY contender, these are the best James Bond games ever.",
-      "tags": []
-    },
-    {
       "title": "Le premier aperçu de Ganondorf dans le film Zelda déclenche une polémique : pourquoi ces joueurs n'ont rien compris",
       "link": "https://www.jeuxvideo.com/news/2121679/le-premier-apercu-de-ganondorf-dans-le-film-zelda-declenche-une-polemique-pourquoi-ces-joueurs-n-ont-rien-compris.htm",
       "date": "2026-12-25T19:10:08.000Z",
@@ -172,30 +253,12 @@
       "tags": []
     },
     {
-      "title": "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
-      "link": "https://www.polygon.com/toem-2-fourth-region/",
-      "date": "2026-12-25T19:01:20.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg",
-      "summary": "Toem 2 built on the hit original with a jump button and climbing. But a level dedicated to the mechanic had to go.",
-      "tags": []
-    },
-    {
       "title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
       "link": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
       "date": "2026-12-25T18:53:02.000Z",
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2026/12/legoracers.jpg",
       "summary": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses",
-      "tags": []
-    },
-    {
-      "title": "Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming",
-      "link": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/",
-      "date": "2026-12-25T18:30:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kung-fu-hustle.jpg",
-      "summary": "Kung Fu Hustle is leaving Tubi at the end of the month. Revisit Stephen Chow's chaotic kung fu comedy before it disappears.",
       "tags": []
     },
     {
@@ -226,39 +289,12 @@
       "tags": []
     },
     {
-      "title": "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
-      "link": "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/",
-      "date": "2026-12-25T17:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/taissa-turner-yellowjackets.jpg",
-      "summary": "The “Other Ty\" episode is one of the best of Yellowjackets season 4, exploring the cost of ambition in a time of prejudice.",
-      "tags": []
-    },
-    {
       "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
       "link": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
       "date": "2026-12-25T17:00:00.000Z",
       "sourceId": "pcgamer",
       "image": "https://cdn.mos.cms.futurecdn.net/CWy3wfjmUUcTRxCBqj3Ky8-1920-80.jpg",
       "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
-      "tags": []
-    },
-    {
-      "title": "What free games are on Epic Games Store today (Dec. 23)?",
-      "link": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-      "date": "2026-12-25T16:37:38.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg",
-      "summary": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
-      "tags": []
-    },
-    {
-      "title": "Everything We Know About Avengers: Secret Wars",
-      "link": "https://www.polygon.com/avengers-secret-wars-release-date-cast-story/",
-      "date": "2026-12-25T16:30:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25548889/avengers_secret_wars_logo.jpg",
-      "summary": "Marvel Studios' Avengers: Secret Wars arrives in 2027, revealing what's next for the MCU after the events of Avengers: Doomsday.",
       "tags": []
     },
     {
@@ -280,15 +316,6 @@
       "tags": [
         "release"
       ]
-    },
-    {
-      "title": "Gary Larson's 10 Greatest Far Side Comics, Ranked",
-      "link": "https://www.polygon.com/best-far-side-comics-ranked-gary-larson/",
-      "date": "2026-12-25T16:11:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-10-at-11-12-25-am.jpg",
-      "summary": "Gary Larson's comic strip The Far Side was at its greatest when it was really, really funny. That's why is these are his 10 best comics",
-      "tags": []
     },
     {
       "title": "Dans Fable, on pourra multiplier les conquêtes, mais à ses risques et périls",
@@ -579,42 +606,6 @@
       "tags": []
     },
     {
-      "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-      "link": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-      "date": "2026-12-24T22:17:16.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/qprKfUiH7Z4kCRzH9MV8tT-1920-80.jpg",
-      "summary": "What could possibly go wrong?",
-      "tags": []
-    },
-    {
-      "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-      "link": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-      "date": "2026-12-24T22:02:10.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/YSjyPZL7dv2CCF7otEJNSQ-1920-80.jpg",
-      "summary": "That sounds like a challenge.",
-      "tags": []
-    },
-    {
-      "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-      "link": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-      "date": "2026-12-24T21:55:31.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
-      "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 : cet acteur a reçu des menaces parce que son personnage dans le jeu traite mal Lucia. Certains joueurs croient vraiment qu'ils sont en couple avec elle...",
-      "link": "https://www.jeuxvideo.com/news/2121627/gta-6-cet-acteur-a-recu-des-menaces-parce-que-son-personnage-dans-le-jeu-traite-mal-lucia-certains-joueurs-croient-vraiment-qu-ils-sont-en-couple-avec-elle.htm",
-      "date": "2026-12-24T21:20:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179810/1798104867-368-card.jpg",
-      "summary": "L’acteur Mike Forbs, qui incarne Boobie Ike dans GTA 6, a révélé avoir reçu des insultes racistes et des menaces de mort de la part de joueurs. En cause : le comportement…",
-      "tags": []
-    },
-    {
       "title": "The top grossing mobile games of 2026",
       "link": "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026/",
       "date": "2026-12-24T13:02:00.000Z",
@@ -720,15 +711,6 @@
       "sourceId": "gamefile",
       "image": "https://substackcdn.com/image/fetch/$s_!6wWf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F710a2341-199f-4b0d-90c7-453f7d3c8ee5_1741x1056.jpeg",
       "summary": "A similar lawsuit against Microsoft is all but done for, as plaintiff withdraws claim",
-      "tags": []
-    },
-    {
-      "title": "A mobile gaming slump all but cancelled out GTA VI’s giant launch in the U.S., analyst reports",
-      "link": "https://www.gamefile.news/p/a-mobile-gaming-slump-all-but-cancelled",
-      "date": "2026-12-18T22:30:36.000Z",
-      "sourceId": "gamefile",
-      "image": "https://substackcdn.com/image/fetch/$s_!MWwz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fede49b86-6806-4772-870c-52e6ab59d28e_3840x2160.jpeg",
-      "summary": "Also: With a union still objecting to the production, Mega Man gets a new actor",
       "tags": []
     },
     {
