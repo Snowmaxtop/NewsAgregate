@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T14:17:07.804Z",
+  "generatedAt": "2026-12-26T18:56:10.248Z",
   "sourceStatus": {
     "ign": "ok",
-    "gamedev": "ok",
+    "gamedev": "stale",
     "gibiz": "ok",
     "jv": "ok",
     "gameblog": "ok",
@@ -25,7 +25,7 @@
       "kept": 1
     },
     "gamedev": {
-      "status": "ok",
+      "status": "stale",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "items": 50,
       "newest": "2026-12-24T15:34:00.000Z",
@@ -42,29 +42,29 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-26T11:50:07.000Z",
-      "kept": 11
+      "newest": "2026-12-26T17:45:09.000Z",
+      "kept": 10
     },
     "gameblog": {
       "status": "ok",
       "url": "https://www.gameblog.fr/rssmap/rss_all.xml",
       "items": 13,
-      "newest": "2026-12-26T11:00:00.000Z",
+      "newest": "2026-12-26T15:25:24.000Z",
       "kept": 8
     },
     "gamekult": {
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 47,
-      "newest": "2026-12-26T12:05:00.000Z",
-      "kept": 8
+      "newest": "2026-12-26T18:01:00.000Z",
+      "kept": 10
     },
     "kotaku": {
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-25T21:17:20.000Z",
-      "kept": 2
+      "newest": "2026-12-26T18:00:26.000Z",
+      "kept": 5
     },
     "pcgamer": {
       "status": "fail",
@@ -75,7 +75,7 @@
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-26T14:00:17.000Z",
+      "newest": "2026-12-26T18:00:17.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -111,44 +111,206 @@
       "url": "https://howtomarketagame.com/feed/",
       "items": 10,
       "newest": "2026-11-19T14:09:06.000Z",
-      "kept": 2
+      "kept": 1
     }
   },
   "articles": [
     {
-      "title": "When Will Jumanji: Open World Come to Streaming, Blu-ray, and DVD?",
-      "link": "https://www.polygon.com/jumanji-open-world-movie-streaming-release-date-vod-netflix/",
-      "date": "2026-12-26T14:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-cast-of-jumanji-open-world-on-a-train.jpg",
-      "summary": "Here’s when the game will be coming home",
+      "title": "Ultime bafouille - BioWare : l'agonie d'un studio culte et l'abandon d'Electronic Arts",
+      "link": "https://www.gamekult.com/actualite/bioware-l-agonie-d-un-studio-culte-et-l-abandon-d-electronic-arts-3050872834.html",
+      "date": "2026-12-26T18:01:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050872834/bioware-l-agonie-d-un-studio-culte-et-l-abandon-d-electronic-arts-4b8478ae__800_800__438-0-1517-1080.jpg",
+      "summary": "Après dix ans de galères et de démissions aux plus hautes strates de l'entreprise, le mythique studio BioWare a fermé ses portes en 2026. Une mort annoncé, presque attendue, alors…",
       "tags": []
     },
     {
-      "title": "The scene that made them all STOP",
-      "link": "https://www.polygon.com/video/the-scene-that-made-them-all-stop/",
-      "date": "2026-12-26T13:28:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-scene-that-made-them-all-stop.png",
-      "summary": "Which Fire Emblem: Fortune's Weave scene is Jimmie Yamaguchi talking about?",
+      "title": "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A &#8216;Glimpse&#8217; Of Scarlet Witch Fight",
+      "link": "https://kotaku.com/avengers-doomsday-hate-train-continues-after-joe-russo-acknowledges-fans-only-caught-a-glimpse-of-scarlet-witch-fight-2001013674",
+      "date": "2026-12-26T18:00:26.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/scarlet-witch-1280x720.jpg",
+      "summary": "The biggest showdown in the movie happens almost entirely offscreen",
       "tags": []
     },
     {
-      "title": "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score",
-      "link": "https://www.polygon.com/avengers-doomsday-director-low-critic-score-response/",
-      "date": "2026-12-26T13:00:18.000Z",
+      "title": "Heath Ledger’s 132-Minute Medieval Adventure Is Officially Back on Netflix",
+      "link": "https://www.polygon.com/a-knights-tale-heath-ledger-netflix/",
+      "date": "2026-12-26T18:00:17.000Z",
       "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steve-rogers-holding-mjolnir-in-avengers-doomsday.avif",
-      "summary": "Joe and Anthony Russo returned to the MCU with 'Avengers: Doomsday'. And they're not worried about the film's low RT score.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21768128/sphe_knights_tale_2001_Full_Image_GalleryBackground_en_US_1484000598764._RI_.jpg",
+      "summary": "Now back on Netflix, Heath Ledger’s A Knight’s Tale remains an irresistible blend of medieval adventure, romance, comedy, and classic rock.",
       "tags": []
     },
     {
-      "title": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
-      "link": "https://www.polygon.com/veera-visai-games-interview/",
-      "date": "2026-12-26T13:00:18.000Z",
+      "title": "Acheter des jeux en soldes sur Steam, c'est la pire idée que vous pouvez avoir",
+      "link": "https://www.jeuxvideo.com/news/2121366/acheter-des-jeux-en-soldes-sur-steam-c-est-la-pire-idee-que-vous-pouvez-avoir.htm",
+      "date": "2026-12-26T17:45:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179794/1797937872-9519-card.jpeg",
+      "summary": "Les soldes d'hiver sur Steam sont là, et avec elles l'occasion de faire le plein de jeux à prix cassé. Mais est-ce vraiment une bonne idée et, surtout, allez-vous finir par les…",
+      "tags": []
+    },
+    {
+      "title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: &#8216;We Will Pursue Further Legal Action&#8217;",
+      "link": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+      "date": "2026-12-26T17:00:56.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/danganleaks-1280x858.jpg",
+      "summary": "Footage of the upcoming Danganronpa began circulating online a month ahead of the game's release, threatening to spoil the high-stakes thriller for fans",
+      "tags": []
+    },
+    {
+      "title": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
+      "link": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/",
+      "date": "2026-12-26T17:00:17.000Z",
       "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-child-and-adult.jpg",
-      "summary": "Visai Games reveals how its latest game, the perspective-shifting Veera, was born from a love of Captain Toad and Indian history.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif",
+      "summary": "Christmas was a great time for movie theaters. And 'Avengers: Doomsday' led the holiday box office charge.",
+      "tags": []
+    },
+    {
+      "title": "8 Must-Play JRPGs For People With Real-Life Schedules",
+      "link": "https://www.polygon.com/low-commitment-jrpgs/",
+      "date": "2026-12-26T16:41:42.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/chained-echoes-key-art-cropped.png",
+      "summary": "Busy schedule, long JRPG backlog? These eight games fit short sessions with chapter breaks, adjustable battles, and easy saves.",
+      "tags": []
+    },
+    {
+      "title": "Game and watch - Un film Sekiro est sorti au Japon, mais c'était en fait la série d'animation compactée : FromSoftware s'excuse",
+      "link": "https://www.gamekult.com/actualite/un-film-sekiro-est-sorti-au-japon-mais-c-etait-en-fait-la-serie-d-animation-compactee-fromsoftware-s-excuse-3050873647.html",
+      "date": "2026-12-26T16:39:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873647/un-film-sekiro-est-sorti-au-japon-mais-c-etait-en-fait-la-serie-d-animation-compactee-fromsoftware-s-excuse-57b6d547__800_800__482-44-1479-1041.jpg",
+      "summary": "Voilà une bizarrerie inhabituelle (c'est le propre d'une bizarrerie, après tout) : au Japon, le 4 septembre dernier, un film d'animation Sekiro : No Defeat est sorti au cinéma…",
+      "tags": []
+    },
+    {
+      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+      "link": "https://www.polygon.com/007-first-light-development-overhaul/",
+      "date": "2026-12-26T16:36:33.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/007-first-light-cast-cameos-patrick-gibson.jpg",
+      "summary": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before launch, the studio told Polygon in an interview.",
+      "tags": []
+    },
+    {
+      "title": "Le créateur de Zelda déteste cet épisode de Zelda pour une raison surprenante",
+      "link": "https://www.jeuxvideo.com/news/2121304/le-createur-de-zelda-deteste-cet-episode-de-zelda-pour-une-raison-surprenante.htm",
+      "date": "2026-12-26T16:15:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179787/1797867877-5163-card.jpg",
+      "summary": "Shigeru Miyamoto a beau être le papa de la saga The Legend of Zelda, il a ses préférences parmi les « enfants » qui ont émergé à travers les décennies. Parmi tous les opus sortis…",
+      "tags": []
+    },
+    {
+      "title": "Roblox Pays $75 Million To Settle &#8216;Pixel Predator&#8217; Lawsuit As The Backlash Over Child Safety Intensifies",
+      "link": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
+      "date": "2026-12-26T16:01:32.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/pixel-friends.jpg",
+      "summary": "Roblox's CEO recently told the FTC to stop trying to push kids off its platform",
+      "tags": []
+    },
+    {
+      "title": "7 Marvel Universes That Could Make ‘Avengers: Secret Wars’ the MCU’s Wildest Movie Yet",
+      "link": "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/",
+      "date": "2026-12-26T16:00:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/secret-wars-alex-ross.jpg",
+      "summary": "From Marvel Zombies to Marvel 2099, these seven alternate universes could become Battleworld domains in Avengers: Secret Wars.",
+      "tags": []
+    },
+    {
+      "title": "Festival volant d'hiver Disney Dreamlight Valley 2026 : comment réparer le kiosque floral dans le jardin de Minnie à Toonville ?",
+      "link": "https://www.jeuxvideo.com/news/2121615/festival-volant-d-hiver-disney-dreamlight-valley-2026-comment-reparer-le-kiosque-floral-dans-le-jardin-de-minnie-a-toonville.htm",
+      "date": "2026-12-26T16:00:11.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179804/1798044206-6330-card.jpg",
+      "summary": "Dans le cadre du Festival volant d'hiver de Disney Dreamlight Valley, la zone secrète de Toonville propose plusieurs petits défis pour embellir les lieux et récupérer des kits de…",
+      "tags": []
+    },
+    {
+      "title": "Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?",
+      "link": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
+      "date": "2026-12-26T15:51:41.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
+      "summary": "Doom's Christmas list sure does feature a lot of characters who didn't appear in Avengers: Doomsday",
+      "tags": []
+    },
+    {
+      "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
+      "link": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
+      "date": "2026-12-26T15:30:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25505194/cerulean_coast_elden_ring_24.jpg",
+      "summary": "A new Elden Ring release takes as closer look at FromSoftware's world design and how the RPG developer pulled off its amazing open world",
+      "tags": []
+    },
+    {
+      "title": "2026’s Weirdest Little Guys in Video Games, Ranked",
+      "link": "https://www.polygon.com/best-video-game-weirdos-2026/",
+      "date": "2026-12-26T15:30:17.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/biddy-blas.avif",
+      "summary": "From scholarly body-snatchers to killer clowns, games turned out a bumper crop of eccentric characters this year",
+      "tags": []
+    },
+    {
+      "title": "Epic Games Store : le onzième jeu gratuit de Noël a leaké, et il est extrêmement apprécié",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeu-gratuit-noel-2026-11-729240?utm_source=RSS",
+      "date": "2026-12-26T15:25:24.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/646850_676678ab37a4e.jpg",
+      "summary": "Pour le dixième jour consécutif, l’Epic Games Store propose cet après-midi de récupérer un nouveau cadeau. Voici quel sera le onzième jeu gratuit de Noël.",
+      "tags": []
+    },
+    {
+      "title": "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)",
+      "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/",
+      "date": "2026-12-26T15:20:33.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steam-warhammer-space-marine.jpg",
+      "summary": "Check out the free games you can try out this week across all digital platforms.",
+      "tags": []
+    },
+    {
+      "title": "Final Fantasy 7 Revelation&#8217;s Director Waxes Nostalgic About Working On Final Fantasy 13: &#8216;I Look At It And Think How Good The Real-Time Visuals Are&#8217;",
+      "link": "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006",
+      "date": "2026-12-26T15:19:01.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2021/06/b37aab25d1904a9112059350a592dac6-1280x720.jpg",
+      "summary": "Naoki Hamaguchi talks about how things have changed since the PS3 era",
+      "tags": []
+    },
+    {
+      "title": "Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends",
+      "link": "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/",
+      "date": "2026-12-26T15:18:54.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
+      "summary": "While AI has become a common tool in entertainment, consumers are starting to reject it.",
+      "tags": []
+    },
+    {
+      "title": "Malgré GTA 6 et Ocarina of Time, 2026 n'est pas un si grand cru du jeu vidéo",
+      "link": "https://www.jeuxvideo.com/news/2121700/malgre-gta-6-et-ocarina-of-time-2026-n-est-pas-un-si-grand-cru-du-jeu-video.htm",
+      "date": "2026-12-26T15:00:12.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179812/1798124895-7722-card.jpeg",
+      "summary": "Un raz-de-marée nommé GTA 6, le retour mythique d'Ocarina of Time et des records d'audience historiques : sur le papier, 2026 a tout de l'année parfaite. Pourtant, en observant la…",
+      "tags": []
+    },
+    {
+      "title": "Le créateur de Megabonk est en réalité une star de YouTube, faisant du jeu une expérience sociale",
+      "link": "https://www.gamekult.com/actualite/le-createur-de-megabonk-est-en-realite-une-star-de-youtube-faisant-du-jeu-une-experience-sociale-3050873634.html",
+      "date": "2026-12-26T14:33:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873634/le-createur-de-megabonk-est-en-realite-une-star-de-youtube-faisant-du-jeu-une-experience-sociale-43d0373c__800_800__206-205-769-768.jpg",
+      "summary": "Megabonk pouvait déjà se targuer d'être l'un des plus gros succès de l'année 2025 : une véritable surprise pour un titre sorti de nulle part, réalisé par un seul développeur du…",
       "tags": []
     },
     {
@@ -167,15 +329,6 @@
       "sourceId": "gamekult",
       "image": "https://cdn.gamekult.com/optim/images/news/30/3050873633/en-cas-d-echec-de-subnautica-2-unknown-worlds-avait-un-plan-b-be6aa38d__800_800__315-0-991-675.jpg",
       "summary": "Unknown Worlds a prévu quelques bouteilles d'oxygène en cas d'asphyxie de Subnautica 2 qui, bien heureusement, nage avec brio dans l'océan vidéoludique. Toujours en accès…",
-      "tags": []
-    },
-    {
-      "title": "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
-      "link": "https://www.polygon.com/doctor-who-satan-pit-beast-james-strong-interview/",
-      "date": "2026-12-26T12:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/doctor-who-ood.jpg",
-      "summary": "The director behind the most terrifying episodes in sci-fi history explains the evil behind its most diabolical enemy.",
       "tags": []
     },
     {
@@ -215,15 +368,6 @@
       "tags": []
     },
     {
-      "title": "10 Classic Books That Are Page-Turners From Start to Finish",
-      "link": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
-      "date": "2026-12-26T10:57:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pageturner-classic-covers.jpg",
-      "summary": "Classic books like Rebecca by Daphne du Maurier and The Hobbit by J.R.R Tolkien are still page-turners from start to finish.",
-      "tags": []
-    },
-    {
       "title": "Près de 100 compositeurs de jeux vidéo ont choisi leurs BO préférées de 2026",
       "link": "https://www.gamekult.com/actualite/pres-de-100-compositeurs-de-jeux-video-ont-choisi-leurs-bo-preferees-de-2026-3050873616.html",
       "date": "2026-12-26T10:03:00.000Z",
@@ -257,24 +401,6 @@
       "sourceId": "gameblog",
       "image": "https://cdn-uploads.gameblog.fr/img/story/727060_6aff1a774c1c2.jpg",
       "summary": "Entre deux nouveautés, l’industrie du jeu vidéo continue de réinventer son passé avec de nombreux remakes et remasters. Voici les 10 qu’il ne fallait pas manquer en 2026.",
-      "tags": []
-    },
-    {
-      "title": "Brandon Sanderson’s 10 Best Books, Ranked",
-      "link": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/",
-      "date": "2026-12-26T09:05:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/way-of-kings-clean-cover.jpeg",
-      "summary": "From sprawling Cosmere epics to high-flying young adult sci-fi, here are the highest-rated Brandon Sanderson novels according to Goodreads readers.",
-      "tags": []
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
-      "link": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
-      "date": "2026-12-26T09:00:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thor-odinforce.jpeg",
-      "summary": "Who is Rune King Thor? Marvel Comics’ most powerful version of Thor could offer clues to his future in Avengers: Secret Wars.",
       "tags": []
     },
     {
@@ -359,24 +485,6 @@
       "tags": []
     },
     {
-      "title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
-      "link": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
-      "date": "2026-12-26T01:35:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22523903/FA4.jpeg",
-      "summary": "Watch Bruce Willis and Milla Jovovich in The Fifth Element free on Tubi before the 1997 sci-fi adventure leaves.",
-      "tags": []
-    },
-    {
-      "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
-      "link": "https://www.polygon.com/low-commitment-open-world-rpgs/",
-      "date": "2026-12-26T01:01:17.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png",
-      "summary": "Busy schedule with no time to game? These eight open-world RPGs fit into short sessions, one quest or shrine at a time.",
-      "tags": []
-    },
-    {
       "title": "Star Wars KOTOR a mal vieilli : le remake va tout changer",
       "link": "https://www.jeuxvideo.com/news/2121628/star-wars-kotor-a-mal-vieilli-le-remake-va-tout-changer.htm",
       "date": "2026-12-25T21:20:09.000Z",
@@ -413,80 +521,6 @@
       "tags": []
     },
     {
-      "title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
-      "link": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
-      "date": "2026-12-25T18:53:02.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/legoracers.jpg",
-      "summary": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses",
-      "tags": []
-    },
-    {
-      "title": "Dune 3 : ce jeu vidéo de SF est la solution parfaite pour poursuivre l'aventure sur Arrakis",
-      "link": "https://www.jeuxvideo.com/news/2121623/dune-3-ce-jeu-video-de-sf-est-la-solution-parfaite-pour-poursuivre-l-aventure-sur-arrakis.htm",
-      "date": "2026-12-25T17:45:06.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179810/1798099807-5304-card.jpg",
-      "summary": "Dune : Troisième partie vient de sortir, juste en face d'Avengers : Doomsday, et conclut en beauté la trilogie de Denis Villeneuve. Pour tous ceux désireux de rester sur Arrakis…",
-      "tags": []
-    },
-    {
-      "title": "Et si la manette de demain appuyait sur le bouton à votre place ? Sur PS5, ça pourrait devenir le cas !",
-      "link": "https://www.jeuxvideo.com/news/2121574/et-si-la-manette-de-demain-appuyait-sur-le-bouton-a-votre-place-sur-ps5-ca-pourrait-devenir-le-cas.htm",
-      "date": "2026-12-25T16:15:12.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179804/1798043732-4482-card.jpg",
-      "summary": "Après les vibrations haptiques et les gâchettes adaptatives, Sony réfléchit à une nouvelle manière de révolutionner nos manettes de jeu vidéo. Mais cette fois-ci, le constructeur…",
-      "tags": []
-    },
-    {
-      "title": "Toutes les fins de The Witcher 3 seront intégrées dans The Witcher 4 et ça pourrait avoir des conséquences particulières pour les joueurs",
-      "link": "https://www.jeuxvideo.com/news/2121481/toutes-les-fins-de-the-witcher-3-seront-integrees-dans-the-witcher-4-et-ca-pourrait-avoir-des-consequences-particulieres-pour-les-joueurs.htm",
-      "date": "2026-12-25T16:15:12.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179804/1798041462-5685-card.jpg",
-      "summary": "Plus de dix ans après la sortie de The Witcher 3 : Wild Hunt, certaines décisions prises par les joueurs pourraient bien refaire surface. CD Projekt RED semble avoir trouvé une…",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "Dans Fable, on pourra multiplier les conquêtes, mais à ses risques et périls",
-      "link": "https://www.gamekult.com/actualite/dans-fable-on-pourra-multiplier-les-conquetes-mais-a-ses-risques-et-perils-3050873653.html",
-      "date": "2026-12-25T16:06:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873653/dans-fable-on-pourra-multiplier-les-conquetes-mais-a-ses-risques-et-perils-e95d53c6__800_800__242-0-1063-821.jpg",
-      "summary": "Les Fable ont toujours été des aventures très permissives et le reboot de Playground Games ne dérogera pas à la règle : vous pourrez faire ce que bon vous semble, même si ce \"bon…",
-      "tags": []
-    },
-    {
-      "title": "Festival volant d'hiver Disney Dreamlight Valley 2026 : comment résoudre l'énigme de la porte aux chiffres de Toonville ?",
-      "link": "https://www.jeuxvideo.com/news/2121606/festival-volant-d-hiver-disney-dreamlight-valley-2026-comment-resoudre-l-enigme-de-la-porte-aux-chiffres-de-toonville.htm",
-      "date": "2026-12-25T16:00:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179804/1798043366-7080-card.jpg",
-      "summary": "Dans le cadre du Festival volant d'hiver de Disney Dreamlight Valley, la zone de Toonville renferme plusieurs énigmes permettant de récupérer de précieux kits de décorations…",
-      "tags": []
-    },
-    {
-      "title": "Epic Games Store : le jeu gratuit de Noël a leaké, c'est une pépite notée 4,5/5",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeux-gratuits-noel-2026-10-729237?utm_source=RSS",
-      "date": "2026-12-25T15:12:37.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/510414_659153d464db9.jpg",
-      "summary": "Quel sera le jeu gratuit Epic Games Store de Noël ? C’était la question qui brûlait les lèvres des inconditionnels du calendrier de l’Avent de la boutique et on a désormais une…",
-      "tags": []
-    },
-    {
-      "title": "Cet objet collector de Clair Obscur Expedition 33 peut vous spoiler, mais il est surtout ultra rare",
-      "link": "https://www.jeuxvideo.com/news/2121477/cet-objet-collector-de-clair-obscur-expedition-33-peut-vous-spoiler-mais-il-est-surtout-ultra-rare.htm",
-      "date": "2026-12-25T15:00:10.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179802/1798022195-9571-card.jpg",
-      "summary": "Clair Obscur continue de faire parler de lui avec l'annonce d'un produit dérivé bien particulier qui parlera aux fans de la licence. Mais, spoiler alert : rien qu'à sa vision…",
-      "tags": []
-    },
-    {
       "title": "Peace on Earth: Naughty Dog vs. Naughty Cat dispute heads toward resolution",
       "link": "https://www.gamefile.news/p/naughty-dog-vs-cat-settlement",
       "date": "2026-12-23T18:50:29.000Z",
@@ -520,15 +554,6 @@
       "sourceId": "htmag",
       "image": "https://howtomarketagame.com/wp-content/uploads/2026/11/smp-art-trailer.webp",
       "summary": "Tool #1: The Steam approval queue will take a month? Be warned, if you want to launch a Steam Page, launch a demo, or release a game, it is going to take at least a month (for…",
-      "tags": []
-    },
-    {
-      "title": "How Clone-Proof Is Your Game? 4 Signs to Check",
-      "link": "https://howtomarketagame.com/2026/11/11/how-clone-proof-is-your-game-4-signs-to-check/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=how-clone-proof-is-your-game-4-signs-to-check",
-      "date": "2026-11-11T17:25:12.000Z",
-      "sourceId": "htmag",
-      "image": "https://howtomarketagame.com/wp-content/uploads/2026/11/Screenshot-2026-11-11-at-10.07.09-AM-1024x673.png",
-      "summary": "In my last blog post I explained how I think most developers don’t need to worry as much about AI cloning. For the most part the first game to release a demo will smother out the…",
       "tags": []
     }
   ]
