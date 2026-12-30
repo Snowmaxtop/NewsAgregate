@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:05:51.495Z",
+  "generatedAt": "2026-12-30T22:25:42.064Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -22,14 +22,14 @@
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
       "newest": "2026-12-30T14:56:40.000Z",
-      "kept": 7
+      "kept": 4
     },
     "gamedev": {
       "status": "ok",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "items": 50,
       "newest": "2026-12-29T20:51:23.000Z",
-      "kept": 1
+      "kept": 0
     },
     "gibiz": {
       "status": "stale",
@@ -42,8 +42,8 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-30T16:43:42.000Z",
-      "kept": 19
+      "newest": "2026-12-30T20:40:11.000Z",
+      "kept": 17
     },
     "gameblog": {
       "status": "ok",
@@ -63,7 +63,7 @@
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-30T18:00:07.000Z",
+      "newest": "2026-12-30T22:04:28.000Z",
       "kept": 14
     },
     "pcgamer": {
@@ -71,13 +71,13 @@
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
       "newest": "2026-12-30T16:19:33.000Z",
-      "kept": 10
+      "kept": 8
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-30T17:59:12.000Z",
+      "newest": "2026-12-30T21:18:35.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -85,7 +85,7 @@
       "url": "https://www.gamefile.news/feed",
       "items": 20,
       "newest": "2026-12-30T17:12:57.000Z",
-      "kept": 2
+      "kept": 1
     },
     "pgbiz": {
       "status": "ok",
@@ -118,6 +118,123 @@
   },
   "articles": [
     {
+      "title": "PS Plus Free Monthly Games For January 2027 Include A Standalone Version Of Ghost Of Yōtei&#8217;s Excellent Multiplayer Mode",
+      "link": "https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yoteis-excellent-multiplayer-mode-2001014938",
+      "date": "2026-12-30T22:04:28.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/free-online-mode-1280x720.jpg",
+      "summary": "Ghost of Yōtei Legends is worth paying for but PS Plus members won't have to",
+      "tags": []
+    },
+    {
+      "title": "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026",
+      "link": "https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821",
+      "date": "2026-12-30T21:30:42.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/Dead-games-2026-YEAR-final-1280x720.jpg",
+      "summary": "From Anthem to Power Rangers , releases big and small bit the dust this year",
+      "tags": []
+    },
+    {
+      "title": "Queen&#8217;s Domain 2 Isn&#8217;t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe",
+      "link": "https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916",
+      "date": "2026-12-30T21:21:47.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/queens-domain-1280x720.jpg",
+      "summary": "Eating well",
+      "tags": []
+    },
+    {
+      "title": "Inside the Great Deku Tree dungeon walkthrough in Ocarina of Time",
+      "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-great-deku-tree-walkthrough-fairy-slingshot/",
+      "date": "2026-12-30T21:18:35.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/deku-tree_oot.jpg",
+      "summary": "The Great Deku Tree is the first dungeon in The Legend of Zelda: Ocarina of Time. Here's how to complete it and defeat Gohma.",
+      "tags": []
+    },
+    {
+      "title": "Elle ne permettra pas de créer The Witcher 5. Le boss de The Witcher 4 et Cyberpunk 2 répond à la polémique sur l'IA",
+      "link": "https://www.jeuxvideo.com/news/2121697/elle-ne-permettra-pas-de-creer-the-witcher-5-le-boss-de-the-witcher-4-et-cyberpunk-2-repond-a-la-polemique-sur-l-ia.htm",
+      "date": "2026-12-30T20:40:11.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179812/1798121929-5413-card.jpg",
+      "summary": "L’avènement de l’intelligence artificielle impacte déjà durablement l'industrie du jeu vidéo et ce n'est que le début. Nul ne peut ignorer les avancées technologiques dans ce…",
+      "tags": []
+    },
+    {
+      "title": "Scientology &#8216;Speedrunner&#8217; Charged With Hate Crime Over Social Media Stunt",
+      "link": "https://kotaku.com/scientology-speedrunner-charged-with-hate-crime-over-social-media-stunt-2001014534",
+      "date": "2026-12-30T20:32:18.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/04/scientology-speedrun.jpg",
+      "summary": "Influencer Derrek 'Whitewallsstuntz' Miranda is the largest name to be charged over the TikTok challenge from April, facing charges of battery, vandalism, and hate crimes against…",
+      "tags": []
+    },
+    {
+      "title": "TotalBiscuit’s Widow Condems Twitch&#8217;s &#8216;Ghoulish&#8217; New Lootbox-Style Emotes Based On Her Deceased Husband&#8217;s Likeness [Update]",
+      "link": "https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840",
+      "date": "2026-12-30T19:49:10.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1280x720.jpg",
+      "summary": "The new versions of TotalBiscuit's LUL emote remodel the deceased content creator as an anime catgirl and a rolling egg",
+      "tags": []
+    },
+    {
+      "title": "Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming",
+      "link": "https://www.polygon.com/the-martian-matt-damon-leaving-tubi-january-2027/",
+      "date": "2026-12-30T19:49:05.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-martian-matt-damon.jpg",
+      "summary": "Matt Damon's The Martian is about to leave Tubi, giving you one last chance to stream Ridley Scott's space survival hit for free.",
+      "tags": []
+    },
+    {
+      "title": "Marvel's Ghost Rider Reboot Officially Casts Its Villain",
+      "link": "https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/",
+      "date": "2026-12-30T19:25:29.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/heated-rivalry-2-copy.jpg",
+      "summary": "Marvel's Ghost Rider reboot with Ryan Gosling confirms Heated Rivalry star in villain role after months of rumors",
+      "tags": []
+    },
+    {
+      "title": "7 jeux pour 48€ : sur Switch 2, cette collection culte à -40% est la meilleure façon de patienter avant ce RPG majeur de 2027",
+      "link": "https://www.jeuxvideo.com/news/2121994/7-jeux-pour-48-sur-switch-2-cette-collection-culte-a-40-est-la-meilleure-facon-de-patienter-avant-ce-rpg-majeur-de-2027.htm",
+      "date": "2026-12-30T19:10:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179856/1798555036-296-card.jpg",
+      "summary": "Affichée à 47,99 € au lieu de 79,99 € sur le Nintendo eShop jusqu'au 31 décembre 2026, Kingdom Hearts Collection [I～III] rassemble l'intégralité de l'arc narratif de la saga en…",
+      "tags": []
+    },
+    {
+      "title": "Every Delisted Game in 2026",
+      "link": "https://www.polygon.com/all-delisted-games-2026/",
+      "date": "2026-12-30T19:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/too-human-cover-art-cropped.jpg",
+      "summary": "It's never easy to say goodbye to games we never got to play, but like most years, 2026 has required many players to do precisely that.",
+      "tags": []
+    },
+    {
+      "title": "Werwulf's physical transformation is NOT CG",
+      "link": "https://www.polygon.com/video/werwulf-s-physical-transformation-is-not-cg/",
+      "date": "2026-12-30T18:34:24.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-link-between-werwulf-and-nosferatu-c306ee7c6ba5b05624f0c06e3c83f5bc.png",
+      "summary": "It's all Aaron Taylor-Johnson.",
+      "tags": []
+    },
+    {
+      "title": "The 'Pokémon' Card Valentine's Day Situation Is Totally Out Of Control",
+      "link": "https://www.polygon.com/pokemon-valentines-day-tcg-price-release-mew-card-real-fake-holofoil/",
+      "date": "2026-12-30T18:07:48.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/sylveon.jpg",
+      "summary": "Pokémon TCG fans want a Mew card that doesn't exist in the Valentine's Day Box that releases in January 2027",
+      "tags": []
+    },
+    {
       "title": "Naruto Mobile devient Naruto : Ninja Duel et prend date chez nous",
       "link": "https://www.gamekult.com/actualite/naruto-mobile-devient-naruto-ninja-duel-et-prend-date-chez-nous-3050873698.html",
       "date": "2026-12-30T18:01:00.000Z",
@@ -142,6 +259,15 @@
       "sourceId": "polygon",
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-poster.jpg",
       "summary": "Marvel Studios is developing a lore database to help its writers keep track of the sprawling MCU.",
+      "tags": []
+    },
+    {
+      "title": "Relancer le marché du jeu d'occasion avec du démat : le pari ambitieux de la plateforme française Arcane Powered",
+      "link": "https://www.jeuxvideo.com/news/2121789/relancer-le-marche-du-jeu-d-occasion-avec-du-demat-le-pari-ambitieux-de-la-plateforme-francaise-arcane-powered.htm",
+      "date": "2026-12-30T17:45:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179856/1798556557-3544-card.png",
+      "summary": "Fini les jeux dématérialisés qui prennent la poussière dans votre bibliothèque ? La plateforme française Arcane Powered tente un pari audacieux : ressusciter le marché de…",
       "tags": []
     },
     {
@@ -190,15 +316,6 @@
       "tags": []
     },
     {
-      "title": "‘Coyote vs. ACME’ Proved Warner Bros. Was Wrong About Looney Tunes",
-      "link": "https://www.polygon.com/coyote-vs-acme-looney-tunes-eric-bauza-legacy/",
-      "date": "2026-12-30T17:00:22.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/coyote-vs-acme-bugs-bunny.jpg",
-      "summary": "Coyote vs. ACME proved audiences still love Looney Tunes. Warner Bros. should build on the late Eric Bauza’s extraordinary legacy.",
-      "tags": []
-    },
-    {
       "title": "Rebekah Valentine&#8217;s Top 10 Games Of 2026",
       "link": "https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512",
       "date": "2026-12-30T17:00:17.000Z",
@@ -208,16 +325,7 @@
       "tags": []
     },
     {
-      "title": "PC Gamers Have 24 Hours To Get A Peerless Soulslike For Free",
-      "link": "https://www.polygon.com/epic-games-store-free-dec-30-another-crabs-treasure-peak-soulslike/",
-      "date": "2026-12-30T16:58:02.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/another-crab-s-treasure-fight.jpg",
-      "summary": "The developers behind hit Steam game Peak have another underappreciated gem that will appeal to Elden Ring fans. Plus, it's free.",
-      "tags": []
-    },
-    {
-      "title": "PS Plus : voici les 4 jeux gratuits janvier 2027, il y a du lourd !",
+      "title": "PS Plus : voici les 4 jeux gratuits de janvier 2027, il y a du lourd !",
       "link": "https://www.gameblog.fr/jeu-video/ed/news/ps-plus-jeux-gratuits-janvier-2027-729396?utm_source=RSS",
       "date": "2026-12-30T16:45:28.000Z",
       "sourceId": "gameblog",
@@ -343,24 +451,6 @@
       "tags": []
     },
     {
-      "title": "Marvel Officially Gives Fans a Reason to Revisit Avengers: Doomsday in Theaters",
-      "link": "https://www.polygon.com/avengers-doomsday-directors-commentary-russos-marvel-mcu/",
-      "date": "2026-12-30T16:00:42.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-gambit.jpg",
-      "summary": "Avengers: Doomsday now has a director’s commentary in theaters, giving Marvel fans a reason for repeat viewings",
-      "tags": []
-    },
-    {
-      "title": "10 Anime Shows and Movies of 2026, Ranked",
-      "link": "https://www.polygon.com/best-anime-2026-ranked/",
-      "date": "2026-12-30T16:00:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fool-night-7.jpg",
-      "summary": "The best anime of 2026, ranked, including Jujutsu Kaisen, Cyberpunk: Edgerunners 2, Witch Hat Atelier, and more.",
-      "tags": []
-    },
-    {
       "title": "Poissons festifs Disney Dreamlight Valley : où pêcher les différents poissons de Noël ?",
       "link": "https://www.jeuxvideo.com/news/2122006/poissons-festifs-disney-dreamlight-valley-ou-pecher-les-differents-poissons-de-noel.htm",
       "date": "2026-12-30T16:00:10.000Z",
@@ -376,15 +466,6 @@
       "sourceId": "pcgamer",
       "image": "https://cdn.mos.cms.futurecdn.net/6frSp3frg4t6zCS6t3e3aA-1920-80.jpg",
       "summary": "The 2025 'MMO massacre' is still being felt.",
-      "tags": []
-    },
-    {
-      "title": "Hugh Jackman and Christian Bale’s Sci-Fi Thriller Is a Rare Movie That’s Better Than the Book",
-      "link": "https://www.polygon.com/christopher-nolan-the-prestige-stream-on-hulu-disney-plus-december-2026/",
-      "date": "2026-12-30T15:38:56.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/mcdpres_ec030-1.jpg",
-      "summary": "Christopher Nolan’s The Prestige, starring Hugh Jackman and Christian Bale, improves upon Christopher Priest’s sci-fi novel. It's now on Hulu.",
       "tags": []
     },
     {
@@ -415,21 +496,12 @@
       "tags": []
     },
     {
-      "title": "GTA 6 Dataminers Claim To Have Found A Currently Unused Setting To Reduce The Vignette",
+      "title": "GTA 6 Dataminers Claim To Have Discovered An Unused Setting That Addresses One Of The Game&#8217;s Most Debated Features",
       "link": "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820",
       "date": "2026-12-30T15:31:07.000Z",
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg",
       "summary": "Players might soon have an option to reduce that dark area at the top of the screen",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 Quietly Makes One of Most Controversial Features Worse, Fans Say",
-      "link": "https://www.polygon.com/grand-theft-auto-6-gta-6-relationship-meter-controversy/",
-      "date": "2026-12-30T15:20:35.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg",
-      "summary": "According to GTA 6 dataminers, it has become harder to maintain the max relationship status between Lucia and Jason.",
       "tags": []
     },
     {
@@ -709,51 +781,6 @@
       ]
     },
     {
-      "title": "Le grand mystère du Glinding Man de GTA 6 !",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2121758/le-grand-mystere-du-glinding-man-de-gta-6.htm",
-      "date": "2026-12-30T09:09:03.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179845/1798450611-7986-card.jpg",
-      "summary": "Les légendes urbaines et les secrets bien cachés font le sel de l'exploration dans le jeu vidéo en monde ouvert GTA 6.",
-      "tags": []
-    },
-    {
-      "title": "MODE EXPERT : Les ouvertures de coffres lors de braquages dans GTA 6 !",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2121757/mode-expert-les-ouvertures-de-coffres-lors-de-braquages-dans-gta-6.htm",
-      "date": "2026-12-30T09:08:29.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179845/1798450631-4847-card.jpg",
-      "summary": "Dans le jeu vidéo GTA 6, forcer un coffre-fort en plein braquage reste un grand classique qui fascine toujours autant les joueurs.",
-      "tags": []
-    },
-    {
-      "title": "SORS SI le cadeau est pire qu'un abonnement à Amazon Luna !",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2121756/sors-si-le-cadeau-est-pire-qu-un-abonnement-a-amazon-luna.htm",
-      "date": "2026-12-30T09:07:34.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179845/1798450599-9672-card.jpg",
-      "summary": "À Noël, offrir un abonnement comme Amazon Luna aux passionnés de jeu vidéo déclenche souvent des débats très drôles autour du sapin.",
-      "tags": []
-    },
-    {
-      "title": "La radio de métal de GTA 6 est pas ouf non ?",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2121755/la-radio-de-metal-de-gta-6-est-pas-ouf-non.htm",
-      "date": "2026-12-30T09:06:18.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179845/1798450585-585-card.jpg",
-      "summary": "Dans le jeu vidéo GTA 6, les stations de radio jouent un rôle énorme pour donner une vraie identité à chaque virée.",
-      "tags": []
-    },
-    {
-      "title": "JUDAS a l'air très prometteur !",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2121754/judas-a-l-air-tres-prometteur.htm",
-      "date": "2026-12-30T09:05:46.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179845/1798450572-9744-card.jpg",
-      "summary": "Les fans de récits de science-fiction surveillent de très près le jeu vidéo Judas, imaginé par le créateur du célèbre BioShock.",
-      "tags": []
-    },
-    {
       "title": "PlayStation donne l'un des pires conseils aux nouveaux joueurs PS5, voici pourquoi vous ne devez pas l'écouter",
       "link": "https://www.gameblog.fr/jeu-video/ed/news/playstation-ps5-boite-conseil-729383?utm_source=RSS",
       "date": "2026-12-30T09:03:34.000Z",
@@ -841,107 +868,6 @@
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2026/12/borg-1280x720.jpg",
       "summary": "Alexandr Wang says his comments were taken out of context",
-      "tags": []
-    },
-    {
-      "title": "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video",
-      "link": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
-      "date": "2026-12-29T22:00:32.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/Screenshot-of-Any-Austins-Trying-to-Commute-Using-GTA6s-Bus-System-video-1280x720.jpg",
-      "summary": "The detail-oriented content creator has upset fans after stating that his GTA 6 app was Claude-coded in a comment on YouTube",
-      "tags": []
-    },
-    {
-      "title": "Kenneth Shepard’s Top 10 Games Of 2026",
-      "link": "https://kotaku.com/best-games-2026-saros-pokemon-pokopia-gta-6-2001014557",
-      "date": "2026-12-29T21:31:52.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/sarostopimage-1280x720.jpg",
-      "summary": "Does the movie theater app on my phone count as a game?",
-      "tags": []
-    },
-    {
-      "title": "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software",
-      "link": "https://kotaku.com/gamecube-emulator-devs-criticized-for-suddenly-relying-on-ai-to-code-23-year-old-software-2001014491",
-      "date": "2026-12-29T21:11:00.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/Dolphins-from-official-Dolphin-Emulator-video-1280x720.jpg",
-      "summary": "The devs behind the Dolphin emulator responded to the controversy by explaining that their GenAI policy on GitHub 'is not perfect'",
-      "tags": []
-    },
-    {
-      "title": "The five major events that shaped the game industry in 2026",
-      "link": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
-      "date": "2026-12-29T20:51:23.000Z",
-      "sourceId": "gamedev",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt72448ea6e57b30e6/6b33e840d9083a1333ed7922/2026events.png?width=720&quality=80&disable=upscale",
-      "summary": "2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video…",
-      "tags": []
-    },
-    {
-      "title": "Avengers: Doomsday Is Getting A Commentary Track From The Men Whose Every Word Has Made Fans Angrier About The Movie",
-      "link": "https://kotaku.com/avengers-doomsday-joe-anthony-russo-directors-commentary-track-2001014542",
-      "date": "2026-12-29T20:44:15.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/doomsday-1-1.jpg",
-      "summary": "'You like that?' 'Not really'",
-      "tags": []
-    },
-    {
-      "title": "Celio x League of Legends : une première collection inédite avec Riot Games",
-      "link": "https://fr.ign.com/league-of-legends/95127/celio-x-league-of-legends-une-premiere-collection-inedite-avec-riot-games",
-      "date": "2026-12-29T20:14:03.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/lol-celio-p1-1_j1ac.jpg",
-      "summary": "3 champions à l’honneur.",
-      "tags": []
-    },
-    {
-      "title": "Microsoft CEO&#8217;s New Thoughts On AI Sound Like An Audio Log You Discover In A Video Game After Something Has Gone Terribly Wrong",
-      "link": "https://kotaku.com/microsoft-ceos-new-thoughts-on-ai-sound-like-an-audio-log-you-discover-in-a-video-game-after-something-has-gone-terribly-wrong-2001014507",
-      "date": "2026-12-29T20:12:17.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/horizon-1280x721.jpg",
-      "summary": "Satya Nadella gets philosophical about a technology his company is investing hundreds of billions in",
-      "tags": []
-    },
-    {
-      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-      "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-      "date": "2026-12-29T20:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/dwUezZmNHw6q3fGa9eTTVb-1920-80.jpg",
-      "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-      "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-      "date": "2026-12-29T18:56:30.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-1920-80.jpg",
-      "summary": "I am altering the deal, pray I don't alter it any further.",
-      "tags": []
-    },
-    {
-      "title": "Sonic the Hedgehog 4 x JAKKS",
-      "link": "https://fr.ign.com/sonic-the-hedgehog-4/95131/sonic-the-hedgehog-4-x-jakks",
-      "date": "2026-12-29T18:17:16.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/gallery/s/sonic-the-/sonic-the-hedgehog-4-x-jakks_8ehy.jpg",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Les jouets du 4e film Sonic le Hérisson nous offrent un premier aperçu d'Amy, Metal Sonic, et Knuckles avec un T-Rex",
-      "link": "https://fr.ign.com/sonic-the-hedgehog-4/95130/les-jouets-du-4e-film-sonic-le-herisson-nous-offrent-un-premier-apercu-damy-metal-sonic-et-knuckles",
-      "date": "2026-12-29T18:17:16.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/s/sonic-the-/sonic-the-hedgehog-4-toys-revealed-first-look-at-amy-metal-s_h34m.jpg",
-      "summary": "La gamme de JAKKS Pacific comprend également Sonic, Tails et Shadow ; les précommandes débuteront le 1er janvier.",
       "tags": []
     },
     {
@@ -1050,15 +976,6 @@
       "sourceId": "pgbiz",
       "image": "https://media.pocketgamer.biz/images/142853/90569/yango-ads_l660.jpg",
       "summary": "Company Name Yango Group ... [ MORE ]",
-      "tags": []
-    },
-    {
-      "title": "Peace on Earth: Naughty Dog vs. Naughty Cat dispute heads toward resolution",
-      "link": "https://www.gamefile.news/p/naughty-dog-vs-cat-settlement",
-      "date": "2026-12-23T18:50:29.000Z",
-      "sourceId": "gamefile",
-      "image": "https://substackcdn.com/image/fetch/$s_!cczQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F001052dd-1472-4266-a6ee-3f8d4450d715_1773x792.png",
-      "summary": "This *might* be the final Game File until the new year.",
       "tags": []
     },
     {
