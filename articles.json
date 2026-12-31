@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:50:45.476Z",
+  "generatedAt": "2026-12-31T23:57:34.665Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -28,8 +28,8 @@
       "status": "ok",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "items": 50,
-      "newest": "2026-12-29T20:51:23.000Z",
-      "kept": 0
+      "newest": "2026-12-31T23:19:25.000Z",
+      "kept": 1
     },
     "gibiz": {
       "status": "stale",
@@ -42,8 +42,8 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-31T16:15:10.000Z",
-      "kept": 13
+      "newest": "2026-12-31T21:20:09.000Z",
+      "kept": 14
     },
     "gameblog": {
       "status": "ok",
@@ -63,21 +63,21 @@
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
-      "newest": "2026-12-31T18:00:11.000Z",
-      "kept": 12
+      "newest": "2026-12-31T19:00:14.000Z",
+      "kept": 7
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
-      "newest": "2026-12-31T17:00:00.000Z",
-      "kept": 5
+      "newest": "2026-12-31T22:00:00.000Z",
+      "kept": 6
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2026-12-31T18:41:18.000Z",
+      "newest": "2026-12-31T22:05:32.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -118,21 +118,120 @@
   },
   "articles": [
     {
+      "title": "Bryant Francis' top 10 games of 2026",
+      "link": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+      "date": "2026-12-31T23:19:25.000Z",
+      "sourceId": "gamedev",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt14383ef1aa57adbc/6b36e2ef0fe72b2c6fd0b074/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
+      "tags": []
+    },
+    {
+      "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
+      "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
+      "date": "2026-12-31T22:05:32.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg",
+      "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
+      "tags": []
+    },
+    {
+      "title": "The Video Games We Played the Most in 2026",
+      "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
+      "date": "2026-12-31T22:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
+      "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
+      "tags": []
+    },
+    {
+      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "date": "2026-12-31T22:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg",
+      "summary": "Thick as Thieves will live on through the community.",
+      "tags": []
+    },
+    {
+      "title": "\"J'avais peur\" : les acteurs de GTA 6 ont un contrat de confidentialité ultra strict…",
+      "link": "https://www.jeuxvideo.com/news/2122094/j-avais-peur-les-acteurs-de-gta-6-ont-un-contrat-de-confidentialite-ultra-strict.htm",
+      "date": "2026-12-31T21:20:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179863/1798628689-9789-card.jpg",
+      "summary": "Depuis la sortie du jeu le 19 novembre, les langues se sont déliées, les accords de confidentialité sont tombés, et les acteurs de GTA 6 peuvent enfin parler librement de leur…",
+      "tags": []
+    },
+    {
+      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+      "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+      "date": "2026-12-31T20:43:37.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-1920-80.jpg",
+      "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+      "tags": []
+    },
+    {
+      "title": "Une fonctionnalité géniale de GTA 6 online vient peut-être de se dévoiler suite à cette découverte de joueurs",
+      "link": "https://www.jeuxvideo.com/news/2121935/une-fonctionnalite-geniale-de-gta-6-online-vient-peut-etre-de-se-devoiler-suite-a-cette-decouverte-de-joueurs.htm",
+      "date": "2026-12-31T20:40:10.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179854/1798544134-669-card.jpg",
+      "summary": "En treize ans de développement, il y a des fonctionnalités qui sont forcément mises de côté. C’est ce qu’un joueur a d’abord cru en découvrant un détail bien planqué sur l'immense…",
+      "tags": []
+    },
+    {
+      "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+      "link": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
+      "date": "2026-12-31T20:30:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24285183/Witcher_3_Ciri.png",
+      "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
+      "tags": []
+    },
+    {
+      "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
+      "link": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
+      "date": "2026-12-31T19:30:22.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9374271/tribbles.jpg",
+      "summary": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever.",
+      "tags": []
+    },
+    {
+      "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+      "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
+      "date": "2026-12-31T19:25:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
+      "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
+      "tags": []
+    },
+    {
+      "title": "Fable : si vous faites n'importe quoi avec vos partenaires, vous le payerez très cher",
+      "link": "https://www.jeuxvideo.com/news/2122100/fable-si-vous-faites-n-importe-quoi-avec-vos-partenaires-vous-le-payerez-tres-cher.htm",
+      "date": "2026-12-31T19:10:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179863/1798633012-103-card.jpg",
+      "summary": "Si vous comptiez profiter de votre retour en Albion pour multiplier les conquêtes amoureuses, vous feriez bien de prendre quelques précautions. Les développeurs de Fable ont donné…",
+      "tags": []
+    },
+    {
+      "title": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+      "link": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "date": "2026-12-31T19:00:14.000Z",
+      "sourceId": "kotaku",
+      "image": "https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg",
+      "summary": "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta",
+      "tags": []
+    },
+    {
       "title": "They KEEP asking him to say this...",
       "link": "https://www.polygon.com/video/they-keep-asking-him-to-say-this/",
       "date": "2026-12-31T18:41:18.000Z",
       "sourceId": "polygon",
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/they-keep-asking-him-to-say-this-7ad18d9a990d64f883ec3ab8647c377c.png",
       "summary": "It's a good line.",
-      "tags": []
-    },
-    {
-      "title": "The Next Evolution in Laptop Tech Starts With Your Screen",
-      "link": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/",
-      "date": "2026-12-31T18:30:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/asus-rog-4-9b9031eeb651ffa60dd75845d1e7555f.jpg",
-      "summary": "ASUS ROG’s evolving Nebula display technology and new Zephyrus G14 and G16 will make the case for a more complete kind of performance at CES 2027.",
       "tags": []
     },
     {
@@ -160,6 +259,15 @@
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2026/12/GTA-6-Lucia-Headphones-1280x720.jpg",
       "summary": "Rockstar has outdone itself",
+      "tags": []
+    },
+    {
+      "title": "On a testé les voitures de GTA 6 en vrai",
+      "link": "https://www.jeuxvideo.com/news/2121895/on-a-teste-les-voitures-de-gta-6-en-vrai.htm",
+      "date": "2026-12-31T17:45:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179854/1798541481-360-card.jpg",
+      "summary": "Vous n'êtes pas sans savoir que les voitures de GTA 6 sont toutes inspirées de véritables modèles. Que donnent ces bolides emblématique sur la route ? C'est la question à laquelle…",
       "tags": []
     },
     {
@@ -282,15 +390,6 @@
       "tags": []
     },
     {
-      "title": "Marvel Fans Fear a Long-Awaited Movie Just Got Canceled",
-      "link": "https://www.polygon.com/marvel-armor-wars-cancelled-rumor/",
-      "date": "2026-12-31T16:06:11.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24069362/iron_man_2.jpg",
-      "summary": "Marvel may have just canceled the Armor Wars movie for good, angering fans after the end of Blade and Wonder Man",
-      "tags": []
-    },
-    {
       "title": "La Chine va sortir son Pokémon et ça va être ZINZIN",
       "link": "https://www.jeuxvideo.com/videos/chroniques/2122086/la-chine-va-sortir-son-pokemon-et-ca-va-etre-zinzin.htm",
       "date": "2026-12-31T16:05:40.000Z",
@@ -315,15 +414,6 @@
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2026/12/best-moments-1280x723.jpg",
       "summary": "From big narrative reveals to little mechanical moments, here are some of our favorite moments in games this year",
-      "tags": []
-    },
-    {
-      "title": "6 Must-Watch Horror TV Shows of 2026, Ranked",
-      "link": "https://www.polygon.com/best-horror-tv-shows-2026-ranked/",
-      "date": "2026-12-31T16:00:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tcdwiba_g2010-e7496c8f47b24cb6c63576dcedf49f00.jpg",
-      "summary": "From supernatural mysteries to unsettling psychological thrillers, these are the best horror TV shows of 2026, ranked.",
       "tags": []
     },
     {
@@ -392,15 +482,6 @@
       "tags": []
     },
     {
-      "title": "Stalker 2 Officially Teases Major New Update for 2027",
-      "link": "https://www.polygon.com/stalker-2-second-expansion-dlc-trailer-teased-make-a-wish/",
-      "date": "2026-12-31T14:54:32.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19569305/stalker2_art_uhd_cropped.jpg",
-      "summary": "Stalker 2 could be getting its next major DLC in 2027 based on a new teaser trailer for the survival horror shooter",
-      "tags": []
-    },
-    {
       "title": "Roblox, un endroit sûr pour les mineurs ? Cette plainte marque un tournant majeur et parle des conséquences sur les joueurs",
       "link": "https://www.jeuxvideo.com/news/2122228/roblox-un-endroit-sur-pour-les-mineurs-cette-plainte-marque-un-tournant-majeur-et-parle-des-consequences-sur-les-joueurs.htm",
       "date": "2026-12-31T14:40:00.000Z",
@@ -452,15 +533,6 @@
       "sourceId": "ign",
       "image": "https://sm.ign.com/ign_fr/screenshot/default/15d1cf72-b155-426e-9bb8-077a56e95c49_339v.jpg",
       "summary": "Disponible dès le 5 janvier prochain.",
-      "tags": []
-    },
-    {
-      "title": "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
-      "link": "https://www.polygon.com/gaming-new-years-resolutions-2027/",
-      "date": "2026-12-31T12:00:22.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22742902/E7Tf_cbXEBsK8CY.jpeg",
-      "summary": "Stop buying new games (…for the most part) and set a gaming bedtime! These 9 New Year’s resolutions for gamers have a shot at lasting past January",
       "tags": []
     },
     {
@@ -769,98 +841,6 @@
       "sourceId": "pcgamer",
       "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg",
       "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
-      "tags": []
-    },
-    {
-      "title": "That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He&#8217;s &#8216;A Little Frustrated&#8217; By How Long It&#8217;s Taking",
-      "link": "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971",
-      "date": "2026-12-30T23:26:12.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/ss_a412962bf4c95e15ced96cf9a495e836f5388ce8.1920x1080-1280x720.jpg",
-      "summary": "Jurassic Park Survival was announced back at the Game Awards in 2023 and still doesn't have a release date",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-      "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-      "date": "2026-12-30T23:15:21.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg",
-      "summary": "The mod recreates gig work in Azeroth.",
-      "tags": []
-    },
-    {
-      "title": "PS Plus Free Monthly Games For January 2027 Include A Standalone Version Of Ghost Of Yōtei&#8217;s Excellent Multiplayer Mode",
-      "link": "https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yoteis-excellent-multiplayer-mode-2001014938",
-      "date": "2026-12-30T22:04:28.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/free-online-mode-1280x720.jpg",
-      "summary": "Ghost of Yōtei Legends is worth paying for but PS Plus members won't have to",
-      "tags": []
-    },
-    {
-      "title": "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026",
-      "link": "https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821",
-      "date": "2026-12-30T21:30:42.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/Dead-games-2026-YEAR-final-1280x720.jpg",
-      "summary": "From Anthem to Power Rangers , releases big and small bit the dust this year",
-      "tags": []
-    },
-    {
-      "title": "Queen&#8217;s Domain 2 Isn&#8217;t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe",
-      "link": "https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916",
-      "date": "2026-12-30T21:21:47.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/queens-domain-1280x720.jpg",
-      "summary": "Eating well",
-      "tags": []
-    },
-    {
-      "title": "La série Halo m'a énervé pour ces 5 raisons précises. Le film destiné au cinéma doit absolument les éviter",
-      "link": "https://www.jeuxvideo.com/news/2121650/la-serie-halo-m-a-enerve-pour-ces-5-raisons-precises-le-film-destine-au-cinema-doit-absolument-les-eviter.htm",
-      "date": "2026-12-30T21:20:12.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179811/1798108147-3965-card.jpg",
-      "summary": "Un nouveau film Halo est en préparation et les fans tremblent déjà. Il faut dire que la dernière adaptation en date n'a pas fait l'unanimité, la faute aux libertés prises avec…",
-      "tags": []
-    },
-    {
-      "title": "Elle ne permettra pas de créer The Witcher 5. Le boss de The Witcher 4 et Cyberpunk 2 répond à la polémique sur l'IA",
-      "link": "https://www.jeuxvideo.com/news/2121697/elle-ne-permettra-pas-de-creer-the-witcher-5-le-boss-de-the-witcher-4-et-cyberpunk-2-repond-a-la-polemique-sur-l-ia.htm",
-      "date": "2026-12-30T20:40:11.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179812/1798121929-5413-card.jpg",
-      "summary": "L’avènement de l’intelligence artificielle impacte déjà durablement l'industrie du jeu vidéo et ce n'est que le début. Nul ne peut ignorer les avancées technologiques dans ce…",
-      "tags": []
-    },
-    {
-      "title": "Scientology &#8216;Speedrunner&#8217; Charged With Hate Crime Over Social Media Stunt",
-      "link": "https://kotaku.com/scientology-speedrunner-charged-with-hate-crime-over-social-media-stunt-2001014534",
-      "date": "2026-12-30T20:32:18.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/04/scientology-speedrun.jpg",
-      "summary": "Influencer Derrek 'Whitewallsstuntz' Miranda is the largest name to be charged over the TikTok challenge from April, facing charges of battery, vandalism, and hate crimes against…",
-      "tags": []
-    },
-    {
-      "title": "TotalBiscuit’s Widow Condems Twitch&#8217;s &#8216;Ghoulish&#8217; New Lootbox-Style Emotes Based On Her Deceased Husband&#8217;s Likeness [Update]",
-      "link": "https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840",
-      "date": "2026-12-30T19:49:10.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1280x720.jpg",
-      "summary": "The new versions of TotalBiscuit's LUL emote remodel the deceased content creator as an anime catgirl and a rolling egg",
-      "tags": []
-    },
-    {
-      "title": "7 jeux pour 48€ : sur Switch 2, cette collection culte à -40% est la meilleure façon de patienter avant ce RPG majeur de 2027",
-      "link": "https://www.jeuxvideo.com/news/2121994/7-jeux-pour-48-sur-switch-2-cette-collection-culte-a-40-est-la-meilleure-facon-de-patienter-avant-ce-rpg-majeur-de-2027.htm",
-      "date": "2026-12-30T19:10:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179856/1798555036-296-card.jpg",
-      "summary": "Affichée à 47,99 € au lieu de 79,99 € sur le Nintendo eShop jusqu'au 31 décembre 2026, Kingdom Hearts Collection [I～III] rassemble l'intégralité de l'arc narratif de la saga en…",
       "tags": []
     },
     {
