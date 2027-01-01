@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:39:56.932Z",
+  "generatedAt": "2027-01-01T13:57:04.042Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -9,7 +9,7 @@
     "gamekult": "ok",
     "kotaku": "ok",
     "pcgamer": "ok",
-    "polygon": "fail",
+    "polygon": "ok",
     "gamefile": "ok",
     "pgbiz": "ok",
     "mgbiz": "ok",
@@ -21,8 +21,8 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2026-12-31T18:23:13.000Z",
-      "kept": 16
+      "newest": "2027-01-01T10:46:12.000Z",
+      "kept": 11
     },
     "gamedev": {
       "status": "ok",
@@ -42,41 +42,43 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2026-12-31T21:20:09.000Z",
+      "newest": "2027-01-01T11:50:09.000Z",
       "kept": 14
     },
     "gameblog": {
       "status": "ok",
       "url": "https://www.gameblog.fr/rssmap/rss_all.xml",
       "items": 13,
-      "newest": "2026-12-31T15:06:22.000Z",
+      "newest": "2027-01-01T10:30:00.000Z",
       "kept": 13
     },
     "gamekult": {
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 50,
-      "newest": "2027-01-01T05:00:00.000Z",
-      "kept": 9
+      "newest": "2027-01-01T08:00:00.000Z",
+      "kept": 5
     },
     "kotaku": {
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
       "newest": "2026-12-31T19:00:14.000Z",
-      "kept": 7
+      "kept": 6
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
       "newest": "2026-12-31T22:00:00.000Z",
-      "kept": 5
+      "kept": 4
     },
     "polygon": {
-      "status": "fail",
-      "error": "fetch failed",
-      "kept": 0
+      "status": "ok",
+      "url": "https://www.polygon.com/rss/index.xml",
+      "items": 10,
+      "newest": "2027-01-01T11:00:21.000Z",
+      "kept": 10
     },
     "gamefile": {
       "status": "ok",
@@ -89,8 +91,8 @@
       "status": "ok",
       "url": "https://www.pocketgamer.biz/rss/",
       "items": 50,
-      "newest": "2026-12-31T15:00:00.000Z",
-      "kept": 10
+      "newest": "2027-01-01T10:00:00.000Z",
+      "kept": 8
     },
     "mgbiz": {
       "status": "ok",
@@ -116,6 +118,240 @@
   },
   "articles": [
     {
+      "title": "Nintendo Switch 2 : moins de 7€ pour ce jeu noté 18/20 et destiné aux fans de Rogue Like",
+      "link": "https://www.jeuxvideo.com/news/2121879/nintendo-switch-2-moins-de-7-pour-ce-jeu-note-18-20-et-destine-aux-fans-de-rogue-like.htm",
+      "date": "2027-01-01T11:50:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179848/1798475191-6651-card.jpg",
+      "summary": "Si vous avez récemment fait l'acquisition d'une Nintendo Switch 2, voilà de quoi étoffer votre bibliothèque de jeux sans vous ruiner. L'un des meilleurs représentants du…",
+      "tags": []
+    },
+    {
+      "title": "The 50 Most Anticipated Games of 2027",
+      "link": "https://www.polygon.com/most-anticipated-games-2027/",
+      "date": "2027-01-01T11:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg",
+      "summary": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
+      "tags": []
+    },
+    {
+      "title": "Metro 2039 Cinematic Trailer Breakdown",
+      "link": "https://fr.ign.com/metro-2039/95158/metro-2039-cinematic-trailer-breakdown",
+      "date": "2027-01-01T10:46:12.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/gallery/m/metro-2039/metro-2039-cinematic-trailer-breakdown_8rry.jpg",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "L'auteur de Metro riposte après que la Russie a qualifié le développeur 4A Games d’organisation « indésirable »",
+      "link": "https://fr.ign.com/metro-2039/95157/lauteur-de-metro-riposte-apres-que-la-russie-a-qualifie-le-developpeur-4a-games-dorganisation-indesi",
+      "date": "2027-01-01T10:46:12.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/m/metro-auth/metro-author-hits-back-as-russia-designates-developer-4a-gam_v3bb.jpg",
+      "summary": "Les développeurs risqueraient une peine de prison s’ils venaient à être interpellés en Russie.",
+      "tags": []
+    },
+    {
+      "title": "GUIDE Disney Dreamlight Valley : comment terminer la quête 7 de l'événement Stitchmas et obtenir les derniers contenus gratuits",
+      "link": "https://www.gameblog.fr/jeu-video/ed/soluces/disney-dreamlight-valley-stitchmas-quete-7-soluce-729408?utm_source=RSS",
+      "date": "2027-01-01T10:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img//_6b350e010500b.webp",
+      "summary": "Découvrez enfin la soluce de la quête 7 du Stitchmas, la toute dernière de l'événement de Noël 2026 de Disney Dreamlight Valley, qui vous reserve deux contenus gratuits en guise…",
+      "tags": []
+    },
+    {
+      "title": "Un YouTuber voyage au vrai Key Lento et croise des PNJ de GTA 6 en faisant la tournée des lieux iconiques du jeu de Rockstar",
+      "link": "https://fr.ign.com/grand-theft-auto-6/95156/un-youtuber-voyage-au-vrai-key-lento-et-croise-des-pnj-de-gta-6-en-faisant-la-tournee-des-lieux-icon",
+      "date": "2027-01-01T10:17:07.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/news/y/youtuber-t/youtuber-travels-to-real-key-lento-and-meets-gta-6-npcs-whil_ys9v.jpg",
+      "summary": "Plus Largo que nature.",
+      "tags": []
+    },
+    {
+      "title": "Xbox Series : le calendrier des sorties de 2027, avec le retour de licences cultes et de gros jeux très attendus",
+      "link": "https://www.gameblog.fr/jeu-video/ed/story/xbox-series-calendrier-sorties-2027-728820?utm_source=RSS",
+      "date": "2027-01-01T10:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/story/728820_6b200055203ef.jpg",
+      "summary": "À l’aube de l’année 2027, voici la liste complète de tous les jeux à venir sur Xbox Series, avec le retour de grosses franchises très attendues et de nombreux titres majeurs.",
+      "tags": []
+    },
+    {
+      "title": "The Mobile Mavens’ New Year’s resolutions for 2027 | Part 2",
+      "link": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-2/",
+      "date": "2027-01-01T10:00:00.000Z",
+      "sourceId": "pgbiz",
+      "image": "https://media.pocketgamer.biz/images/142787/90535/mobile-mavens-resolutions-part2_l660.jpg",
+      "summary": "We are back with our end-of-year Mobile Mavens series with more New Year's resolutions from across the games industry. Having reflected on the successes and challenges of 2026…",
+      "tags": []
+    },
+    {
+      "title": "Il y a 32 ans, ce jeu Disney sur Mega Drive et SNES nous a tous traumatisés par sa difficulté",
+      "link": "https://www.jeuxvideo.com/news/2121336/il-y-a-32-ans-ce-jeu-disney-sur-mega-drive-et-snes-nous-a-tous-traumatises-par-sa-difficulte.htm",
+      "date": "2027-01-01T09:30:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179812/1798115559-6800-card.jpg",
+      "summary": "Sorti fin 1994 sur Mega Drive et Super Nintendo, le jeu vidéo Le Roi Lion cachait sous ses airs de dessin animé une difficulté impitoyable. Trente-deux ans plus tard, retour sur…",
+      "tags": []
+    },
+    {
+      "title": "TOP 15 des shooters les plus attendus à venir en 2027, une année riche en retours cultes et nouveautés folles",
+      "link": "https://www.gameblog.fr/jeu-video/ed/story/shooters-top-15-sorties-2027-729099?utm_source=RSS",
+      "date": "2027-01-01T09:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/story/729099_6b33d4b40fbe3.jpg",
+      "summary": "Malgré les déboires de l'industrie, 2027 s'annonce folle en grosses sorties vidéoludiques, notamment du côté des shooters, avec notre top 15 des titres les plus prometteurs à…",
+      "tags": []
+    },
+    {
+      "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
+      "link": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
+      "date": "2027-01-01T09:00:20.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/calvin-and-hobbes.jpg",
+      "summary": "Two classic Calvin and Hobbes comics from 1989 reveal Bill Watterson’s hilariously cynical take on New Year’s resolutions.",
+      "tags": []
+    },
+    {
+      "title": "Les 20 jeux les plus attendus de Gameblog en 2027, l'année s'annonce folle",
+      "link": "https://www.gameblog.fr/jeu-video/ed/dossier/top-jeux-attendus-2027-gameblog-729448?utm_source=RSS",
+      "date": "2027-01-01T09:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/dossier/729448_6b3768b43027f.jpg",
+      "summary": "Toute l'équipe de Gameblog vous présente ses meilleurs vœux. Et puisque l'on parle de 2027, voici le top des jeux les plus attendus par la rédac.",
+      "tags": []
+    },
+    {
+      "title": "Geralt de Reeves (journaliste)",
+      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/geralt-de-reeves-journaliste-729451?utm_source=RSS",
+      "date": "2027-01-01T08:51:01.000Z",
+      "sourceId": "gameblog",
+      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
+      "summary": "Mes jeux les plus attendus de 2027",
+      "tags": []
+    },
+    {
+      "title": "AUR (journaliste)",
+      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/aur-journaliste-729449?utm_source=RSS",
+      "date": "2027-01-01T08:51:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
+      "summary": "Mes jeux les plus attendus de 2027",
+      "tags": []
+    },
+    {
+      "title": "Tiny_Ellie (rédactrice en chef)",
+      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/tiny_ellie-redactrice-en-chef-2-729454?utm_source=RSS",
+      "date": "2027-01-01T08:50:59.000Z",
+      "sourceId": "gameblog",
+      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
+      "summary": "Mes jeux les plus attendus de 2027",
+      "tags": []
+    },
+    {
+      "title": "Jérémy H Kikitoes (rédacteur en chef adjoint)",
+      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/jeremy-h-kikitoes-redacteur-en-chef-adjoint-729452?utm_source=RSS",
+      "date": "2027-01-01T08:50:58.000Z",
+      "sourceId": "gameblog",
+      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
+      "summary": "Mes jeux les plus attendus de 2027",
+      "tags": []
+    },
+    {
+      "title": "Matthieu Collin (journaliste)",
+      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/matthieu-collin-journaliste-729453?utm_source=RSS",
+      "date": "2027-01-01T08:50:57.000Z",
+      "sourceId": "gameblog",
+      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
+      "summary": "Mes jeux les plus attendus de 2027",
+      "tags": []
+    },
+    {
+      "title": "Les jeux les plus attendus de 2027 de Gameblog",
+      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/les-jeux-les-plus-attendus-de-2027-de-gameblog-729457?utm_source=RSS",
+      "date": "2027-01-01T08:50:56.000Z",
+      "sourceId": "gameblog",
+      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
+      "summary": "Toute l'équipe de Gameblog vous présente ses meilleurs vœux. Et puisque l'on parle de 2027, voici le top des jeux les plus attendus par la rédac.",
+      "tags": []
+    },
+    {
+      "title": "Nintendo Switch 2 : le calendrier des sorties de 2027, avec de grosses exclusivités et de nouveaux portages très attendus",
+      "link": "https://www.gameblog.fr/jeu-video/ed/story/nintendo-switch-2-calendrier-sorties-2027-728824?utm_source=RSS",
+      "date": "2027-01-01T08:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/story/728824_6b20137e4eab6.jpg",
+      "summary": "L’année 2027 arrive, et elle nous réserve déjà de nombreuses aventures à découvrir sur Nintendo Switch 1 et 2. Voici le calendrier complet des sorties à venir.",
+      "tags": []
+    },
+    {
+      "title": "Disney+ accueille 4 nouveaux films pour bien commencer l'année, que des classiques",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/disney-plus-films-31-decembre-2026-729185?utm_source=RSS",
+      "date": "2027-01-01T08:00:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/558679_663600dae83c8.png",
+      "summary": "Découvrez les derniers films de 2026 sur Disney+, avec d'énormes licences du cinéma et un des plus grands classiques des films de guerre. Tout est dispo.",
+      "tags": []
+    },
+    {
+      "title": "Mémoire cash - Battle Arena Toshinden a fait de la 3D un véritable outil de combat et pas une simple vitrine visuelle",
+      "link": "https://www.gamekult.com/actualite/battle-arena-toshinden-a-fait-de-la-3d-un-veritable-outil-de-combat-et-pas-une-simple-vitrine-visuelle-3050867663.html",
+      "date": "2027-01-01T08:00:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050867663/en-1995-battle-arena-toshiden-faisait-reellement-entrer-le-jeu-de-combat-dans-la-3d-335096ce__800_800__777-0-1777-1000.jpg",
+      "summary": "Le 1er janvier 1995, voilà une belle date pour sortir un jeu vidéo. C'est ce qu'a fait Takara en publiant Battle Arena Toshinden sur une PlayStation sortie un petit mois…",
+      "tags": []
+    },
+    {
+      "title": "On a retrouvé la pub qu'un géant du jeu vidéo n'a pu diffuser qu'une seule fois en 1999 : voici cette sombre vidéo de promotion de console",
+      "link": "https://www.jeuxvideo.com/news/2121874/on-a-retrouve-la-pub-qu-un-geant-du-jeu-video-n-a-pu-diffuser-qu-une-seule-fois-en-1999-voici-cette-sombre-video-de-promotion-de-console.htm",
+      "date": "2027-01-01T07:40:11.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179856/1798562583-9433-card.jpg",
+      "summary": "Le 9 septembre 1999, Sega a diffusé une publicité de 90 secondes baptisée « Apocalypse » pour lancer la Dreamcast aux États-Unis. Programmée une seule fois à la télévision lors…",
+      "tags": []
+    },
+    {
+      "title": "Les sorties jeux vidéo de janvier 2027, une nouvelle année qui démarre déjà très fort",
+      "link": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-janvier-2027-729249?utm_source=RSS",
+      "date": "2027-01-01T07:30:00.000Z",
+      "sourceId": "gameblog",
+      "image": "https://cdn-uploads.gameblog.fr/img/news/729249_6b33d2e967f54.jpg",
+      "summary": "L'année 2027 commence à peine que le calendrier des sorties jeux vidéo de janvier se montre déjà bien chargé avec plusieurs titres à surveiller sur toutes les plateformes.",
+      "tags": []
+    },
+    {
+      "title": "Agenda - Metroid Ravenous, Stranger Than Heaven, Until Dawn 2... Les sorties JV du mois de janvier 2027",
+      "link": "https://www.gamekult.com/actualite/metroid-ravenous-stranger-than-heaven-until-dawn-2-les-sorties-jv-du-mois-de-janvier-2027-3050873602.html",
+      "date": "2027-01-01T06:30:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873602/metroid-ravenous-stranger-than-heaven-until-dawn-2-les-sorties-jv-du-mois-de-janvier-2027-6a7b2eec__800_800__0-0-642-641.jpg",
+      "summary": "D'habitude, le mois de janvier 2027 est bien tranquille sur le plan culturel. Normal : tout le monde a claqué ses biftons dans le budget fêtes et le bide est encore trop plein de…",
+      "tags": []
+    },
+    {
+      "title": "La PSP avait un énorme avantage : elle proposait des spin-off devenus cultes. De God of War à Final Fantasy en passant par Monster Hunter, des titres mémorables",
+      "link": "https://www.jeuxvideo.com/news/2115263/la-psp-avait-un-enorme-avantage-elle-proposait-des-spin-off-devenus-cultes-de-god-of-war-a-final-fantasy-en-passant-par-monster-hunter-des-titres-memorables.htm",
+      "date": "2027-01-01T06:05:12.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179499/1794989686-1758-card.jpg",
+      "summary": "Bien avant l'avènement de la Nintendo Switch ou du Steam Deck, la PlayStation Portable a bousculé nos habitudes de joueurs nomades. À cette époque, Sony et les éditeurs tiers ont…",
+      "tags": []
+    },
+    {
+      "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
+      "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
+      "date": "2027-01-01T05:00:22.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg",
+      "summary": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang.",
+      "tags": []
+    },
+    {
       "title": "Mémoire cash - The Raiden Project : l'intrus en 2D qui s'est glissé dans le catalogue de lancement de la PlayStation",
       "link": "https://www.gamekult.com/actualite/the-raiden-project-l-intrus-en-2d-qui-s-est-glisse-dans-le-catalogue-de-lancement-de-la-playstation-3050873681.html",
       "date": "2027-01-01T05:00:00.000Z",
@@ -131,6 +367,24 @@
       "sourceId": "gamedev",
       "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt14383ef1aa57adbc/6b36e2ef0fe72b2c6fd0b074/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg?width=720&quality=80&disable=upscale",
       "summary": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
+      "tags": []
+    },
+    {
+      "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
+      "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
+      "date": "2026-12-31T22:05:32.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg",
+      "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
+      "tags": []
+    },
+    {
+      "title": "The Video Games We Played the Most in 2026",
+      "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
+      "date": "2026-12-31T22:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
+      "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
       "tags": []
     },
     {
@@ -170,6 +424,33 @@
       "tags": []
     },
     {
+      "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+      "link": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
+      "date": "2026-12-31T20:30:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24285183/Witcher_3_Ciri.png",
+      "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
+      "tags": []
+    },
+    {
+      "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
+      "link": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
+      "date": "2026-12-31T19:30:22.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9374271/tribbles.jpg",
+      "summary": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever.",
+      "tags": []
+    },
+    {
+      "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+      "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
+      "date": "2026-12-31T19:25:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
+      "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
+      "tags": []
+    },
+    {
       "title": "Fable : si vous faites n'importe quoi avec vos partenaires, vous le payerez très cher",
       "link": "https://www.jeuxvideo.com/news/2122100/fable-si-vous-faites-n-importe-quoi-avec-vos-partenaires-vous-le-payerez-tres-cher.htm",
       "date": "2026-12-31T19:10:08.000Z",
@@ -185,6 +466,24 @@
       "sourceId": "kotaku",
       "image": "https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg",
       "summary": "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta",
+      "tags": []
+    },
+    {
+      "title": "They KEEP asking him to say this...",
+      "link": "https://www.polygon.com/video/they-keep-asking-him-to-say-this/",
+      "date": "2026-12-31T18:41:18.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/they-keep-asking-him-to-say-this-7ad18d9a990d64f883ec3ab8647c377c.png",
+      "summary": "It's a good line.",
+      "tags": []
+    },
+    {
+      "title": "The Next Evolution in Laptop Tech Starts With Your Screen",
+      "link": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/",
+      "date": "2026-12-31T18:30:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/asus-rog-4-9b9031eeb651ffa60dd75845d1e7555f.jpg",
+      "summary": "ASUS ROG’s evolving Nebula display technology and Zephyrus G14 and G16 make the case for a more complete kind of performance.",
       "tags": []
     },
     {
@@ -372,15 +671,6 @@
       "tags": []
     },
     {
-      "title": "Epic Games Store : le dernier jeu gratuit de Noël a leaké, ce sera une déception pour beaucoup",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-jeu-gratuit-noel-2026-16-729446?utm_source=RSS",
-      "date": "2026-12-31T15:06:22.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/510414_659153d464db9.jpg",
-      "summary": "Cet après-midi, les joueurs PC pourront récupérer l’ultime jeu gratuit Epic Games Store de 2026 et du calendrier de l’Avent de la boutique. Mais est-ce qu’il sera à la hauteur des…",
-      "tags": []
-    },
-    {
       "title": "PocketGamer.biz's Mobile Games of the Year: Pixel Flow, Warhammer Survivors, Pokémon Champions, Where Winds Meet",
       "link": "https://www.pocketgamer.biz/pocketgamerbizs-mobile-goty-warhammer-survivors-pokmon-champions-pixel-flow-where-winds-meet/",
       "date": "2026-12-31T15:00:00.000Z",
@@ -426,102 +716,12 @@
       "tags": []
     },
     {
-      "title": "Lucide, FuRyu (Anomalith) reconnaît avoir eu besoin de changer complètement sa manière d'aborder le développement de jeux",
-      "link": "https://www.gamekult.com/actualite/lucide-furyu-anomalith-reconnait-avoir-eu-besoin-de-changer-completement-sa-maniere-d-aborder-le-developpement-de-jeux-3050873707.html",
-      "date": "2026-12-31T13:32:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873707/lucide-furyu-anomalith-reconnait-avoir-eu-besoin-de-changer-completement-sa-maniere-d-aborder-le-developpement-de-jeux-ebf5da4e__800_800__568-0-2731-2160.jpg",
-      "summary": "C'est le problème : à enchaîner les bides à une allure inhumaine, à un moment donné vient le temps de la remise en question. Ce temps, c'est maintenant : FuRyu reconnaît avoir eu…",
-      "tags": []
-    },
-    {
-      "title": "The 10 Upcoming Winter 2027 Anime You Should Be Most Excited For",
-      "link": "https://kotaku.com/the-10-upcoming-winter-2027-anime-you-should-be-most-excited-for-2001014816",
-      "date": "2026-12-31T13:00:50.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/WinterPreview_Frame.jpg",
-      "summary": "New Year, new never-ending list of anime to watch",
-      "tags": []
-    },
-    {
-      "title": "PlayStation Plus : quatre jeux à venir en janvier 2027",
-      "link": "https://fr.ign.com/ps5/95146/playstation-plus-quatre-jeux-a-venir-en-janvier-2027",
-      "date": "2026-12-31T12:25:15.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/15d1cf72-b155-426e-9bb8-077a56e95c49_339v.jpg",
-      "summary": "Disponible dès le 5 janvier prochain.",
-      "tags": []
-    },
-    {
-      "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
-      "link": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
-      "date": "2026-12-31T12:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png",
-      "summary": "There's no sugar-coating it, 2026 has been a tough one for PC gaming hardware and most especially PC gamers. But there have been some outstanding hardware releases over the past…",
-      "tags": []
-    },
-    {
-      "title": "Si vous avez une PS5, vos données personnelles peuvent entraîner des IA : Sony avoue tout, des mois en retard",
-      "link": "https://www.jeuxvideo.com/news/2121984/si-vous-avez-une-ps5-vos-donnees-personnelles-peuvent-entrainer-des-ia-sony-avoue-tout-des-mois-en-retard.htm",
-      "date": "2026-12-31T11:50:10.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179855/1798554306-7014-card.jpg",
-      "summary": "Sony a discrètement mis à jour la politique de confidentialité de PlayStation pour y inclure l’entraînement de modèles d’IA avec les données des joueurs. Entrée en vigueur fin…",
-      "tags": []
-    },
-    {
       "title": "Stuart Dinsey and Jonathan Smith among UK gaming execs in New Year Honours List",
       "link": "https://www.pocketgamer.biz/stuart-dinsey-and-jonathan-smith-among-gaming-execs-in-new-year-honours-list/",
       "date": "2026-12-31T11:30:00.000Z",
       "sourceId": "pgbiz",
       "image": "https://media.pocketgamer.biz/images/142965/90668/stuart-dinsey_l660.jpg",
       "summary": "Curve Games CEO Stuart Dinsey and TT Games VP Jonathan Smith have been awarded OBEs for their services to the games industry after being named in the New Year Honours List…",
-      "tags": []
-    },
-    {
-      "title": "L'acteur de Kordell dans GTA 6, Michael Jai White, clarifie son commentaire après avoir décrit le jeu vidéo comme 'la définition de perdre son temps'",
-      "link": "https://fr.ign.com/grand-theft-auto-6/95144/lacteur-de-kordell-dans-gta-6-michael-jai-white-clarifie-son-commentaire-apres-avoir-decrit-le-jeu-v",
-      "date": "2026-12-31T11:13:42.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/g/gta-6-kord/gta-6-kordell-actor-michael-jai-white-clarifies-comments-aft_tm2w.jpg",
-      "summary": "« Les personnes bornées, qui se croient tout permis et qui ne savent pas respecter les opinions sincères sont invitées à ne plus me suivre. »",
-      "tags": []
-    },
-    {
-      "title": "Silver Palace - PS5 Pro - chapitre 1",
-      "link": "https://fr.ign.com/silver-palace/95129/silver-palace-ps5-pro-chapitre-1",
-      "date": "2026-12-31T11:05:46.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/sp-ps5-1_urer.jpg",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Silver Palace : un action-RPG qui dépasse amplement son statut de gacha – notre test",
-      "link": "https://fr.ign.com/silver-palace/95128/silver-palace-un-action-rpg-qui-depasse-amplement-son-statut-de-gacha-notre-test",
-      "date": "2026-12-31T11:05:46.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/silver-palace-1ec4w_fnrx.jpg",
-      "summary": "Un action-RPG qui dépasse amplement son statut de gacha sur cette version 1.0. Silver Palace est bien plus qu&#x27;un simple gacha. C&#x27;est un action-RPG généreux, attachant et…",
-      "tags": []
-    },
-    {
-      "title": "Queen's Domain : ses créateurs pourraient s'inspirer d'un \"mauvais\" Resident Evil pour leur prochain jeu",
-      "link": "https://www.gamekult.com/actualite/queen-s-domain-ses-createurs-pourraient-s-inspirer-d-un-mauvais-resident-evil-pour-leur-prochain-jeu-3050873705.html",
-      "date": "2026-12-31T11:04:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873705/queen-s-domain-ses-createurs-pourraient-s-inspirer-d-un-mauvais-resident-evil-pour-leur-prochain-jeu-63c82433__800_800__578-0-2019-1440.jpg",
-      "summary": "Eric Berger, l'une des deux moitiés du duo Freshly Baked Games, a déjà une idée pour la suite de Queen's Domain, l'un des succès indépendants sortis de nulle part cette année…",
-      "tags": []
-    },
-    {
-      "title": "GUIDE Disney Dreamlight Valley : comment terminer la quête 6 de l'événement Stitchmas et gagner une recette gratuite",
-      "link": "https://www.gameblog.fr/jeu-video/ed/soluces/disney-dreamlight-valley-stitchmas-quete-6-biscuits-soluce-729348?utm_source=RSS",
-      "date": "2026-12-31T11:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/600104_66c757d7eee5e.jpeg",
-      "summary": "On arrive à l'avant-dernière rendez-vous du Stitchmas, l'événement de Noël 2026 de Disney Dreamlight Valley. Découvrez avec nous la soluce de la quête 6 dans ce guide.",
       "tags": []
     },
     {
@@ -534,51 +734,6 @@
       "tags": []
     },
     {
-      "title": "L'acteur de Doctor Doom d'un film Fantastic Four non diffusé appelle à ce qu'il le soit, maintenant qu'Avengers: Doomsday est sorti",
-      "link": "https://fr.ign.com/avengers-doomsday/95141/lacteur-de-doctor-doom-dun-film-fantastic-four-non-diffuse-appelle-a-ce-quil-le-soit-maintenant-quav",
-      "date": "2026-12-31T10:46:16.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/d/doctor-doo/doctor-doom-actor-from-unreleased-fantastic-four-movie-calls_pu47.jpg",
-      "summary": "Liberez Doom.",
-      "tags": []
-    },
-    {
-      "title": "Les 20 meilleurs jeux cosy de 2026 à faire cet hiver, avec des exclus Nintendo et des pépites pour tous",
-      "link": "https://www.gameblog.fr/jeu-video/ed/story/meilleurs-jeux-cosy-2026-hiver-726992?utm_source=RSS",
-      "date": "2026-12-31T10:30:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img//_6b02e0c8135c9.jpg",
-      "summary": "Découvrez avec nous les meilleurs jeux cosy 2026 à faire cet hiver, la crème de la crème dans le genre avec de grosses exclu mais aussi des pépites indé accessibles à toutes et…",
-      "tags": []
-    },
-    {
-      "title": "Le joueurs GTA 6 récoupent les cartes et le contenu possiblement coupé du jeu pour prédire de possible DLC solo à venir",
-      "link": "https://fr.ign.com/grand-theft-auto-6/95140/le-joueurs-gta-6-recoupent-les-cartes-et-le-contenu-possiblement-coupe-du-jeu-pour-predire-de-possib",
-      "date": "2026-12-31T10:23:08.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/g/gta-6-play/gta-6-players-are-making-maps-and-studying-cut-content-to-pr_hn5d.jpg",
-      "summary": "En chantier.",
-      "tags": []
-    },
-    {
-      "title": "Tiny_Ellie (rédactrice en chef)",
-      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/tiny_ellie-redactrice-en-chef-729445?utm_source=RSS",
-      "date": "2026-12-31T10:19:28.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/news/712242_69a01da8173af.jpg",
-      "summary": "Et me revoilà pour refermer ce grand déballage des Tops et Flops de la rédaction en 2026. Je ne vais pas vous répéter tout le mal que je pense de cette année, ni cette déprime qui…",
-      "tags": []
-    },
-    {
-      "title": "Pirates des Caraïbes 6 verrait le retour de Johnny Depp dans la peau de Jack Sparrow dans un rôle « plus petit » mais « essentiel »",
-      "link": "https://fr.ign.com/pirates-of-the-caribbean-6/95139/pirates-des-caraibes-6-verrait-le-retour-de-johnny-depp-dans-la-peau-de-jack-sparrow-dans-un-role-pl",
-      "date": "2026-12-31T10:13:14.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/p/pirates-of/pirates-of-the-caribbean-6-will-reportedly-see-johnny-depp-r_gs97.jpg",
-      "summary": "Discret.",
-      "tags": []
-    },
-    {
       "title": "Games of the year: Solipskier",
       "link": "https://mobilegamer.biz/games-of-the-year-solipskier/",
       "date": "2026-12-31T10:07:27.000Z",
@@ -588,167 +743,12 @@
       "tags": []
     },
     {
-      "title": "Bilan de l'année 2026",
-      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/bilan-de-lannee-2026-729443?utm_source=RSS",
-      "date": "2026-12-31T10:04:08.000Z",
-      "sourceId": "gameblog",
-      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
-      "summary": "Je ne sais pas vous, mais plus les années passent plus j’ai l’impression que le temps défile à la vitesse de Sonic lorsqu’il flaire des chili dogs à trois kilomètres. La sortie…",
-      "tags": []
-    },
-    {
-      "title": "Les TOPS et FLOPS 2026 de Gameblog, voici les jeux vidéo préférés de la rédac",
-      "link": "https://www.gameblog.fr/jeu-video/ed/dossier/top-2026-gameblog-redac-729405?utm_source=RSS",
-      "date": "2026-12-31T10:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/dossier/729405_6b361d275fba9.jpg",
-      "summary": "Encore une année pleine de turbulences pour l’industrie, tristement impactée par les licenciements en masse et autres fermetures de studios. Mais avant de tous s’embrasser sous le…",
-      "tags": []
-    },
-    {
-      "title": "AUR (journaliste)",
-      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/aur-top-flop-2026-729407?utm_source=RSS",
-      "date": "2026-12-31T10:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
-      "summary": "Si le bulldozer GTA 6 a concentré une bonne partie de l’attention directement et indirectement tout au long de cette année, 2026 a quand même eu des moments forts. C’est vrai que…",
-      "tags": []
-    },
-    {
-      "title": "Geralt de Reeves (journaliste)",
-      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/geralt-de-reeves-top-flop-2026-729410?utm_source=RSS",
-      "date": "2026-12-31T10:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
-      "summary": "Si comme beaucoup j’ai attrapé la fièvre GTA 6, mon GOTY 2026 de cœur va à The Blood of Dawnwalker, une très belle synthèse entre The Witcher 3 (l’un de mes jeux préférés de tous…",
-      "tags": []
-    },
-    {
-      "title": "Jérémy H KiKiToès (rédacteur en chef adjoint)",
-      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/kikitoes-top-flop-2026-729412?utm_source=RSS",
-      "date": "2026-12-31T10:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
-      "summary": "Dire que ce fut une belle année et que tout s'est déroulé comme prévu serait mentir. Difficile d'être pleinement dans la joie lorsque l'on voit l'industrie qui nous passionne…",
-      "tags": []
-    },
-    {
-      "title": "Matthieu Collin (journaliste)",
-      "link": "https://www.gameblog.fr/jeu-video/ed/dossier_page/matthieu-collin-tops-flops-2026-729414?utm_source=RSS",
-      "date": "2026-12-31T10:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://www.gameblog.fr/assets/images/default-image.jpg",
-      "summary": "On peut dire que 2026 aura été une très belle année en termes de sorties de jeux. Un peu trop, d’ailleurs, puisqu’il aura finalement été difficile – pour ne pas dire impossible…",
-      "tags": []
-    },
-    {
       "title": "The Mobile Mavens’ New Year’s resolutions for 2027 | Part 1",
       "link": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-1/",
       "date": "2026-12-31T10:00:00.000Z",
       "sourceId": "pgbiz",
       "image": "https://media.pocketgamer.biz/images/142786/90534/mobile-mavens-resolutions-part1_l660.jpg",
       "summary": "Throughout our end-of-year Mobile Mavens series, we've been reflecting on the past 12 months and looking ahead to what 2027 might bring for the games industry. We asked our Mavens…",
-      "tags": []
-    },
-    {
-      "title": "The Blood of Dawnwalker était pensé comme une saga avant même la commercialisation du premier jeu",
-      "link": "https://www.gamekult.com/actualite/the-blood-of-dawnwalker-etait-pense-comme-une-saga-avant-meme-la-commercialisation-du-premier-jeu-3050873704.html",
-      "date": "2026-12-31T09:32:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873704/the-blood-of-dawnwalker-etait-pense-comme-une-saga-avant-meme-la-commercialisation-du-premier-jeu-0558144f__800_800__294-0-1015-720.jpg",
-      "summary": "Dans un entretien accordé à RPG Site, Konrad Tomaszkiewicz, directeur de The Blood of Dawnwalker, explique pourquoi son équipe a choisi un monde ouvert plus petit que celui de The…",
-      "tags": []
-    },
-    {
-      "title": "Un mois après la sortie de GTA 6, pourquoi Jason, Lucia et le Chapitre 4 divisent les joueurs ?",
-      "link": "https://www.jeuxvideo.com/news/2121961/un-mois-apres-la-sortie-de-gta-6-pourquoi-jason-lucia-et-le-chapitre-4-divisent-les-joueurs.htm",
-      "date": "2026-12-31T09:30:11.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179855/1798552301-6595-card.jpg",
-      "summary": "Plus d'un mois après le lancement de Grand Theft Auto VI, la lune de miel qui s'est organisée entre le titre de Rockstar et les joueurs cède la place aux premiers bilans…",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "Les 20 jeux indé les plus attendus de 2027, avec des pépites et des suites prometteuses",
-      "link": "https://www.gameblog.fr/jeu-video/ed/story/top-jeux-inde-plus-attendus-2027-729285?utm_source=RSS",
-      "date": "2026-12-31T09:30:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img//_6b328729d1304.jpg",
-      "summary": "La scène des jeux indé et AA devrait nous servir de belles productions l'année prochaine. Nous avons listé pour vous les 20 titres qu'il ne faudra pas louper, toutes plateformes…",
-      "tags": []
-    },
-    {
-      "title": "INNO3D GeForce RTX 5060 Ti 16GB iCHILL X3 20th Anniversary : une édition collector annoncée au CES 2027",
-      "link": "https://fr.ign.com/inno3d-geforce-rtx-5060-ti-16gb-ichill-x3-20th-anniversary/95138/inno3d-geforce-rtx-5060-ti-16gb-ichill-x3-20th-anniversary-une-edition-collector-annoncee-au-ces-202",
-      "date": "2026-12-31T09:08:42.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/inno3d-geforce-rtxtm-5060-ti-16gb-ichill-x3-image-de-referen_52gc.jpg",
-      "summary": "Vingt ans de refroidissement iCHILL.",
-      "tags": []
-    },
-    {
-      "title": "Steam : le calendrier des sorties de 2027, avec des jeux très attendus et une énorme exclusivité",
-      "link": "https://www.gameblog.fr/jeu-video/ed/story/steam-pc-calendrier-sorties-2027-729135?utm_source=RSS",
-      "date": "2026-12-31T09:00:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img/story/729135_6b2a975fba00f.jpg",
-      "summary": "À quelques encablures de 2027, voici la liste de tous les jeux confirmés pour une sortie Steam et PC l’année prochaine, avec bon nombre de jeux extrêmement attendus.",
-      "tags": []
-    },
-    {
-      "title": "Prime Video accueille un autre film issu de l'une des franchises les plus cultes du cinéma, c'est dispo",
-      "link": "https://www.gameblog.fr/jeu-video/ed/news/prime-video-accueille-jurassic-world-fallen-kingdom-729203?utm_source=RSS",
-      "date": "2026-12-31T08:30:00.000Z",
-      "sourceId": "gameblog",
-      "image": "https://cdn-uploads.gameblog.fr/img//_69eb5e6e81dce.jpg",
-      "summary": "Pour finir l’année 2026 en beauté, Prime Video accueille l’un des derniers films d’une des franchises les plus cultes de l’histoire du cinéma au sein de son catalogue.",
-      "tags": []
-    },
-    {
-      "title": "Mémoire cash - Diablo a 30 ans : comment Blizzard a transformé le clic en addiction et redessiné durablement le jeu de rôle",
-      "link": "https://www.gamekult.com/actualite/diablo-a-30-ans-comment-blizzard-a-transforme-le-clic-en-addiction-et-redessine-durablement-le-jeu-de-role-3050867613.html",
-      "date": "2026-12-31T08:00:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050867613/diablo-39c12376__800_800__427-0-1505-1080.jpg",
-      "summary": "Le 31 décembre 1996, Blizzard accouchait d’un monstre de pureté et d’addiction, transformant le jeu de rôle complexe en une chorégraphie macabre à un seul bouton. Retour sur…",
-      "tags": []
-    },
-    {
-      "title": "Final Fantasy 7 Revelation : 30 ans après, Tetsuya Nomura promet enfin de résoudre ce grand mystère",
-      "link": "https://www.jeuxvideo.com/news/2121863/final-fantasy-7-revelation-30-ans-apres-tetsuya-nomura-promet-enfin-de-resoudre-ce-grand-mystere.htm",
-      "date": "2026-12-31T07:40:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179848/1798475246-6022-card.jpg",
-      "summary": "Près de trente ans après la sortie du monument de Square Enix en 1997, Tetsuya Nomura confirme que la fin de Final Fantasy 7 Revelation viendra enfin lever le voile sur un «…",
-      "tags": []
-    },
-    {
-      "title": "La sélection jeu vidéo 2026 de la rédaction de Gamekult",
-      "link": "https://www.gamekult.com/actualite/la-selection-jeu-video-2026-de-la-redaction-de-gamekult-3050873665.html",
-      "date": "2026-12-31T07:00:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873665/la-selection-jeu-video-2026-de-la-redaction-de-gamekult-f8a4104f__800_800__529-0-1502-977.png",
-      "summary": "Vous connaissez désormais la tradition. Chaque 31 décembre, la rédaction de Gamekult s'offre un petit moment d'introspection sur l'année passée en faisant une rigoureuse sélection…",
-      "tags": []
-    },
-    {
-      "title": "Voici que l'industrie japonaise retient de 2026 (spoiler : c'est GTA 6)",
-      "link": "https://www.gamekult.com/actualite/voici-que-l-industrie-japonaise-retient-de-2026-spoiler-c-est-gta-6-3050873699.html",
-      "date": "2026-12-31T06:31:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873699/voici-que-l-industrie-japonaise-retient-de-2026-spoiler-c-est-gta-6-c6c0a1cc__800_800__1216-0-3379-2160.jpg",
-      "summary": "Dans le grand questionnaire de fin d'année de 4Gamer, lequel permet à de nombreux acteurs majeurs de l'industrie du jeu vidéo nippon, Rockstar rafle la mise et récupère des…",
-      "tags": []
-    },
-    {
-      "title": "Les jeux Nintendo que l'on attend sur Switch 2 en 2027",
-      "link": "https://www.jeuxvideo.com/news/2121922/les-jeux-nintendo-que-l-on-attend-sur-switch-2-en-2027.htm",
-      "date": "2026-12-31T06:05:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179855/1798550773-5582-card.jpeg",
-      "summary": "Avec 2026, ce sont les 18 premiers mois de la Switch 2 qui se termine. 2027 peut, alors, être pour elle l'année pivot avec éventuellement la sortie d'une \"vraie\" exclusivité…",
       "tags": []
     },
     {
@@ -794,33 +794,6 @@
       "sourceId": "mgbiz",
       "image": null,
       "summary": "Despite two big announcements for the mainline Witcher series this year, Kayleigh Partleton says this mobile spin-off stole the show.",
-      "tags": []
-    },
-    {
-      "title": "Dreams on a Pillow: \"Publishers and investors often see Palestine as a war zone with multiple risks\"",
-      "link": "https://www.pocketgamer.biz/dreams-on-a-pillows-rasheed-abueideh-publishers-and-investors-often-see-palestine-as-a-war-zone-with-multiple-risks/",
-      "date": "2026-12-30T12:00:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142452/90389/dreams-on-a-pillows-rasheed-abueideh_l660.jpg",
-      "summary": "Palestinian developer Rasheed Abueideh has spent almost a decade trying to bring a game about the Nakba to life and is now closer than ever to finishing it. Based in Nablus, the…",
-      "tags": []
-    },
-    {
-      "title": "LEGO's global games head Fredrik Löving to speak at PGC London",
-      "link": "https://www.pocketgamer.biz/fredrik-lving-to-speak-at-pgc-london/",
-      "date": "2026-12-30T11:30:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142867/90577/fredrik-loving-lego_l660.jpg",
-      "summary": "Fredrik L&ouml;ving, SVP and global head of LEGO GAME at the LEGO Group is joining the stellar speaker lineup at Pocket Gamer Connects London on January 18th and 19th. L&ouml;ving…",
-      "tags": []
-    },
-    {
-      "title": "Company Spotlight: Impulse Media Hub",
-      "link": "https://www.pocketgamer.biz/company-spotlight-impulse-media-hub/",
-      "date": "2026-12-30T09:00:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142854/90570/impulse-media-hub-logo_l660.jpg",
-      "summary": "Company Name Impulse Media Hub ... [ MORE ]",
       "tags": []
     },
     {
