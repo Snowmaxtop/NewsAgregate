@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:57:04.042Z",
+  "generatedAt": "2027-01-01T21:09:24.957Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -21,8 +21,8 @@
       "status": "ok",
       "url": "https://fr.ign.com/feed.xml",
       "items": 40,
-      "newest": "2027-01-01T10:46:12.000Z",
-      "kept": 11
+      "newest": "2027-01-01T20:30:52.000Z",
+      "kept": 5
     },
     "gamedev": {
       "status": "ok",
@@ -42,8 +42,8 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2027-01-01T11:50:09.000Z",
-      "kept": 14
+      "newest": "2027-01-01T19:10:09.000Z",
+      "kept": 10
     },
     "gameblog": {
       "status": "ok",
@@ -57,27 +57,27 @@
       "url": "https://www.gamekult.com/feed.xml",
       "items": 50,
       "newest": "2027-01-01T08:00:00.000Z",
-      "kept": 5
+      "kept": 3
     },
     "kotaku": {
       "status": "ok",
       "url": "https://kotaku.com/feed",
       "items": 20,
       "newest": "2026-12-31T19:00:14.000Z",
-      "kept": 6
+      "kept": 0
     },
     "pcgamer": {
       "status": "ok",
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
-      "newest": "2026-12-31T22:00:00.000Z",
-      "kept": 4
+      "newest": "2027-01-01T18:00:00.000Z",
+      "kept": 7
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2027-01-01T11:00:21.000Z",
+      "newest": "2027-01-01T21:00:21.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -92,14 +92,14 @@
       "url": "https://www.pocketgamer.biz/rss/",
       "items": 50,
       "newest": "2027-01-01T10:00:00.000Z",
-      "kept": 8
+      "kept": 5
     },
     "mgbiz": {
       "status": "ok",
       "url": "https://mobilegamer.biz/feed/",
       "items": 10,
       "newest": "2026-12-31T10:07:27.000Z",
-      "kept": 2
+      "kept": 1
     },
     "gdco": {
       "status": "stale",
@@ -117,6 +117,190 @@
     }
   },
   "articles": [
+    {
+      "title": "8 New TV Shows to Watch This Weekend on Netflix, Paramount, and Peacock (January 1 – 3)",
+      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3/",
+      "date": "2027-01-01T21:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thetwin_001-d0db53cfe3758154f1d086a36ec059d6.png",
+      "summary": "In this week's TV column, there's an intriguing doppelganger thriller, the return of a beloved police procedural, and more.",
+      "tags": []
+    },
+    {
+      "title": "Les sorties jeux vidéo qui vont rythmer janvier 2027",
+      "link": "https://fr.ign.com/stranger-than-heaven/95137/les-sorties-jeux-video-qui-vont-rythmer-janvier-2027",
+      "date": "2027-01-01T20:30:52.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/sortie-janvier-27_p59h.jpg",
+      "summary": "On espère que vous avez gardez vos sous de Noël, car l’année commence très fort !",
+      "tags": []
+    },
+    {
+      "title": "Les sorties jeux vidéo qui vont rythmer janvier 2027",
+      "link": "https://fr.ign.com/until-dawn-2/95161/les-sorties-jeux-video-qui-vont-rythmer-janvier-2027",
+      "date": "2027-01-01T20:29:52.000Z",
+      "sourceId": "ign",
+      "image": "https://sm.ign.com/ign_fr/screenshot/default/sortie-janvier-27_p59h.jpg",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "GTA 6 : Rockstar oublie un vrai autocollant et un numéro de téléphone réel dans les bus du jeu",
+      "link": "https://www.jeuxvideo.com/news/2122096/gta-6-rockstar-oublie-un-vrai-autocollant-et-un-numero-de-telephone-reel-dans-les-bus-du-jeu.htm",
+      "date": "2027-01-01T19:10:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179864/1798635261-7117-card.jpeg",
+      "summary": "Alors que GTA 6 est passé au peigne fin par les joueurs, un détail pour le moins inattendu vient de ressurgir dans les transports en commun de Vice City. Un véritable autocollant…",
+      "tags": []
+    },
+    {
+      "title": "3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces",
+      "link": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
+      "date": "2027-01-01T19:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23055440/image_w1280__1_.jpg",
+      "summary": "A time-traveling hitman, a city-leveling monster, and a hungry UFO: stream these three sci-fi masterpieces on Netflix in January 2027.",
+      "tags": []
+    },
+    {
+      "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+      "link": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+      "date": "2027-01-01T18:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/7ppznTWShN7JvCshMWCZ4G-1920-80.jpg",
+      "summary": "Place your bets.",
+      "tags": []
+    },
+    {
+      "title": "It's happening! Skyblivion finally has a release date",
+      "link": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+      "date": "2027-01-01T17:50:25.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-1920-80.jpg",
+      "summary": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "« Les gens dépensent plus dans les cartes (Pokémon) que dans leur santé » : ce dentiste accepte une nouvelle sorte de monnaie",
+      "link": "https://www.jeuxvideo.com/news/2122082/les-gens-depensent-plus-dans-les-cartes-pokemon-que-dans-leur-sante-ce-dentiste-accepte-une-nouvelle-sorte-de-monnaie.htm",
+      "date": "2027-01-01T17:45:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179864/1798636185-2204-card.jpg",
+      "summary": "À Puebla, au Mexique, la clinique dentaire Smile Clinik accepte désormais les cartes Pokémon pour régler l'ensemble des soins courants ou une partie. Imaginée par un praticien…",
+      "tags": []
+    },
+    {
+      "title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+      "link": "https://www.polygon.com/public-domain-list-2027/",
+      "date": "2027-01-01T17:00:22.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dracula_-prince-of-darkness-1966-original-trailer-hd-1080p-2-10-screenshot.jpg",
+      "summary": "Discover the movies, books, and characters entering the U.S. public domain in 2027, including the 1931 films Dracula and Frankenstein.",
+      "tags": []
+    },
+    {
+      "title": "« Nous n'avons jamais envisagé la Game-Key Card»  Pour Michael Yum, CEO d'un grand studio, « personne n'aime » la nouvelle politique de Nintendo",
+      "link": "https://www.jeuxvideo.com/news/2122017/nous-n-avons-jamais-envisage-la-game-key-card-pour-michael-yum-ceo-d-un-grand-studio-personne-n-aime-la-nouvelle-politique-de-nintendo.htm",
+      "date": "2027-01-01T16:15:07.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179856/1798557617-9208-card.jpeg",
+      "summary": "Alors que les Game-Key Cards se multiplient dans les boîtes de jeux Nintendo Switch 2, l'éditeur indépendant PM Studios prend le contre-pied. En plus de refuser ce format, son…",
+      "tags": []
+    },
+    {
+      "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
+      "link": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
+      "date": "2027-01-01T16:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/peter-claffey-dexter-sol-ansell-1.jpg",
+      "summary": "From epic fantasy adventures to ambitious sci-fi dramas, these are the 10 best science fiction and fantasy TV shows of 2026, ranked.",
+      "tags": []
+    },
+    {
+      "title": "Recettes Disney Dreamlight Valley : quels sont les plats les plus faciles qui rapportent le plus d'énergie ?",
+      "link": "https://www.jeuxvideo.com/news/2122123/recettes-disney-dreamlight-valley-quels-sont-les-plats-les-plus-faciles-qui-rapportent-le-plus-d-energie.htm",
+      "date": "2027-01-01T16:00:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179864/1798641486-5790-card.jpg",
+      "summary": "Débuter dans Disney Dreamlight Valley peut être périlleux, surtout face au nombre de recettes disponibles dans le jeu. Si vous souhaitez savoir quelles recettes rapportent le plus…",
+      "tags": []
+    },
+    {
+      "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+      "link": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+      "date": "2027-01-01T15:57:33.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/aCn6GEeP9i6YWCxnXTRRcG-1920-80.jpg",
+      "summary": "Number six will ASTONISH you. Just kidding, it's Bloodborne.",
+      "tags": []
+    },
+    {
+      "title": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
+      "link": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+      "date": "2027-01-01T15:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/onslaught-4.jpg",
+      "summary": "Director Adam Wingard's most recent horror-thriller may still find its footing.",
+      "tags": []
+    },
+    {
+      "title": "Empreintes grasses, cernes sous les yeux, déformations : les détails les plus fous découverts par les joueurs dans GTA 6",
+      "link": "https://www.jeuxvideo.com/news/2122023/empreintes-grasses-cernes-sous-les-yeux-deformations-les-details-les-plus-fous-decouverts-par-les-joueurs-dans-gta-6.htm",
+      "date": "2027-01-01T15:00:09.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179864/1798636452-1258-card.jpg",
+      "summary": "Plus d'un mois après la sortie de Grand Theft Auto VI, la communauté continue d'examiner de près les rues de Leonida. Des reflets sur un écran aux réactions imprévues de la faune…",
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
+      "link": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+      "date": "2027-01-01T15:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/D9EWzuXeFckn2c45DkaLpW-1920-80.jpg",
+      "summary": "Run a restaurant, become a priestess, and restore ships from the bottom of the sea. It's sims all the way down this month.",
+      "tags": []
+    },
+    {
+      "title": "How to Join the Vindictus: Defying Fate Open Beta Test",
+      "link": "https://www.polygon.com/vindictus-defying-fate-open-beta-details/",
+      "date": "2027-01-01T14:30:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2027/01/untitled-design---2027-01-01t125655-077-97704529765738f8c43708ab9c2e03c3.jpg",
+      "summary": "PC and PS5 players can dive into Vindictus: Defying Fate via its open beta test, starting on January 6, 2027.",
+      "tags": []
+    },
+    {
+      "title": "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
+      "link": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
+      "date": "2027-01-01T14:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bg3-love.jpg",
+      "summary": "Romantic Pursuits lets you share a bedroll with your Baldur’s Gate 3 partner during long rests, with approval checks and new companion lines.",
+      "tags": []
+    },
+    {
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "date": "2027-01-01T14:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
+      "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
+      "tags": []
+    },
+    {
+      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+      "link": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+      "date": "2027-01-01T14:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/CNzRgn74H9QnrYLSYCKvyA-1920-80.png",
+      "summary": "Josh is going off on one about MUDs again, lads.",
+      "tags": []
+    },
     {
       "title": "Nintendo Switch 2 : moins de 7€ pour ce jeu noté 18/20 et destiné aux fans de Rogue Like",
       "link": "https://www.jeuxvideo.com/news/2121879/nintendo-switch-2-moins-de-7-pour-ce-jeu-note-18-20-et-destine-aux-fans-de-rogue-like.htm",
@@ -136,7 +320,7 @@
       "tags": []
     },
     {
-      "title": "Metro 2039 Cinematic Trailer Breakdown",
+      "title": "Metro 2039 - Le trailer cinématique décortiqué",
       "link": "https://fr.ign.com/metro-2039/95158/metro-2039-cinematic-trailer-breakdown",
       "date": "2027-01-01T10:46:12.000Z",
       "sourceId": "ign",
@@ -370,24 +554,6 @@
       "tags": []
     },
     {
-      "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
-      "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
-      "date": "2026-12-31T22:05:32.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg",
-      "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
-      "tags": []
-    },
-    {
-      "title": "The Video Games We Played the Most in 2026",
-      "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
-      "date": "2026-12-31T22:00:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
-      "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
-      "tags": []
-    },
-    {
       "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
       "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
       "date": "2026-12-31T22:00:00.000Z",
@@ -406,313 +572,12 @@
       "tags": []
     },
     {
-      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-      "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-      "date": "2026-12-31T20:43:37.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-1920-80.jpg",
-      "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
-      "tags": []
-    },
-    {
-      "title": "Une fonctionnalité géniale de GTA 6 online vient peut-être de se dévoiler suite à cette découverte de joueurs",
-      "link": "https://www.jeuxvideo.com/news/2121935/une-fonctionnalite-geniale-de-gta-6-online-vient-peut-etre-de-se-devoiler-suite-a-cette-decouverte-de-joueurs.htm",
-      "date": "2026-12-31T20:40:10.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179854/1798544134-669-card.jpg",
-      "summary": "En treize ans de développement, il y a des fonctionnalités qui sont forcément mises de côté. C’est ce qu’un joueur a d’abord cru en découvrant un détail bien planqué sur l'immense…",
-      "tags": []
-    },
-    {
-      "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
-      "link": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
-      "date": "2026-12-31T20:30:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24285183/Witcher_3_Ciri.png",
-      "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
-      "tags": []
-    },
-    {
-      "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
-      "link": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
-      "date": "2026-12-31T19:30:22.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9374271/tribbles.jpg",
-      "summary": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever.",
-      "tags": []
-    },
-    {
-      "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-      "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-      "date": "2026-12-31T19:25:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
-      "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
-      "tags": []
-    },
-    {
-      "title": "Fable : si vous faites n'importe quoi avec vos partenaires, vous le payerez très cher",
-      "link": "https://www.jeuxvideo.com/news/2122100/fable-si-vous-faites-n-importe-quoi-avec-vos-partenaires-vous-le-payerez-tres-cher.htm",
-      "date": "2026-12-31T19:10:08.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179863/1798633012-103-card.jpg",
-      "summary": "Si vous comptiez profiter de votre retour en Albion pour multiplier les conquêtes amoureuses, vous feriez bien de prendre quelques précautions. Les développeurs de Fable ont donné…",
-      "tags": []
-    },
-    {
-      "title": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
-      "link": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
-      "date": "2026-12-31T19:00:14.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg",
-      "summary": "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta",
-      "tags": []
-    },
-    {
-      "title": "They KEEP asking him to say this...",
-      "link": "https://www.polygon.com/video/they-keep-asking-him-to-say-this/",
-      "date": "2026-12-31T18:41:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/they-keep-asking-him-to-say-this-7ad18d9a990d64f883ec3ab8647c377c.png",
-      "summary": "It's a good line.",
-      "tags": []
-    },
-    {
-      "title": "The Next Evolution in Laptop Tech Starts With Your Screen",
-      "link": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/",
-      "date": "2026-12-31T18:30:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/asus-rog-4-9b9031eeb651ffa60dd75845d1e7555f.jpg",
-      "summary": "ASUS ROG’s evolving Nebula display technology and Zephyrus G14 and G16 make the case for a more complete kind of performance.",
-      "tags": []
-    },
-    {
-      "title": "Beyond the Dark: Nightwatch – Une expérience coopérative aussi originale que frustrante",
-      "link": "https://fr.ign.com/beyond-the-dark-nightwatch/95155/beyond-the-dark-nightwatch-une-experience-cooperative-aussi-originale-que-frustrante",
-      "date": "2026-12-31T18:23:13.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/cover/b/beyond-the/beyond-the-dark-nightwatch_m1w7.jpg",
-      "summary": "Vite cache toi ! Même si ça sert à rien On retrouve souvent un point commun entre les jeux les plus marquants de ces dernières années, il s’agit d’un certain jusqu’au boutisme…",
-      "tags": []
-    },
-    {
-      "title": "GTA 6&#8216;s Podcasts Are A Nightmare, And I Need More Of Them",
-      "link": "https://kotaku.com/gta-6s-podcasts-are-a-nightmare-and-i-need-more-of-them-2001014879",
-      "date": "2026-12-31T18:00:11.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/GTA-6-Lucia-Headphones-1280x720.jpg",
-      "summary": "Rockstar has outdone itself",
-      "tags": []
-    },
-    {
-      "title": "On a testé les voitures de GTA 6 en vrai",
-      "link": "https://www.jeuxvideo.com/news/2121895/on-a-teste-les-voitures-de-gta-6-en-vrai.htm",
-      "date": "2026-12-31T17:45:07.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179854/1798541481-360-card.jpg",
-      "summary": "Vous n'êtes pas sans savoir que les voitures de GTA 6 sont toutes inspirées de véritables modèles. Que donnent ces bolides emblématique sur la route ? C'est la question à laquelle…",
-      "tags": []
-    },
-    {
-      "title": "Quelles nouveautés pour bien commencer l’année ? – Nos reco sorties manga Janvier 2027",
-      "link": "https://fr.ign.com/mangas/95152/quelles-nouveautes-pour-bien-commencer-lannee-nos-reco-sorties-manga-janvier-2027",
-      "date": "2026-12-31T17:33:43.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/sorties-jan27-une_8u73.jpg",
-      "summary": "Nouvelle résolution : agrandir sa collection. On débute la nouvelle année par un premier tour des nouveautés à venir pour le mois de janvier.",
-      "tags": []
-    },
-    {
-      "title": "Les Reco nouveautés manga d'IGN France – Janvier 2027",
-      "link": "https://fr.ign.com/mangas/95154/les-reco-nouveautes-manga-dign-france-janvier-2027",
-      "date": "2026-12-31T17:32:46.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/71wtfkygeql-sl1108_g3f1.jpg",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 Standout Vehicles",
-      "link": "https://fr.ign.com/grand-theft-auto-6/95150/gta-6-standout-vehicles",
-      "date": "2026-12-31T17:30:18.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/gallery/g/gta-6-stan/gta-6-standout-vehicles_va6p.jpg",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Les joueurs de GTA 6 pensent que Rockstar compte les laisser réduire l'effet vignette via une option",
-      "link": "https://fr.ign.com/grand-theft-auto-6/95149/les-joueurs-de-gta-6-pensent-que-rockstar-compte-les-laisser-reduire-leffet-vignette-via-une-option",
-      "date": "2026-12-31T17:30:18.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/w/why-gta-6-/why-gta-6-players-believe-rockstar-will-soon-add-an-options_h5t3.jpg",
-      "summary": "Marche à l&#x27;ombre.",
-      "tags": []
-    },
-    {
-      "title": "Avant Final Fantasy VII Remake, Tetsuya Nomura avait déjà essuyé un premier échec de remake du jeu de 1997",
-      "link": "https://www.gamekult.com/actualite/avant-final-fantasy-vii-remake-tetsuya-nomura-avait-deja-essuye-un-premier-echec-de-remake-du-jeu-de-1997-3050873710.html",
-      "date": "2026-12-31T17:02:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873710/avant-final-fantasy-vii-remake-tetsuya-nomura-avait-deja-essuye-un-premier-echec-de-remake-du-jeu-de-1997-e5e6419f__800_800__871-0-3033-2160.jpg",
-      "summary": "Première nouvelle : auprès de Game Informer, le directeur créatif de Square Enix raconte qu'une première tentative de remake de Final Fantasy VII a existé plusieurs années avant…",
-      "tags": []
-    },
-    {
-      "title": "Zack Zwiezen&#8217;s Top 10 Games Of 2026",
-      "link": "https://kotaku.com/zack-zwiezens-top-10-games-of-2026-2001014869",
-      "date": "2026-12-31T17:00:31.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/Top-art-ZZ-top-10-1280x720.jpg",
-      "summary": "This is the first year in a bit that made me want to break my own rules and pick 20 games",
-      "tags": []
-    },
-    {
-      "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
-      "link": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-      "date": "2026-12-31T17:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg",
-      "summary": "We haven't seen the mass migration to Linux that many expected.",
-      "tags": []
-    },
-    {
-      "title": "Les fans de GTA 6 pensent que Rockstar a discrètement rendu la mécanique de relation plus difficile avec le dernier patch",
-      "link": "https://fr.ign.com/grand-theft-auto-6/95151/les-fans-de-gta-6-pensent-que-rockstar-a-discretement-rendu-la-mecanique-de-relation-plus-difficile",
-      "date": "2026-12-31T16:50:00.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/news/g/gta-6-fans/gta-6-fans-believe-rockstar-quietly-made-it-harder-to-mainta_uzd3.jpg",
-      "summary": "Amour vache.",
-      "tags": [
-        "patch"
-      ]
-    },
-    {
-      "title": "Jouer aux jeux vidéo est \"la définition même du temps perdu\", voilà ce que pense cet acteur de GTA 6",
-      "link": "https://www.jeuxvideo.com/news/2121918/jouer-aux-jeux-video-est-la-definition-meme-du-temps-perdu-voila-ce-que-pense-cet-acteur-de-gta-6.htm",
-      "date": "2026-12-31T16:15:10.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179854/1798540108-2646-card.jpg",
-      "summary": "Les propos de Michael Jai White, interprète de Kordell Grant, l'un des antagonistes de Grand Theft Auto VI, ont déclenché une vive réactionces derniers jours. Lors d'un entretien…",
-      "tags": []
-    },
-    {
-      "title": "Il a créé Roller Coaster Tycoon TOUT SEUL, c'est un magicien du code",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2122088/il-a-cree-roller-coaster-tycoon-tout-seul-c-est-un-magicien-du-code.htm",
-      "date": "2026-12-31T16:07:06.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179863/1798626130-8554-card.jpg",
-      "summary": "Sorti en 1999, RollerCoaster Tycoon a marqué toute une génération de joueurs en leur permettant de construire et de gérer leur propre parc d'attractions.",
-      "tags": []
-    },
-    {
-      "title": "La Chine va sortir son Pokémon et ça va être ZINZIN",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2122086/la-chine-va-sortir-son-pokemon-et-ca-va-etre-zinzin.htm",
-      "date": "2026-12-31T16:05:40.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179863/1798625533-1292-card.jpg",
-      "summary": "Avec son univers coloré et ses créatures à collectionner, Roco Kingdom s'attaque à un genre que Pokémon domine depuis près de trois décennies.",
-      "tags": []
-    },
-    {
-      "title": "Des graphismes magnifiques avec une méthode UNIQUE",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2122084/des-graphismes-magnifiques-avec-une-methode-unique.htm",
-      "date": "2026-12-31T16:03:00.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179863/1798625349-5950-card.jpg",
-      "summary": "Utilisé depuis les débuts de l'informatique, l'ASCII inspire aujourd'hui une nouvelle génération de développeurs qui transforment de simples caractères en véritables univers…",
-      "tags": []
-    },
-    {
-      "title": "The Best Video Game Moments Of 2026",
-      "link": "https://kotaku.com/the-best-video-game-moments-of-2026-2001014918",
-      "date": "2026-12-31T16:00:39.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/best-moments-1280x723.jpg",
-      "summary": "From big narrative reveals to little mechanical moments, here are some of our favorite moments in games this year",
-      "tags": []
-    },
-    {
-      "title": "Disney Dreamlight Valley : Dalmatiens, prince charmant, Là-haut... Quelles sont les nouveautés attendues pour l'année 2027 ?",
-      "link": "https://www.jeuxvideo.com/news/2122024/disney-dreamlight-valley-dalmatiens-prince-charmant-la-haut-quelles-sont-les-nouveautes-attendues-pour-l-annee-2027.htm",
-      "date": "2026-12-31T16:00:11.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179856/1798559649-5601-card.jpg",
-      "summary": "Après une fin d'année 2026 particulièrement riche dans Disney Dreamlight Valley avec la sortie de l'extension The Keepsake Sea et l'arrivée très attendue de Lilo, Gameloft prépare…",
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "title": "20 films d'animation qui ont fait 2026, jusqu'au meilleur",
-      "link": "https://fr.ign.com/hoppers/95145/20-films-danimation-qui-ont-fait-2026-jusquau-meilleur",
-      "date": "2026-12-31T15:51:15.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/20261231-163128_6p3k.jpg",
-      "summary": "Vivifiante de la France jusqu&#x27;à l&#x27;Asie, un au revoir par le menu à l&#x27;animation qui a ponctué cette année. Ils ont ponctué l’année et on vous les recommande…",
-      "tags": []
-    },
-    {
-      "title": "20 films d'animation qui ont fait 2026, jusqu'au meilleur",
-      "link": "https://fr.ign.com/entertainment/95136/20-films-danimation-qui-ont-fait-2026-jusquau-meilleur",
-      "date": "2026-12-31T15:51:15.000Z",
-      "sourceId": "ign",
-      "image": "https://sm.ign.com/ign_fr/screenshot/default/20261231-163128_6p3k.jpg",
-      "summary": "La France et le Japon au top. Ils ont ponctué l’année et on vous les recommande (presque) tous, voici notre sélection ultime des films d&#x27;animation de l&#x27;année.",
-      "tags": []
-    },
-    {
-      "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
-      "link": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
-      "date": "2026-12-31T15:15:46.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/08/playstation-1280x731.jpg",
-      "summary": "The PlayStation 5 maker is demanding a prompt refund while an appeal is underway",
-      "tags": []
-    },
-    {
       "title": "PocketGamer.biz's Mobile Games of the Year: Pixel Flow, Warhammer Survivors, Pokémon Champions, Where Winds Meet",
       "link": "https://www.pocketgamer.biz/pocketgamerbizs-mobile-goty-warhammer-survivors-pokmon-champions-pixel-flow-where-winds-meet/",
       "date": "2026-12-31T15:00:00.000Z",
       "sourceId": "pgbiz",
       "image": "https://media.pocketgamer.biz/images/142973/90669/games-of-the-year-2026_l660.jpg",
       "summary": "Another year draws to a close and 2026 has introduced a host of new mobile games to discuss. Here, the PocketGamer.biz team shares their favourite mobile game of the year and…",
-      "tags": []
-    },
-    {
-      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
-      "link": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
-      "date": "2026-12-31T14:55:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/x6EatFWmjAmi5DqFQcQDQG-1920-80.jpg",
-      "summary": "We do the weird stuff.",
-      "tags": []
-    },
-    {
-      "title": "Roblox, un endroit sûr pour les mineurs ? Cette plainte marque un tournant majeur et parle des conséquences sur les joueurs",
-      "link": "https://www.jeuxvideo.com/news/2122228/roblox-un-endroit-sur-pour-les-mineurs-cette-plainte-marque-un-tournant-majeur-et-parle-des-consequences-sur-les-joueurs.htm",
-      "date": "2026-12-31T14:40:00.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179873/1798726949-5314-card.jpg",
-      "summary": "Roblox est dans le collimateur de la FTC, le gendarme américain du commerce. Une plainte fédérale qui marque un tournant après des centaines de recours aux États-Unis contre la…",
-      "tags": []
-    },
-    {
-      "title": "Le PlayStation Plus passe déjà à l'heure de 2027 : Ghost of Yōtei Legends et Kena : Bridge of Spirits pour commencer l'année",
-      "link": "https://www.gamekult.com/actualite/le-playstation-plus-passe-deja-a-l-heure-de-2027-ghost-of-yotei-legends-et-kena-bridge-of-spirits-pour-commencer-l-annee-3050873708.html",
-      "date": "2026-12-31T14:15:00.000Z",
-      "sourceId": "gamekult",
-      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873708/ps-c7ad56d1__800_800__651-137-1594-1080.jpg",
-      "summary": "Allez, un dernier petit communiqué de PlayStation pour cette année, histoire d'annoncer la liste des jeux PlayStation Plus de janvier 2027. Contrairement aux habitudes, ce sont…",
-      "tags": []
-    },
-    {
-      "title": "The 7 Best Zelda Games To Play After Finishing The Ocarina Of Time Remake",
-      "link": "https://kotaku.com/the-7-best-zelda-games-to-play-after-finishing-the-ocarina-of-time-remake-2001001935",
-      "date": "2026-12-31T14:00:31.000Z",
-      "sourceId": "kotaku",
-      "image": "https://kotaku.com/app/uploads/2026/12/zelda-games.jpg",
-      "summary": "Hey, listen!",
       "tags": []
     },
     {
@@ -758,42 +623,6 @@
       "sourceId": "gamefile",
       "image": "https://substackcdn.com/image/fetch/$s_!rPtL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2212e2af-5e02-4828-b129-72c32259436a_3128x1764.png",
       "summary": "I had a couple of questions for the science-loving YouTube superstar, ahead of his new Netflix show and video game. My kids had more.",
-      "tags": []
-    },
-    {
-      "title": "Amir Satvat: Games industry layoffs could hit 20,000 in 2027",
-      "link": "https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/",
-      "date": "2026-12-30T15:38:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/141186/90664/amir-satvat-gamescom-2026_l660.jpg",
-      "summary": "The games industry could be hit with as many as 20,000 layoffs in 2027, according to a new prediction by Always Supporting the Games Community (ASGC) founder Amir Satvat. ASGC has…",
-      "tags": []
-    },
-    {
-      "title": "Mobile studio ActionFit secures $3.8m to develop AI tools",
-      "link": "https://www.pocketgamer.biz/mobile-studio-actionfit-secures-38m-to-develop-ai-tools/",
-      "date": "2026-12-30T15:36:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142959/90665/actionfit_l660.jpg",
-      "summary": "South Korean mobile studio ActionFit has secured ₩5 billion (approximately $3.8 million) in government research and development funding to develop AI tools that analyse and…",
-      "tags": []
-    },
-    {
-      "title": "Isa Muhammad's top stories of 2026: EA joins Savvy Entertainment, Brian Ward's exit, Syria's first steps and more",
-      "link": "https://www.pocketgamer.biz/isa-muhammads-top-stories-of-2026-ea-joins-savvy-entertainment-brian-wards-exit-the-esports-world-cup-and-more/",
-      "date": "2026-12-30T15:34:00.000Z",
-      "sourceId": "pgbiz",
-      "image": "https://media.pocketgamer.biz/images/142736/90513/isa-muhammads-top-stories-of-2026_l660.jpg",
-      "summary": "Regular readers and podcast listeners will be used to the PocketGamer.biz team's usual Week in Views roundups, but as the year draws to a close, it's time to take a deeper look at…",
-      "tags": []
-    },
-    {
-      "title": "Games of the year: Reigns: The Witcher",
-      "link": "https://mobilegamer.biz/games-of-the-year-reigns-the-witcher/",
-      "date": "2026-12-30T15:17:45.000Z",
-      "sourceId": "mgbiz",
-      "image": null,
-      "summary": "Despite two big announcements for the mainline Witcher series this year, Kayleigh Partleton says this mobile spin-off stole the show.",
       "tags": []
     },
     {
