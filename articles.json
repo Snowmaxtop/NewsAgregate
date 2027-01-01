@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:57:34.665Z",
+  "generatedAt": "2027-01-01T05:39:56.932Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -9,7 +9,7 @@
     "gamekult": "ok",
     "kotaku": "ok",
     "pcgamer": "ok",
-    "polygon": "ok",
+    "polygon": "fail",
     "gamefile": "ok",
     "pgbiz": "ok",
     "mgbiz": "ok",
@@ -56,8 +56,8 @@
       "status": "ok",
       "url": "https://www.gamekult.com/feed.xml",
       "items": 50,
-      "newest": "2026-12-31T17:02:00.000Z",
-      "kept": 8
+      "newest": "2027-01-01T05:00:00.000Z",
+      "kept": 9
     },
     "kotaku": {
       "status": "ok",
@@ -71,14 +71,12 @@
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
       "newest": "2026-12-31T22:00:00.000Z",
-      "kept": 6
+      "kept": 5
     },
     "polygon": {
-      "status": "ok",
-      "url": "https://www.polygon.com/rss/index.xml",
-      "items": 10,
-      "newest": "2026-12-31T22:05:32.000Z",
-      "kept": 10
+      "status": "fail",
+      "error": "fetch failed",
+      "kept": 0
     },
     "gamefile": {
       "status": "ok",
@@ -118,30 +116,21 @@
   },
   "articles": [
     {
+      "title": "Mémoire cash - The Raiden Project : l'intrus en 2D qui s'est glissé dans le catalogue de lancement de la PlayStation",
+      "link": "https://www.gamekult.com/actualite/the-raiden-project-l-intrus-en-2d-qui-s-est-glisse-dans-le-catalogue-de-lancement-de-la-playstation-3050873681.html",
+      "date": "2027-01-01T05:00:00.000Z",
+      "sourceId": "gamekult",
+      "image": "https://cdn.gamekult.com/optim/images/news/30/3050873681/memoire-the-raiden-project-ab9e09dd__800_800__247-0-967-720.jpg",
+      "summary": "Porte d'entrée vers le jeu vidéo en 3D, la PlayStation a pu compter sur un certain nombre de titres emblématiques le jour de son lancement. La liste varie en fonction des régions…",
+      "tags": []
+    },
+    {
       "title": "Bryant Francis' top 10 games of 2026",
       "link": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
       "date": "2026-12-31T23:19:25.000Z",
       "sourceId": "gamedev",
       "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt14383ef1aa57adbc/6b36e2ef0fe72b2c6fd0b074/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg?width=720&quality=80&disable=upscale",
       "summary": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
-      "tags": []
-    },
-    {
-      "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
-      "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
-      "date": "2026-12-31T22:05:32.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg",
-      "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
-      "tags": []
-    },
-    {
-      "title": "The Video Games We Played the Most in 2026",
-      "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
-      "date": "2026-12-31T22:00:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
-      "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
       "tags": []
     },
     {
@@ -181,33 +170,6 @@
       "tags": []
     },
     {
-      "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
-      "link": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
-      "date": "2026-12-31T20:30:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24285183/Witcher_3_Ciri.png",
-      "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
-      "tags": []
-    },
-    {
-      "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
-      "link": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
-      "date": "2026-12-31T19:30:22.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9374271/tribbles.jpg",
-      "summary": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever.",
-      "tags": []
-    },
-    {
-      "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-      "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-      "date": "2026-12-31T19:25:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
-      "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
-      "tags": []
-    },
-    {
       "title": "Fable : si vous faites n'importe quoi avec vos partenaires, vous le payerez très cher",
       "link": "https://www.jeuxvideo.com/news/2122100/fable-si-vous-faites-n-importe-quoi-avec-vos-partenaires-vous-le-payerez-tres-cher.htm",
       "date": "2026-12-31T19:10:08.000Z",
@@ -226,30 +188,12 @@
       "tags": []
     },
     {
-      "title": "They KEEP asking him to say this...",
-      "link": "https://www.polygon.com/video/they-keep-asking-him-to-say-this/",
-      "date": "2026-12-31T18:41:18.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/they-keep-asking-him-to-say-this-7ad18d9a990d64f883ec3ab8647c377c.png",
-      "summary": "It's a good line.",
-      "tags": []
-    },
-    {
       "title": "Beyond the Dark: Nightwatch – Une expérience coopérative aussi originale que frustrante",
       "link": "https://fr.ign.com/beyond-the-dark-nightwatch/95155/beyond-the-dark-nightwatch-une-experience-cooperative-aussi-originale-que-frustrante",
       "date": "2026-12-31T18:23:13.000Z",
       "sourceId": "ign",
       "image": "https://sm.ign.com/ign_fr/cover/b/beyond-the/beyond-the-dark-nightwatch_m1w7.jpg",
       "summary": "Vite cache toi ! Même si ça sert à rien On retrouve souvent un point commun entre les jeux les plus marquants de ces dernières années, il s’agit d’un certain jusqu’au boutisme…",
-      "tags": []
-    },
-    {
-      "title": "10 Worst Movies of 2026, According to Metacritic",
-      "link": "https://www.polygon.com/worst-movies-2026-metacritic/",
-      "date": "2026-12-31T18:00:21.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/runner_3_3000.jpg",
-      "summary": "Too many of us are invested in ending the year with a bang. Let's try a whimper instead: the worst movies of 2026, according to Metacritic.",
       "tags": []
     },
     {
@@ -289,15 +233,6 @@
       "tags": []
     },
     {
-      "title": "What Can We Learn From the State of Video Games in 2026? Nothing!",
-      "link": "https://www.polygon.com/video-game-industry-2026-analysis/",
-      "date": "2026-12-31T17:30:20.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/highguard-review-header.jpg",
-      "summary": "A complicated year for video games made it hard to figure out what's working and what's not in a troubled industry.",
-      "tags": []
-    },
-    {
       "title": "GTA 6 Standout Vehicles",
       "link": "https://fr.ign.com/grand-theft-auto-6/95150/gta-6-standout-vehicles",
       "date": "2026-12-31T17:30:18.000Z",
@@ -313,15 +248,6 @@
       "sourceId": "ign",
       "image": "https://sm.ign.com/ign_fr/news/w/why-gta-6-/why-gta-6-players-believe-rockstar-will-soon-add-an-options_h5t3.jpg",
       "summary": "Marche à l&#x27;ombre.",
-      "tags": []
-    },
-    {
-      "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
-      "link": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/",
-      "date": "2026-12-31T17:14:15.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg",
-      "summary": "GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet",
       "tags": []
     },
     {
@@ -369,15 +295,6 @@
       "sourceId": "jv",
       "image": "https://image.jeuxvideo.com/medias-lg/179854/1798540108-2646-card.jpg",
       "summary": "Les propos de Michael Jai White, interprète de Kordell Grant, l'un des antagonistes de Grand Theft Auto VI, ont déclenché une vive réactionces derniers jours. Lors d'un entretien…",
-      "tags": []
-    },
-    {
-      "title": "Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time",
-      "link": "https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/",
-      "date": "2026-12-31T16:13:46.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/payday-3-keyart.jpg",
-      "summary": "The Epic Games Store has a selection of free PC games that changes every week. The latest free offering will be available until Jan. 7.",
       "tags": []
     },
     {
@@ -832,15 +749,6 @@
       "sourceId": "jv",
       "image": "https://image.jeuxvideo.com/medias-lg/179855/1798550773-5582-card.jpeg",
       "summary": "Avec 2026, ce sont les 18 premiers mois de la Switch 2 qui se termine. 2027 peut, alors, être pour elle l'année pivot avec éventuellement la sortie d'une \"vraie\" exclusivité…",
-      "tags": []
-    },
-    {
-      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
-      "link": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
-      "date": "2026-12-31T03:06:04.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg",
-      "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
       "tags": []
     },
     {
