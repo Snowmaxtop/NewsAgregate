@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:09:24.957Z",
+  "generatedAt": "2027-01-02T01:59:38.419Z",
   "sourceStatus": {
     "ign": "ok",
     "gamedev": "ok",
@@ -29,7 +29,7 @@
       "url": "https://www.gamedeveloper.com/rss.xml",
       "items": 50,
       "newest": "2026-12-31T23:19:25.000Z",
-      "kept": 1
+      "kept": 0
     },
     "gibiz": {
       "status": "stale",
@@ -42,8 +42,8 @@
       "status": "ok",
       "url": "https://www.jeuxvideo.com/rss/rss.xml",
       "items": 20,
-      "newest": "2027-01-01T19:10:09.000Z",
-      "kept": 10
+      "newest": "2027-01-01T21:20:08.000Z",
+      "kept": 11
     },
     "gameblog": {
       "status": "ok",
@@ -71,13 +71,13 @@
       "url": "https://www.pcgamer.com/feeds.xml",
       "items": 50,
       "newest": "2027-01-01T18:00:00.000Z",
-      "kept": 7
+      "kept": 6
     },
     "polygon": {
       "status": "ok",
       "url": "https://www.polygon.com/rss/index.xml",
       "items": 10,
-      "newest": "2027-01-01T21:00:21.000Z",
+      "newest": "2027-01-01T22:00:21.000Z",
       "kept": 10
     },
     "gamefile": {
@@ -118,12 +118,48 @@
   },
   "articles": [
     {
+      "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
+      "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
+      "date": "2027-01-01T22:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/payday-3-keyart.jpg",
+      "summary": "Check out the free games you can try out this week across all digital platforms.",
+      "tags": []
+    },
+    {
+      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)",
+      "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
+      "date": "2027-01-01T22:00:21.000Z",
+      "sourceId": "polygon",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdspma_sp146.jpg",
+      "summary": "In this week's streaming movie column, there's one of the biggest blockbusters of the year, an underwatched action-thriller, and a polarizing drama.",
+      "tags": []
+    },
+    {
+      "title": "\"Je ne travaille plus dans le studio, je suis le studio maintenant\" : ce développeur de Kingdom Come Delivrance 2 peut tout faire tout seul grâce à l'I.A et ça inquiète…",
+      "link": "https://www.jeuxvideo.com/news/2122120/je-ne-travaille-plus-dans-le-studio-je-suis-le-studio-maintenant-ce-developpeur-de-kingdom-come-delivrance-2-peut-tout-faire-tout-seul-grace-a-l-i-a-et-ca-inquiete.htm",
+      "date": "2027-01-01T21:20:08.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179864/1798638512-3025-card.jpg",
+      "summary": "En cette fin d'année 2026 marquée par des coupes budgétaires massives dans l'industrie du jeu vidéo, le réalisateur de Kingdom Come: Deliverance 2 fait à nouveau parler de lui…",
+      "tags": []
+    },
+    {
       "title": "8 New TV Shows to Watch This Weekend on Netflix, Paramount, and Peacock (January 1 – 3)",
       "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3/",
       "date": "2027-01-01T21:00:21.000Z",
       "sourceId": "polygon",
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thetwin_001-d0db53cfe3758154f1d086a36ec059d6.png",
       "summary": "In this week's TV column, there's an intriguing doppelganger thriller, the return of a beloved police procedural, and more.",
+      "tags": []
+    },
+    {
+      "title": "Après 7 000 heures passées sur Fallout 76, ce joueur a tellement joué qu'il a ruiné son écran OLED !",
+      "link": "https://www.jeuxvideo.com/news/2121774/apres-7-000-heures-passees-sur-fallout-76-ce-joueur-a-tellement-joue-qu-il-a-ruine-son-ecran-oled.htm",
+      "date": "2027-01-01T20:40:11.000Z",
+      "sourceId": "jv",
+      "image": "https://image.jeuxvideo.com/medias-lg/179845/1798452366-4037-card.jpg",
+      "summary": "Bien que 8 années se soient écoulées depuis sa sortie, Fallout 76 continue d'attirer les fans de l'univers Fallout, avec en moyenne plus de 9000 joueurs concurrents chaque jour. Y…",
       "tags": []
     },
     {
@@ -284,21 +320,21 @@
       "tags": []
     },
     {
-      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
-      "date": "2027-01-01T14:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
-      "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
-      "tags": []
-    },
-    {
       "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
       "link": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
       "date": "2027-01-01T14:00:00.000Z",
       "sourceId": "pcgamer",
       "image": "https://cdn.mos.cms.futurecdn.net/CNzRgn74H9QnrYLSYCKvyA-1920-80.png",
       "summary": "Josh is going off on one about MUDs again, lads.",
+      "tags": []
+    },
+    {
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "date": "2027-01-01T14:00:00.000Z",
+      "sourceId": "pcgamer",
+      "image": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
+      "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
       "tags": []
     },
     {
@@ -389,15 +425,6 @@
       "sourceId": "gameblog",
       "image": "https://cdn-uploads.gameblog.fr/img/story/729099_6b33d4b40fbe3.jpg",
       "summary": "Malgré les déboires de l'industrie, 2027 s'annonce folle en grosses sorties vidéoludiques, notamment du côté des shooters, avec notre top 15 des titres les plus prometteurs à…",
-      "tags": []
-    },
-    {
-      "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
-      "link": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
-      "date": "2027-01-01T09:00:20.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/calvin-and-hobbes.jpg",
-      "summary": "Two classic Calvin and Hobbes comics from 1989 reveal Bill Watterson’s hilariously cynical take on New Year’s resolutions.",
       "tags": []
     },
     {
@@ -527,48 +554,12 @@
       "tags": []
     },
     {
-      "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
-      "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
-      "date": "2027-01-01T05:00:22.000Z",
-      "sourceId": "polygon",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg",
-      "summary": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang.",
-      "tags": []
-    },
-    {
       "title": "Mémoire cash - The Raiden Project : l'intrus en 2D qui s'est glissé dans le catalogue de lancement de la PlayStation",
       "link": "https://www.gamekult.com/actualite/the-raiden-project-l-intrus-en-2d-qui-s-est-glisse-dans-le-catalogue-de-lancement-de-la-playstation-3050873681.html",
       "date": "2027-01-01T05:00:00.000Z",
       "sourceId": "gamekult",
       "image": "https://cdn.gamekult.com/optim/images/news/30/3050873681/memoire-the-raiden-project-ab9e09dd__800_800__247-0-967-720.jpg",
       "summary": "Porte d'entrée vers le jeu vidéo en 3D, la PlayStation a pu compter sur un certain nombre de titres emblématiques le jour de son lancement. La liste varie en fonction des régions…",
-      "tags": []
-    },
-    {
-      "title": "Bryant Francis' top 10 games of 2026",
-      "link": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
-      "date": "2026-12-31T23:19:25.000Z",
-      "sourceId": "gamedev",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt14383ef1aa57adbc/6b36e2ef0fe72b2c6fd0b074/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
-      "tags": []
-    },
-    {
-      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
-      "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
-      "date": "2026-12-31T22:00:00.000Z",
-      "sourceId": "pcgamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg",
-      "summary": "Thick as Thieves will live on through the community.",
-      "tags": []
-    },
-    {
-      "title": "\"J'avais peur\" : les acteurs de GTA 6 ont un contrat de confidentialité ultra strict…",
-      "link": "https://www.jeuxvideo.com/news/2122094/j-avais-peur-les-acteurs-de-gta-6-ont-un-contrat-de-confidentialite-ultra-strict.htm",
-      "date": "2026-12-31T21:20:09.000Z",
-      "sourceId": "jv",
-      "image": "https://image.jeuxvideo.com/medias-lg/179863/1798628689-9789-card.jpg",
-      "summary": "Depuis la sortie du jeu le 19 novembre, les langues se sont déliées, les accords de confidentialité sont tombés, et les acteurs de GTA 6 peuvent enfin parler librement de leur…",
       "tags": []
     },
     {
